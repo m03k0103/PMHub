@@ -1,6 +1,442 @@
 {
   "meetings": [
     {
+      "id": "aca-chosakuken_shiyouryou_bukai-20241129-004",
+      "councilId": "aca-chosakuken_shiyouryou_bukai",
+      "name": "令和6年 第4回 著作権分科会 使用料部会",
+      "date": "2024/11/29",
+      "officialUrl": "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/shiyoryo/r06_04/",
+      "materials": [
+        {
+          "name": "第4回 会議情報",
+          "url": "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/shiyoryo/r06_04/"
+        }
+      ]
+    },
+    {
+      "id": "cao-paradigm_shift_senmon-20241129-013",
+      "councilId": "cao-paradigm_shift_senmon",
+      "name": "第13回 消費者法制度のパラダイムシフトに関する専門調査会",
+      "date": "2024/11/29",
+      "officialUrl": "https://www.cao.go.jp/consumer/history/08/kabusoshiki/paradigm_shift/013/shiryou/index.html",
+      "materials": [
+        {
+          "name": "議事次第",
+          "url": "https://www.cao.go.jp/consumer/history/08/kabusoshiki/paradigm_shift/doc/013_241129_gijishidai.pdf"
+        },
+        {
+          "name": "【資料1】 川崎教授提出資料",
+          "url": "https://www.cao.go.jp/consumer/history/08/kabusoshiki/paradigm_shift/doc/013_241129_shiryou1.pdf"
+        },
+        {
+          "name": "議事録",
+          "url": "https://www.cao.go.jp/consumer/history/08/kabusoshiki/paradigm_shift/doc/013_241129_gijiroku.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cas-371-20241129-032",
+      "councilId": "cas-371",
+      "name": "第32回 日越大学構想の推進に関する関係省庁会議",
+      "date": "2024/11/29",
+      "officialUrl": "https://www.cas.go.jp/jp/seisakukaigi/nichietsudaigaku/index.html",
+      "materials": [
+        {
+          "name": "議事次第",
+          "url": "https://www.cas.go.jp/jp/seisakukaigi/nichietsudaigaku/dai32/gijisidai.pdf"
+        },
+        {
+          "name": "議事要旨",
+          "url": "https://www.cas.go.jp/jp/seisakukaigi/nichietsudaigaku/dai32/gijiyousi.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cas-cyber_anzen_hosyo-20241129-004",
+      "councilId": "cas-cyber_anzen_hosyo",
+      "name": "第4回 サイバー安全保障分野での対応能力の向上に向けた有識者会議",
+      "date": "2024/11/29",
+      "round": 4,
+      "officialUrl": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/index.html",
+      "materials": [
+        {
+          "name": "議事次第",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/gijisidai.pdf"
+        },
+        {
+          "name": "資料1-1",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/siryou1-1.pdf"
+        },
+        {
+          "name": "資料1-2",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/siryou1-2.pdf"
+        },
+        {
+          "name": "資料2-1",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/siryou2-1.pdf"
+        },
+        {
+          "name": "資料2-2",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/siryou2-2.pdf"
+        },
+        {
+          "name": "資料2-3",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/siryou2-3.pdf"
+        },
+        {
+          "name": "資料2-4",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/siryou2-4.pdf"
+        },
+        {
+          "name": "資料2-5",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/siryou2-5.pdf"
+        },
+        {
+          "name": "資料2-6",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/siryou2-6.pdf"
+        },
+        {
+          "name": "資料2-7",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/siryou2-7.pdf"
+        },
+        {
+          "name": "資料3-1",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/siryou3-1.pdf"
+        },
+        {
+          "name": "資料3-2",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/siryou3-2.pdf"
+        },
+        {
+          "name": "資料3-3",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/siryou3-3.pdf"
+        },
+        {
+          "name": "資料4-1",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/siryou4-1.pdf"
+        },
+        {
+          "name": "資料4-2",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/siryou4-2.pdf"
+        },
+        {
+          "name": "資料4-3",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/siryou4-3.pdf"
+        },
+        {
+          "name": "議事要旨",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo/dai4/gijiyousi.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cas-kyuyo_kakuryo-20241129-s01",
+      "councilId": "cas-kyuyo_kakuryo",
+      "name": "給与関係閣僚会議(令和6年11月29日)",
+      "date": "2024/11/29",
+      "officialUrl": "https://www.cas.go.jp/jp/seisaku/kyuyo/index.html",
+      "summary": "給与関係閣僚会議の開催(令和6年11月29日)。人事院勧告を踏まえた国家公務員の給与の取扱いについて協議が行われた。",
+      "tags": [
+        "給与関係閣僚会議",
+        "CAS",
+        "内閣官房",
+        "公務員給与",
+        "人事院勧告"
+      ],
+      "materials": [
+        {
+          "name": "議事要旨 (PDF)",
+          "url": "https://www.cas.go.jp/jp/seisaku/kyuyo/pdf/241129_gijiyousi.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cas-mokushitsu_zairyou_renraku-20241129-015",
+      "councilId": "cas-mokushitsu_zairyou_renraku",
+      "name": "第15回 多様な木質材料の活用促進に関する関係省庁連絡会議(旧CLT活用促進に関する関係省庁連絡会議)",
+      "date": "2024/11/29",
+      "officialUrl": "https://www.cas.go.jp/jp/seisaku/cltmadoguchi/kaigi/dai15/gijisidai.html",
+      "materials": [
+        {
+          "name": "CLTの活用状況について",
+          "url": "https://www.cas.go.jp/jp/seisaku/cltmadoguchi/kaigi/dai15/siryou1.pdf"
+        },
+        {
+          "name": "最近のCLT建築物等の動向について",
+          "url": "https://www.cas.go.jp/jp/seisaku/cltmadoguchi/kaigi/dai15/siryou2.pdf"
+        },
+        {
+          "name": "CLTの普及に向けた新ロードマップのフォローアップについて",
+          "url": "https://www.cas.go.jp/jp/seisaku/cltmadoguchi/kaigi/dai15/siryou3-1.pdf"
+        },
+        {
+          "name": "CLTの普及に向けた新ロードマップ 各省における主な取組状況(内閣官房、林野庁、国土交通省、環境省)",
+          "url": "https://www.cas.go.jp/jp/seisaku/cltmadoguchi/kaigi/dai15/siryou3-2.pdf"
+        },
+        {
+          "name": "「CLT活用促進に関する関係省庁連絡会議幹事会の開催について」の一部改正(案)",
+          "url": "https://www.cas.go.jp/jp/seisaku/cltmadoguchi/kaigi/dai15/siryou4.pdf"
+        },
+        {
+          "name": "R7年度CLT関連予算概算要求について",
+          "url": "https://www.cas.go.jp/jp/seisaku/cltmadoguchi/kaigi/dai15/sankou.pdf"
+        },
+        {
+          "name": "議事要旨",
+          "url": "https://www.cas.go.jp/jp/seisaku/cltmadoguchi/kaigi/dai15/gijiyousi.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cas-ninchisho_suishin-20241129-002",
+      "councilId": "cas-ninchisho_suishin",
+      "name": "第2回 認知症施策推進本部",
+      "date": "2024/11/29",
+      "officialUrl": "https://www.cas.go.jp/jp/seisaku/ninchisho_suishinhonbu/dai2/gijisidai.html",
+      "materials": [
+        {
+          "name": "組織図・事務概要",
+          "url": "https://www.cas.go.jp/jp/gaiyou/index.html"
+        },
+        {
+          "name": "幹部紹介",
+          "url": "https://www.cas.go.jp/jp/gaiyou/kanbu/index.html"
+        },
+        {
+          "name": "内閣官房組織等英文名称一覧",
+          "url": "https://www.cas.go.jp/jp/gaiyou/eibun/index.html"
+        },
+        {
+          "name": "認知症施策推進基本計画(案)概要",
+          "url": "https://www.cas.go.jp/jp/seisaku/ninchisho_suishinhonbu/dai2/siryou1.pdf"
+        },
+        {
+          "name": "認知症施策推進基本計画(案)",
+          "url": "https://www.cas.go.jp/jp/seisaku/ninchisho_suishinhonbu/dai2/siryou2.pdf"
+        },
+        {
+          "name": "議事概要",
+          "url": "https://www.cas.go.jp/jp/seisaku/ninchisho_suishinhonbu/dai2/gijigaiyou.pdf"
+        }
+      ]
+    },
+    {
+      "id": "fsc-nouyaku_dai5-20241129-033",
+      "councilId": "fsc-nouyaku_dai5",
+      "name": "第33回農薬第五専門調査会",
+      "date": "2024/11/29",
+      "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20241129no1",
+      "materials": [
+        {
+          "name": "議事次第",
+          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241129no1&fileId=010"
+        },
+        {
+          "name": "座席表",
+          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241129no1&fileId=020"
+        },
+        {
+          "name": "農薬第五専門調査会 専門委員等名簿",
+          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241129no1&fileId=030"
+        },
+        {
+          "name": "議事録",
+          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241129no1&fileId=210"
+        },
+        {
+          "name": "議事概要",
+          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241129no1&fileId=310"
+        }
+      ]
+    },
+    {
+      "id": "meti-sankoshin_green_innovation_industrial_restructuring-20241129-028",
+      "councilId": "meti-sankoshin_green_innovation_industrial_restructuring",
+      "name": "第28回 産業構造審議会 グリーンイノベーションプロジェクト部会 産業構造転換分野ワーキンググループ",
+      "date": "2024/11/29",
+      "officialUrl": "https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/028.html",
+      "materials": [
+        {
+          "name": "議事次第・配布資料一覧(PDF形式:83KB)",
+          "url": "https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/028_00_01.pdf"
+        },
+        {
+          "name": "資料1 産業構造転換分野ワーキンググループ委員名簿(PDF形式:77KB)",
+          "url": "https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/028_01_00.pdf"
+        },
+        {
+          "name": "資料2 グリーンイノベーション基金事業におけるモニタリングの実施について(PDF形式:1,876KB)",
+          "url": "https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/028_02_00.pdf"
+        },
+        {
+          "name": "資料3 「電動車等省エネ化のための車載コンピューティング・シミュレーション技術の開発」に関する国内外の動向について(PDF形式:4,523KB)",
+          "url": "https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/028_03_00.pdf"
+        },
+        {
+          "name": "資料4 グリーンイノベーション基金事業/電動車等省エネ化のための車載コンピューティング・シミュレーション技術の開発 2024年度WG報告資料(NEDO)(PDF形式:1,666KB)",
+          "url": "https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/028_04_00.pdf"
+        },
+        {
+          "name": "資料5 株式会社ティアフォー 説明資料(PDF形式:1,918KB)",
+          "url": "https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/028_05_00.pdf"
+        },
+        {
+          "name": "資料6 ソニーセミコンダクタソリューションズ株式会社 説明資料(PDF形式:2,144KB)",
+          "url": "https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/028_06_00.pdf"
+        },
+        {
+          "name": "資料7 一般財団法人日本自動車研究所 説明資料(PDF形式:2,724KB)",
+          "url": "https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/028_07_00.pdf"
+        },
+        {
+          "name": "参考資料 議事の運営について(PDF形式:86KB)",
+          "url": "https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/028_s01_00.pdf"
+        },
+        {
+          "name": "「電動車等省エネ化のための車載コンピューティング・シミュレーション技術の開発」プロジェクトに関する意見(PDF形式:152KB)",
+          "url": "https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/028_i01_00.pdf"
+        },
+        {
+          "name": "議事要旨(PDF形式:213KB)",
+          "url": "https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/028_gijiyoshi.pdf"
+        },
+        {
+          "name": "議事録(PDF形式:425KB)",
+          "url": "https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/028_gijiroku.pdf"
+        }
+      ]
+    },
+    {
+      "id": "meti-sankoshin_tsusho_boeki_fukosei_boeki-20241129-073",
+      "councilId": "meti-sankoshin_tsusho_boeki_fukosei_boeki",
+      "name": "第73回 産業構造審議会 通商・貿易分科会 不公正貿易政策・措置調査小委員会",
+      "date": "2024/11/29",
+      "officialUrl": "https://www.meti.go.jp/shingikai/sankoshin/tsusho_boeki/fukosei_boeki/073.html",
+      "materials": [
+        {
+          "name": "議事要旨(PDF形式:83KB)",
+          "url": "https://www.meti.go.jp/shingikai/sankoshin/tsusho_boeki/fukosei_boeki/pdf/073_gijiyoshi.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mhlw-3032-20241129-008",
+      "councilId": "mhlw-3032",
+      "name": "第8回 医師養成過程を通じた医師の偏在対策等に関する検討会",
+      "date": "2024/11/29",
+      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/other-isei_127303_00001.html",
+      "materials": [
+        {
+          "name": "議事録",
+          "url": "https://www.mhlw.go.jp/content/001357896.pdf"
+        },
+        {
+          "name": "第8回 2024年11月29日 (令和6年11月29日) 1.医師偏在是正対 策について (医師養成過程 に係る事項) 議事録[PDF形式:255KB",
+          "url": "https://www.mhlw.go.jp/stf/newpage_46127.html",
+          "type": "HTML"
+        }
+      ]
+    },
+    {
+      "id": "mhlw-952-20241129-035",
+      "councilId": "mhlw-952",
+      "name": "第35回 労働政策基本部会",
+      "date": "2024/11/29",
+      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_46297.html",
+      "materials": [
+        {
+          "name": "議事録",
+          "url": "https://www.mhlw.go.jp/stf/newpage_48488.html",
+          "type": "HTML"
+        }
+      ]
+    },
+    {
+      "id": "mhlw-ishiwata_higai_shinsa-20241129-021",
+      "councilId": "mhlw-ishiwata_higai_shinsa",
+      "name": "第21回 特定石綿被害建設業務労働者等認定審査会専門委員会",
+      "date": "2024/11/29",
+      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_46386.html",
+      "materials": [
+        {
+          "name": "開催案内",
+          "url": "https://www.mhlw.go.jp/stf/newpage_45497.html",
+          "type": "HTML"
+        }
+      ]
+    },
+    {
+      "id": "mhlw-kansen_yobousesshu_shinsa-20241129-177",
+      "councilId": "mhlw-kansen_yobousesshu_shinsa",
+      "name": "第177回 感染症・予防接種審査分科会 及び 感染症・予防接種審査分科会新型コロナウイルス感染症予防接種健康被害審査部会",
+      "date": "2024/11/29",
+      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_46396.html",
+      "materials": [
+        {
+          "name": "審議結果[PDF形式:183KB]",
+          "url": "https://www.mhlw.go.jp/content/10900000/001343426.pdf"
+        },
+        {
+          "name": "遵守事項等資料(寄附金等受取)[PDF形式:1.5MB]",
+          "url": "https://www.mhlw.go.jp/content/10900000/001343401.pdf"
+        },
+        {
+          "name": "遵守事項等資料(申請資料関与)[PDF形式:202KB]",
+          "url": "https://www.mhlw.go.jp/content/10900000/001343402.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mof-zaiseiseido_bunkakai-20241129-s01",
+      "councilId": "mof-zaiseiseido_bunkakai",
+      "name": "財政制度等審議会 財政制度分科会(令和6年11月29日)",
+      "date": "2024/11/29",
+      "officialUrl": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/proceedings/material/20241129zaiseia.html",
+      "summary": "財政制度等審議会 財政制度分科会の開催(令和6年11月29日)。議題: とりまとめに向けた審議。",
+      "tags": [
+        "財政制度等審議会",
+        "財政制度分科会",
+        "MOF",
+        "財務省",
+        "予算編成",
+        "財政健全化"
+      ],
+      "materials": [
+        {
+          "name": "建議(令和7年度予算の編成等に関する建議) (HTML)",
+          "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20241129/index.html"
+        },
+        {
+          "name": "議事録 (HTML)",
+          "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/proceedings/proceedings/20241129zaiseia.html"
+        },
+        {
+          "name": "記者会見の模様 (HTML)",
+          "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/proceedings/conference/20241129zaiseia.html"
+        },
+        {
+          "name": "資料 令和7年度予算の編成等に関する建議(案",
+          "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20241129/01.pdf"
+        },
+        {
+          "name": "○ 交通政策審議会委員名簿 ・・・ 資料2",
+          "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20241129/02.pdf"
+        },
+        {
+          "name": "○ 国土交通行政をめぐる最近の状況について ・・・ 資料3",
+          "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20241129/03.pdf"
+        },
+        {
+          "name": "○ 次期「社会資本整備重点計画」の策定について ・・・ 資料4-1",
+          "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20241129/04.pdf"
+        },
+        {
+          "name": "○ 各分科会・部会の審議状況について ・・・ 資料5",
+          "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20241129/05.pdf"
+        }
+      ]
+    },
+    {
       "id": "aca-kokugo_gengo-20241128-004",
       "councilId": "aca-kokugo_gengo",
       "name": "令和6年 第4回 文化審議会国語分科会 言語資源小委員会",
@@ -8991,7 +9427,6 @@
       "name": "デジタル臨時行政調査会作業部会 テクノロジーベースの規制改革推進委員会(廃止)",
       "date": "2024/10/18",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg-technology_based_regulatory_reform",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "デジタル臨時行政調査会作業部会 テクノロジーベースの規制改革推進委員会の開催について",
@@ -9009,7 +9444,6 @@
       "name": "デジタル臨時行政調査会作業部会 テクノロジーベースの規制改革推進委員会(廃止)",
       "date": "2024/10/18",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg-technology_based_regulatory_reform",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "デジタル臨時行政調査会作業部会 テクノロジーベースの規制改革推進委員会の開催について",
@@ -15870,7 +16304,6 @@
       "name": "第67回 原子力損害賠償紛争審査会",
       "date": "2024/09/12",
       "officialUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/kaihatu/016/index.htm",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "開催状況一覧を見る",
@@ -31908,7 +32341,6 @@
       "name": "デジタル臨時行政調査会(廃止)",
       "date": "2024/06/19",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "デジタル臨時行政調査会の開催について",
@@ -32026,7 +32458,6 @@
       "name": "デジタル臨時行政調査会(廃止)",
       "date": "2024/06/19",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "デジタル臨時行政調査会の開催について",
@@ -32148,7 +32579,6 @@
       "name": "デジタル臨時行政調査会(廃止)",
       "date": "2024/06/19",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "デジタル臨時行政調査会の開催について",
@@ -64208,7 +64638,6 @@
       "name": "第14回 退職手当審査会（内閣官房）",
       "date": "2024/01/25",
       "officialUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/taite_shinsa/dai14/index.html",
-      "isNewlyDiscovered": true,
       "materials": []
     },
     {
@@ -94456,7 +94885,6 @@
       "name": "デジタル臨時行政調査会作業部会(第23回)",
       "date": "2023/08/23",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg/cfa4d0a4-1a96-4975-8f56-e12ad6b3a2e0",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -95900,7 +96328,6 @@
       "name": "マイナンバーカードと健康保険証の一体化に関する検討会",
       "date": "2023/08/08",
       "officialUrl": "https://www.digital.go.jp/councils/card-integration-mynumber-and-insurance",
-      "isNewlyDiscovered": true,
       "materials": []
     },
     {
@@ -98578,7 +99005,6 @@
       "name": "デジタル臨時行政調査会作業部会(第22回)",
       "date": "2023/07/26",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg/1349d748-f17d-41ae-88cd-a8278644c1c9",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -108378,7 +108804,6 @@
       "name": "データ戦略推進ワーキンググループ",
       "date": "2023/06/06",
       "officialUrl": "https://www.digital.go.jp/councils/data-strategy-wg",
-      "isNewlyDiscovered": true,
       "materials": []
     },
     {
@@ -108387,7 +108812,6 @@
       "name": "データ戦略推進ワーキンググループ",
       "date": "2023/06/06",
       "officialUrl": "https://www.digital.go.jp/councils/data-strategy-wg",
-      "isNewlyDiscovered": true,
       "materials": []
     },
     {
@@ -113088,7 +113512,6 @@
       "name": "デジタル臨時行政調査会作業部会(第21回)",
       "date": "2023/05/17",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg/f0d3fb4f-1936-4e13-a34e-83fc1a39a54f/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -114844,7 +115267,6 @@
       "name": "第13回 退職手当審査会（内閣官房）",
       "date": "2023/04/28",
       "officialUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/taite_shinsa/dai13/index.html",
-      "isNewlyDiscovered": true,
       "materials": []
     },
     {
@@ -115959,7 +116381,6 @@
       "name": "デジタル臨時行政調査会作業部会(第20回)",
       "date": "2023/04/26",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg/ff6696c4-df94-4ea4-a547-2c15bbbe595b/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -121094,7 +121515,6 @@
       "name": "デジタル臨時行政調査会作業部会(第19回)",
       "date": "2023/03/28",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg/7e954fba-2ee1-432b-aac8-e5312fb72bb4/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -130371,7 +130791,6 @@
       "name": "デジタル臨時行政調査会作業部会(第18回)",
       "date": "2023/02/22",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg/849b8994-72c9-4f42-8e28-d5d3d8c9144e/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -141894,7 +142313,6 @@
       "name": "地方公共団体の基幹業務システムの統一・標準化に関する共通機能等技術要件検討会 データ連携ワーキングチーム(第4回)兼申請管理ワーキングチーム(第3回)兼宛名管理ワーキングチーム(第3回)",
       "date": "2022/12/20",
       "officialUrl": "https://www.digital.go.jp/councils/local-governments-common-features-application-management-wt/2d1e689e-7a90-4238-99c1-527145038a0c/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -145569,7 +145987,6 @@
       "name": "デジタル臨時行政調査会作業部会(第17回)",
       "date": "2022/12/07",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg/130f53f2-f8d3-4a77-8eb2-0cf1a26e3368/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -147320,7 +147737,6 @@
       "name": "デジタル臨時行政調査会作業部会(第16回)",
       "date": "2022/11/30",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg/0196dc94-0101-4063-8d6e-a8af88589d2c/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -156555,7 +156971,6 @@
       "name": "デジタル臨時行政調査会作業部会(第15回)",
       "date": "2022/10/20",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg/4c32d49b-eaa1-47c0-ad49-87a971b4492a/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -160991,7 +161406,6 @@
       "name": "デジタル臨時行政調査会作業部会(第14回)",
       "date": "2022/09/28",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg/8d5b0bab-9198-4652-962c-67e98c73b462/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -165736,7 +166150,6 @@
       "name": "デジタル臨時行政調査会作業部会(第13回)",
       "date": "2022/08/30",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg/f0c4ebf4-bd96-49f3-bd84-cb0653629b25/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -168137,7 +168550,6 @@
       "name": "デジタル臨時行政調査会作業部会(第12回)",
       "date": "2022/08/09",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg/c31fff19-1977-4dc2-9824-92e40bd81e06/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -169817,7 +170229,6 @@
       "name": "第12回 退職手当審査会（内閣官房）",
       "date": "2022/08/01",
       "officialUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/taite_shinsa/dai12/index.html",
-      "isNewlyDiscovered": true,
       "materials": []
     },
     {
@@ -175295,7 +175706,6 @@
       "name": "トラストを確保したDX推進サブワーキンググループ(第11回)",
       "date": "2022/06/29",
       "officialUrl": "https://www.digital.go.jp/councils/trust-dx-sub-wg/0567fe93-b7d8-4c25-8a6c-46312c687f88",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -180745,7 +181155,6 @@
       "name": "令和4年度(2022年度)デジタル庁情報システム調達改革検討会",
       "date": "2022/06/07",
       "officialUrl": "https://www.digital.go.jp/councils/procurement-reform/FY2022",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "最終報告書",
@@ -184116,7 +184525,6 @@
       "name": "トラストを確保したDX推進サブワーキンググループ(第10回)",
       "date": "2022/05/20",
       "officialUrl": "https://www.digital.go.jp/councils/trust-dx-sub-wg/049f9c7d-aa69-4d4d-aa8f-e6a8ab79dc05/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -184146,7 +184554,6 @@
       "name": "デジタル臨時行政調査会作業部会(第11回)",
       "date": "2022/05/20",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg/c0adc86e-c148-490b-a538-34288bcd53f0/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -184709,7 +185116,6 @@
       "name": "デジタル臨時行政調査会作業部会(第10回)",
       "date": "2022/05/18",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg/9ed622da-02ca-466b-a79c-97169b556519/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -185894,7 +186300,6 @@
       "name": "デジタル臨時行政調査会作業部会(第9回)",
       "date": "2022/05/12",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg/3f042403-26a0-4b78-b773-1de7a8765ca5/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -187504,7 +187909,6 @@
       "name": "トラストを確保したDX推進サブワーキンググループ(第9回)",
       "date": "2022/04/25",
       "officialUrl": "https://www.digital.go.jp/councils/trust-dx-sub-wg/f00c5ffd-b9b4-431c-b2fc-a593bbda6c8f",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -188763,7 +189167,6 @@
       "name": "デジタル臨時行政調査会作業部会(第8回)",
       "date": "2022/04/20",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg/43f45a07-a16d-4df2-947f-76fd89ca216d/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -204151,7 +204554,6 @@
       "name": "第5回 文化審議会 著作権分科会 国際小委員会 (2022年)",
       "date": "2022/02/21",
       "officialUrl": "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/kokusai/r03_05/",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "国際小委員会中間まとめ骨子(案)",
@@ -229197,7 +229599,6 @@
       "name": "データ戦略推進ワーキンググループ(第1回)",
       "date": "2021/10/25",
       "officialUrl": "https://www.digital.go.jp/councils/data-strategy-wg/icPUoaig",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -239868,7 +240269,6 @@
       "name": "第11回 退職手当審査会（内閣官房）",
       "date": "2021/08/06",
       "officialUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/taite_shinsa/dai11/index.html",
-      "isNewlyDiscovered": true,
       "materials": []
     },
     {
@@ -279732,7 +280132,6 @@
       "name": "第21回 原子炉安全専門審査会・核燃料安全専門審査会",
       "date": "2020/12/15",
       "officialUrl": "https://www.da.nra.go.jp/detail/NRA004000006",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事録【PDF:__392KB】",
@@ -305140,7 +305539,6 @@
       "name": "第20回 原子炉安全専門審査会・核燃料安全専門審査会",
       "date": "2020/06/05",
       "officialUrl": "https://www.da.nra.go.jp/detail/NRA004000005",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事録【PDF:__343KB】",
@@ -645669,7 +646067,6 @@
       "name": "第2回 水源林造成事業評価委員会 (2006年)",
       "date": "2006/06/08",
       "officialUrl": "https://www.rinya.maff.go.jp/puresu/h18-6gatu/0601suigennrin.html",
-      "isNewlyDiscovered": true,
       "materials": []
     },
     {
@@ -661308,7 +661705,6 @@
       "name": "第27回動物用医薬品専門調査会",
       "date": "2005/05/13",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20050513do1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第 27回専門調査会議事次第[PDF]",
@@ -663590,7 +663986,6 @@
       "name": "第24回動物用医薬品専門調査会",
       "date": "2005/03/24",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20050324do1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第 24回専門調査会議事次第[PDF]",
@@ -664734,7 +665129,6 @@
       "name": "第23回動物用医薬品専門調査会",
       "date": "2005/02/24",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20050224do1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第 23回専門調査会議事次第[PDF]",
@@ -666697,7 +667091,6 @@
       "name": "第21回動物用医薬品専門調査会",
       "date": "2004/12/21",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20041221do1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第 21回専門調査会議事次第[PDF]",
@@ -667328,7 +667721,6 @@
       "name": "第19回遺伝子組換え食品等専門調査会",
       "date": "2004/11/29",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20041129id1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第 19回専門調査会議事次第",
@@ -667806,7 +668198,6 @@
       "name": "第20回動物用医薬品専門調査会",
       "date": "2004/11/16",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20041116do1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第 20回専門調査会議事次第[PDF]",
@@ -668266,7 +668657,6 @@
       "name": "第18回遺伝子組換え食品等専門調査会",
       "date": "2004/10/25",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20041025id1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第18回専門調査会議事次第",
@@ -669356,7 +669746,6 @@
       "name": "第17回遺伝子組換え食品等専門調査会",
       "date": "2004/09/17",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20040917id1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第 17回専門調査会議事次第",
@@ -669857,7 +670246,6 @@
       "name": "第16回遺伝子組換え食品等専門調査会",
       "date": "2004/08/26",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20040826id1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第 16回専門調査会議事次第",
@@ -670651,7 +671039,6 @@
       "name": "第15回遺伝子組換え食品等専門調査会",
       "date": "2004/07/23",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20040723id1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第 15回専門調査会議事次第",
@@ -671703,7 +672090,6 @@
       "name": "第14回遺伝子組換え食品等専門調査会",
       "date": "2004/06/18",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20040618id1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第 14回専門調査会議事次第",
@@ -672433,7 +672819,6 @@
       "name": "第13回遺伝子組換え食品等専門調査会",
       "date": "2004/05/24",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20040524id1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第 13回専門調査会議事次第",
@@ -673233,7 +673618,6 @@
       "name": "第11回遺伝子組換え食品等専門調査会",
       "date": "2004/04/21",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20040421id1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第 11回専門調査会議事次第",
@@ -674160,7 +674544,6 @@
       "name": "第9回遺伝子組換え食品等専門調査会",
       "date": "2004/03/22",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20040322id1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第9回専門調査会議事次第",
@@ -675585,7 +675968,6 @@
       "name": "第4回遺伝子組換え食品等専門調査会",
       "date": "2004/01/21",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20040121id1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第4回専門調査会議事次第",
@@ -676559,7 +676941,6 @@
       "name": "第3回遺伝子組換え食品等専門調査会",
       "date": "2003/12/01",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20031201id1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第3回専門調査会議事次第",
@@ -676837,7 +677218,6 @@
       "name": "第2回遺伝子組換え食品等専門調査会",
       "date": "2003/11/19",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20031119id1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第2回専門調査会議事次第",
@@ -677575,7 +677955,6 @@
       "name": "第1回遺伝子組換え食品等専門調査会",
       "date": "2003/10/03",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20031003id1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "第1回専門調査会議事次第",
