@@ -2602,8 +2602,7 @@
       "name": "人工知能(AI)技術の利用と消費者問題に関する専門調査会",
       "officialUrl": "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/index.html",
       "description": "生成AI等の人工知能技術の利用に伴う消費者問題やリスク対応、消費者保護ルールを調査審議する専門調査会。",
-      "pastYearCount": 15,
-      "isNewlyDiscovered": true
+      "pastYearCount": 15
     },
     {
       "id": "cao-barrier_free_universal",
@@ -2845,7 +2844,8 @@
       "name": "公共料金等専門調査会",
       "officialUrl": "https://www.cao.go.jp/consumer/kabusoshiki/kokyoryokin/index.html",
       "description": "電気・ガス・鉄道等の公共料金改定等について消費者の立場から適正性を検証・調査審議する専門調査会。",
-      "pastYearCount": 5
+      "pastYearCount": 8,
+      "isNewlyDiscovered": true
     },
     {
       "id": "cao-kourei_shakai_taisaku",
@@ -6161,7 +6161,8 @@
       "category": "STUDY",
       "name": "デジタル庁情報システム調達改革検討会",
       "officialUrl": "https://www.digital.go.jp/councils/procurement-reform",
-      "pastYearCount": 8
+      "pastYearCount": 9,
+      "isNewlyDiscovered": true
     },
     {
       "id": "digital-423",
@@ -12442,7 +12443,8 @@
       "category": "COUNCIL",
       "name": "脳死下での臓器提供事例に係る検証会議",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/other-kenkou_128512.html",
-      "pastYearCount": 48
+      "pastYearCount": 49,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-2868",
@@ -12714,7 +12716,8 @@
       "category": "SECTION",
       "name": "企業年金・個人年金部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_163664_00006.html",
-      "pastYearCount": 41
+      "pastYearCount": 41,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-795",
@@ -14866,7 +14869,7 @@
       "name": "労働政策審議会 労働条件分科会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126969_00004.html",
       "description": "労働基準法、賃金支払確保法、労働時間制度等の労働条件全般に係る重要施策・法改正事項を調査審議する労働政策審議会の主要分科会。",
-      "pastYearCount": 29,
+      "pastYearCount": 31,
       "materials": [
         {
           "name": "参考資料No.1 労働条件分科会委員名簿［PDF形式：128KB］",
@@ -14880,7 +14883,8 @@
           "name": "参考資料No.1 労働条件分科会委員名簿［PDF形式：321KB］",
           "url": "https://www.mhlw.go.jp/content/11201250/001691997.pdf"
         }
-      ]
+      ],
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-ryouyou_byoushou_bukai",
@@ -14931,7 +14935,8 @@
       "name": "社会保障審議会 医療保険部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_28708.html",
       "description": "厚生労働省社会保障審議会における医療保険部会。",
-      "pastYearCount": 38
+      "pastYearCount": 40,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-shakai_hosho_kaigo_hoken",
@@ -18535,7 +18540,8 @@
       "category": "COUNCIL",
       "name": "OECD税務長官会議",
       "officialUrl": "https://www.nta.go.jp/taxes/shiraberu/kokusai/fta/index.htm",
-      "pastYearCount": 6
+      "pastYearCount": 7,
+      "isNewlyDiscovered": true
     },
     {
       "id": "nta-idenshi",
@@ -19381,6 +19387,15 @@
       "materials": []
     },
     {
+      "id": "mhlw-2867-20261204-153",
+      "councilId": "mhlw-2867",
+      "name": "第153回 脳死下での臓器提供事例に係る検証会議",
+      "date": "2026/12/04",
+      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/other-kenkou_128512.html",
+      "isNewlyDiscovered": true,
+      "materials": []
+    },
+    {
       "id": "mhlw-937-20261204-229",
       "councilId": "mhlw-937",
       "name": "第229回 職業安定分科会",
@@ -19410,6 +19425,15 @@
       "name": "第217回 職業安定分科会雇用保険部会",
       "date": "2026/12/03",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_77578.html",
+      "materials": []
+    },
+    {
+      "id": "mhlw-shakai_hosho_iryou_hoken-20261203-223",
+      "councilId": "mhlw-shakai_hosho_iryou_hoken",
+      "name": "第223回 社会保障審議会 医療保険部会",
+      "date": "2026/12/03",
+      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_28708.html",
+      "isNewlyDiscovered": true,
       "materials": []
     },
     {
@@ -19503,8 +19527,49 @@
       "councilId": "mhlw-794",
       "name": "第40回 企業年金・個人年金部会",
       "date": "2026/11/30",
-      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_163664_00006.html",
-      "materials": []
+      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_77552.html",
+      "materials": [
+        {
+          "name": "議事次第[45KB]",
+          "url": "https://www.mhlw.go.jp/content/10600000/001773771.pdf"
+        },
+        {
+          "name": "座席図[71KB]",
+          "url": "https://www.mhlw.go.jp/content/10600000/001773802.pdf"
+        },
+        {
+          "name": "【資料1】確定拠出年金制度の運用改善等に関する有識者懇談会の開催状況について[896KB]",
+          "url": "https://www.mhlw.go.jp/content/10600000/001773794.pdf"
+        },
+        {
+          "name": "【資料2】社会保障審議会企業年金・個人年金部会における議論の整理を踏まえた対応について[3.5MB]",
+          "url": "https://www.mhlw.go.jp/content/10600000/001773795.pdf"
+        },
+        {
+          "name": "【資料3】その他[2.3MB]",
+          "url": "https://www.mhlw.go.jp/content/10600000/001773796.pdf"
+        },
+        {
+          "name": "【参考資料1】私的年金制度(企業年金・個人年金)の概要等[1.9MB]",
+          "url": "https://www.mhlw.go.jp/content/10600000/001773797.pdf"
+        },
+        {
+          "name": "【参考資料2】社会保障審議会企業年金・個人年金部会における議論の整理(令和6年12月27日)[3.5MB]",
+          "url": "https://www.mhlw.go.jp/content/10600000/001773798.pdf"
+        },
+        {
+          "name": "【参考資料3】社会保障審議会企業年金・個人年金部会委員名簿[95KB]",
+          "url": "https://www.mhlw.go.jp/content/10600000/001773799.pdf"
+        },
+        {
+          "name": "【参考資料4】社会保障審議会企業年金・個人年金部会運営規則[57KB]",
+          "url": "https://www.mhlw.go.jp/content/10600000/001773800.pdf"
+        },
+        {
+          "name": "【参考資料5】社会保障審議会関係法令・規則[156KB]",
+          "url": "https://www.mhlw.go.jp/content/10600000/001773801.pdf"
+        }
+      ]
     },
     {
       "id": "mhlw-945-20261130-146",
@@ -19519,8 +19584,29 @@
       "councilId": "mhlw-rousei_roudoujouken",
       "name": "第216回 労働政策審議会 労働条件分科会",
       "date": "2026/11/30",
-      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126969_00004.html",
-      "materials": []
+      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_77700.html",
+      "materials": [
+        {
+          "name": "議事次第",
+          "url": "https://www.mhlw.go.jp/content/11201250/001773618.pdf"
+        },
+        {
+          "name": "資料No.1-1 労働時間法制の具体的課題に関する検討の論点について(裁量労働制)",
+          "url": "https://www.mhlw.go.jp/content/11201250/001773619.pdf"
+        },
+        {
+          "name": "資料No.1-2 労働時間法制の具体的課題について(裁量労働制)",
+          "url": "https://www.mhlw.go.jp/content/11201250/001773620.pdf"
+        },
+        {
+          "name": "資料No.1-3 裁量労働制の実態に関する調査の結果(速報値)(概要)",
+          "url": "https://www.mhlw.go.jp/content/11201250/001773621.pdf"
+        },
+        {
+          "name": "参考資料No.1 労働条件分科会委員名簿",
+          "url": "https://www.mhlw.go.jp/content/11201250/001773622.pdf"
+        }
+      ]
     },
     {
       "id": "mhlw-shakai_hosho_shougaisha-20261130-161",
@@ -19592,6 +19678,36 @@
         {
           "name": "規制改革推進会議の進め方について",
           "url": "https://www8.cao.go.jp/kisei-kaikaku/kisei/meeting/committee/261127/261127dec_01.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cao-kokyoryokin_senmon-20261127-094",
+      "councilId": "cao-kokyoryokin_senmon",
+      "name": "第94回 公共料金等専門調査会",
+      "date": "2026/11/27",
+      "officialUrl": "https://www.cao.go.jp/consumer/kabusoshiki/kokyoryokin/senmon/094/shiryou/index.html",
+      "isNewlyDiscovered": true,
+      "materials": [
+        {
+          "name": "議事次第",
+          "url": "https://www.cao.go.jp/consumer/kabusoshiki/kokyoryokin/doc/094_261127_gijishidai.pdf"
+        },
+        {
+          "name": "【資料1】 消費者委員会意見(令和6年5月7日)への対応状況",
+          "url": "https://www.cao.go.jp/consumer/kabusoshiki/kokyoryokin/doc/094_261127_shiryou1.pdf"
+        },
+        {
+          "name": "【資料2】 消費者委員会意見への対応状況",
+          "url": "https://www.cao.go.jp/consumer/kabusoshiki/kokyoryokin/doc/094_261127_shiryou2.pdf"
+        },
+        {
+          "name": "【参考資料1】 (参考)郵便法第67条第3項の規定による認可に係る審査基準(令和8年総務省訓令第49号)",
+          "url": "https://www.cao.go.jp/consumer/kabusoshiki/kokyoryokin/doc/094_261127_sankou1.pdf"
+        },
+        {
+          "name": "【参考資料2】 「定形郵便物(25グラム以下のものに限る。)及び料金上限規制の対象となる25グラム以下の信書便物の料金の上限の改定案」に関する消費者委員会意見(令和6年5月7日)",
+          "url": "https://www.cao.go.jp/consumer/kabusoshiki/kokyoryokin/doc/094_261127_sankou2.pdf"
         }
       ]
     },
@@ -19790,7 +19906,6 @@
       "name": "第15回 人工知能(AI)技術の利用と消費者問題に関する専門調査会",
       "date": "2026/11/26",
       "officialUrl": "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/015/shiryou/index.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -20409,7 +20524,13 @@
       "name": "第152回 脳死下での臓器提供事例に係る検証会議",
       "date": "2026/11/25",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/other-kenkou_128512.html",
-      "materials": []
+      "materials": [
+        {
+          "name": "議事要旨",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77652.html",
+          "type": "HTML"
+        }
+      ]
     },
     {
       "id": "mhlw-2868-20261125-007",
@@ -20738,6 +20859,24 @@
       "date": "2026/11/25",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_77522.html",
       "materials": []
+    },
+    {
+      "id": "nta-fta-20261125-019",
+      "councilId": "nta-fta",
+      "name": "第19回OECD税務長官会議(FTA)コミュニケ(2026年11月25日 於:ブラジル)",
+      "date": "2026/11/25",
+      "officialUrl": "https://www.nta.go.jp/taxes/shiraberu/kokusai/fta/press/20261126.htm",
+      "isNewlyDiscovered": true,
+      "materials": [
+        {
+          "name": "コミュニケの仮訳【",
+          "url": "https://www.nta.go.jp/taxes/shiraberu/kokusai/fta/press/pdf/20261126_kariyaku.pdf"
+        },
+        {
+          "name": "】 / 英文【",
+          "url": "https://www.nta.go.jp/taxes/shiraberu/kokusai/fta/press/pdf/20261126_final.pdf"
+        }
+      ]
     },
     {
       "id": "aca-kokugo_gengo-20261124-017",
@@ -21524,6 +21663,24 @@
         {
           "name": "議事要旨",
           "url": "https://www.cas.go.jp/jp/seisakukaigi/titeki2/contentindustry_support_tf/dai2/gijiyoshi.pdf"
+        }
+      ]
+    },
+    {
+      "id": "digital-421-20261118-003",
+      "councilId": "digital-421",
+      "name": "令和8年度(2026年度)デジタル庁情報システム調達改革検討会(第3回)",
+      "date": "2026/11/18",
+      "officialUrl": "https://www.digital.go.jp/councils/procurement-reform/FY2026/35785e8e-40a4-4ee5-a4d2-77b27d476375",
+      "isNewlyDiscovered": true,
+      "materials": [
+        {
+          "name": "議事次第",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/35785e8e-40a4-4ee5-a4d2-77b27d476375/e991b354/20261118_meeting_procurement_reform_R8_agenda.pdf"
+        },
+        {
+          "name": "資料1_事務局提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/35785e8e-40a4-4ee5-a4d2-77b27d476375/004adc93/20261118_meeting_procurement_reform_R8_outline.pdf"
         }
       ]
     },
@@ -224802,8 +224959,8 @@
     "cas-zensedai_hosyo",
     "mof-zaiseiseido_bunkakai"
   ],
-  "lastCrawlTime": "2026/11/30 02:24",
+  "lastCrawlTime": "2026/12/01 09:43",
   "hasArchive": true,
-  "totalMeetingsCount": 25593,
-  "totalMaterialsCount": 162227
+  "totalMeetingsCount": 25598,
+  "totalMaterialsCount": 162252
 }
