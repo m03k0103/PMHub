@@ -1,8 +1,8 @@
 # PMHub 改善・機能実装（Drop）マスタードキュメント (DROPS.md)
 
-> **最終更新**: 2026-11-26  
-> **最新 Drop**: **Drop 153**（2026-11-26 完了）  
-> **次期予定 Drop**: **Drop 154**（Track [Core-Policy-Filter]: 「重要政策会議のみ」クイック絞り込み機能、または Track [Search]）  
+> **最終更新**: 2026-12-02  
+> **最新 Drop**: **Drop 154**（2026-12-02 完了）  
+> **次期予定 Drop**: **Drop 155**（Track [Core-Policy-Filter]: 「重要政策会議のみ」クイック絞り込み機能、または Track [Search]）  
 > 
 > 本ドキュメントは、PMHub の継続的改善ロードマップおよび実装記録を一元管理するマスタードキュメントです。  `
 > 今後の構想テーマは **「Track（トラック）」** として管理し、着手・個別実装単位は最新連番を付与した **「Drop（ドロップ）」** として連番アーカイブします。  `
@@ -298,6 +298,7 @@ GitHub Actions で自動更新・push されたリモートの最新データ（
 | **Drop 151** | **金融庁 新着会議体・開催回 LLMベース点検・ワンストップ登録および開催日優先判定修正** | **金融庁（`FSA`）の新着未登録 3会議体ワンストップ登録、自動クロール未検証 7会議体補正・議事録補完、およびクローラー／発見エンジンの再発防止改修**<br>1. **新着 3会議体のワンストップ登録（`fsa-ai_rikatsuyou_kenkyukai`, `fsa-kabushiki_shijou_kouzou`, `fsa-taju_saimu_kondankai`）**: 審議会一覧・新着ダイジェスト検証により特定した新設 3会議体（3開催回・21配付資料）およびテンプレート準拠の `scrapingRules` を登録し、`manual_lock=1` で保護。<br>2. **未検証 7会議体の実開催日補正・議事要旨/議事録補完**: `fsa-kikou_risk_scenario`（9回）・`fsa-impact_toushi`（4回）の冒頭公表日ズレを `日時：` の実開催日へ補正して開催回IDを再採番。親ページの `議事要旨`・`議事録`（計44件）補完、タイトル・PDFサイズ表記クレンジング、`fsa-yuushi_kansa_kantoku` 第1回 `01.pdf` の名称修正（`第1回資料`）を実施し全件 `manual_lock=1` 保護。<br>3. **2026年アクティブ会議体補正**: `fsa-kinyu_seityousikin_wg`, `fsa-kigyou_kansa_bukai`, `fsa-digital_finance` へ新着議事録・議事要旨を補完し、`fsa-kinyu_shingi-20260824-045` 重複開催通知レコードを削除して `20260831-057` へ議事録を追加。<br>4. **根本原因修正（`crawler.py`, `extractors.py`, `discover_councils.py`）**: `_prioritize_meeting_date()` 追加による `日時：` / URL / 親日付の優先判定、全角コロン付き `（PDF：...）` 除去対応、`_discover_from_ministry_news()` の `norm_orig` 未定義 `UnboundLocalError` 解消、U5・U8・U11 単体テスト追加。 | **金融庁 3会議体新規登録・13開催回日付補正・49件議事録類補完、統合10ケース＋単体14種完全合格** |
 | **Drop 152** | **フェーズ2: 新規会議体ディスカバリー自動化・多段親URL逆引き・Daily未マッチ連携・外局7機関ポータル拡充** | **`Track [Crawl-Discovery-Accuracy]` フェーズ2の実装・CI定時統合**<br>1. **`discover_councils.py` の非破壊DB同期・DOM最適テンプレート判定・`--crawl-new`・CI組込（`admin/discover_councils.py`, `.github/workflows/crawl.yml`）**: `seed_db()` による全消去を廃止し `sync_from_json.py` の `sync_database()`＋直接 `scraping_rules` 同期へ改修。URL/DOM構造から最適テンプレートを推定する `infer_scraping_rule_for_council()` とワンストップ初回クロール（`--crawl-new`）を追加し、Weekly前段（`--from-ministry-news`）・Monthly前段（`--mode normal --crawl-new`）を CI へ統合。<br>2. **親ページ多段逆引き＆スラグID生成（`parent_resolver.py`, `name_cleaner.py`）**: `/singi/`, `/shingikai/`, `/councils/`, `/stf/shingi` 等へのパス辞書拡充、パンくずリスト（`.breadcrumb` 等）加点、上位ディレクトリ `index.html` の `200 OK` 実在フォールバックを実装。`generate_council_slug_id()` で `{省庁}-{会議体スラグ}`（ハイフン1個）を自動生成。<br>3. **Daily 未マッチ記事からの新設・URL移転検知（`admin/crawler.py`）**: `_process_unmatched_news_items()` を新設し、既存コア名一致でのURL移転追跡（`manualLock` 保護付き `archiveUrl` 退避）および未知新設会議体の自動登録・同一回ピンポイント巡回を実現。<br>4. **外局7機関の `MINISTRY_NEWS_PORTALS` 追加（`admin/pmhub.db` → 2系統JSON）**: `ACA`, `ANRE`, `JSA`, `SMEA`, `NPA`, `ISA`, `RA` の新着ポータル（全7URL `200 OK`）を配備。 | **外局7機関（170会議体）のDaily網羅、ディスカバリーCI完全自動化、非破壊DB同期化、統合10ケース＋単体14種完全合格** |
 | **Drop 153** | **フェーズ3: スクレイピングルール自動診断ツール（`diagnose_rules.py`）& `Track [LLM-Assist]` フェーズ2 バッチLLM構造補完** | **`Track [Crawl-Discovery-Accuracy]`（全3フェーズ）＆ `Track [LLM-Assist]`（フェーズ1・2）完遂**<br>1. **決定論的ルール自己診断ツール（`admin/tools/diagnose_rules.py`）新設**: `partial` / `failed` アクティブ会議体を走査し、`warp_archive`・`waf_legacy_skip`・`template_mismatch`・`zero_material_partial`・`date_missing_partial`・`zero_extraction_failed` へ自動分類。`--fetch` で実HTMLベースのDOM診断、`--apply` で推奨テンプレートのDB・JSON適用に対応。<br>2. **`Track [LLM-Assist]` フェーズ2（`admin/llm/crawl_fallback.py`）**: `compute_crawl_anomaly_score()`（0件+100 / 資料0件+60 / 日付欠落+50 / ページ新着日付未抽出+45 / 汎用タイトル過多+30）、`build_compact_dom_snippet()`（連番 `L01` リンクID化・UI除去）、`run_batched_llm_crawl_fallback()`（5件一括バッチ・`llm_cache` SHA-256キャッシュ・予算上限・ハルシネーション遮断）を実装し `crawler.py` に統合。<br>3. **単体テスト拡充（U12: `test_llm_discovery.py`） & 完了済2 Trackアーカイブ整理（`DROPS.md`）**。 | **ルール自動診断CLI配備、バッチLLM補完統合、`Track [Crawl-Discovery-Accuracy]` & `Track [LLM-Assist]` 完遂、統合10ケース＋単体14種完全合格** |
+| **Drop 154** | **国家サイバー統括室の会議体・開催回ワンストップ新規登録 & 品質ガード是正** | **国家サイバー統括室（`cyber.go.jp`）配下の未登録17会議体・195開催回・1,682資料を一括登録**<br>既存のサイバーセキュリティ戦略本部を除く現役7組織・終了10組織（`is_closed=1`）を内閣官房（`CAS`）配下に登録。全195開催回・末端PDF資料1,682件・スクレイピングルール（`tpl-parent-table-direct`）を連動反映し、`manual_lock=1` で保護。併せてリモート由来の2099ダミー日付（`mof-1135`）およびPPCグローバルナビ重複（`?ref=gnavi`）を是正。 | **新規17会議体・195開催回・1,682資料登録、統合10ケース＋単体14種完全合格** |
 
 ---
 
@@ -5193,3 +5194,35 @@ python testing/run_test_suite.py --all-layers : PASSED（統合10ケース＋全
 - **次回クロール時の新着検知・自動更新の挙動**: `--no-llm`（GitHub Actions 定時実行デフォルト）では LLM バッチ補完は呼ばれずオーバーヘッドゼロを維持し、`--llm` 有効時のみ異常スコア 45 以上の会議体が `weekly` (10回) / `monthly` (30回) 予算上限内でバッチ補完される。
 - **クローラー負荷への影響**: `diagnose_rules.py` はデフォルトでローカル `admin/pmhub.db` のみ参照（外部アクセスゼロ）であり、バッチLLM補完もワーカー取得済み HTML スニペットを使うため対象省庁サーバーへの追加HTTP通信を発生させない。
 - **今後の予定**: 次期 **Drop 154** にて `Track [Core-Policy-Filter]`（「重要政策会議のみ」クイック絞り込み機能）または `Track [Search]`（PMM 全文検索エンジン統合）の検討・実装を進める。
+
+### Drop 154: 国家サイバー統括室の会議体・開催回ワンストップ新規登録 & 品質ガード是正 (2026-12-02 完了)
+
+#### 1. 背景と目的
+- **国家サイバー統括室（`cyber.go.jp`）の網羅登録要請**:
+  ユーザーより、国家サイバー統括室の会議一覧ページ（`https://www.cyber.go.jp/council/index.html`）に掲載されている会議体および開催回の登録依頼を受領。
+- **ワンストップ原則（AGENTS.md §2-6）の遵守**:
+  既に登録済みの「サイバーセキュリティ戦略本部（`cas-cyber_security_honbu`）」を除く、開催回実績のある全 17 会議体（現役 7 組織・終了済み 10 組織）について、会議体マスター・全開催回・全配付資料 PDF・次回クロール用スクレイピングルールを一括登録・整備。
+
+#### 2. 主要な施策・修正内容
+1. **会議体マスター（`councils`）17組織の登録**:
+   - 所管省庁 `CAS`（内閣官房）、正規 ID 規約 `cas-cyber_*`（ハイフン1個・2セグメント）、`manual_lock = 1` で登録。
+   - 現役 7 組織（サイバーセキュリティ推進専門家会議、CISO等連絡会議、副CISO等連絡会議、重要インフラサイバーセキュリティ対策推進会議、同課長級会議、サイバーセキュリティ人材フレームワークに関する検討会、重要インフラサイバーセキュリティ研究会）および終了済み 10 組織（`is_closed = 1`：重要インフラ専門調査会、研究開発戦略専門調査会、普及啓発・人材育成専門調査会、各WG/サブWG、2020年大規模国際イベント有識者会議等）を網羅。
+2. **全 195 開催回・1,682 件の配付資料 PDF 登録**:
+   - 各会議体ページの `<h4>` 開催回見出しと直下リストから全開催回・開催日（和暦・西暦パース、誤記 `平成27年27年8月19日` 補正含む）と末端 PDF 資料 1,682 件を抽出・登録。
+   - `clean_material_name()` および `unicodedata.normalize('NFKC')` を適用し、すべて `manual_lock = 1` で保護。
+3. **スクレイピングルール（`scrapingRules`）の連動反映**:
+   - 全 17 会議体に標準テンプレート `tpl-parent-table-direct`＋`manualLock: true` を設定。
+4. **品質ゲート違反（ケース4）の同時是正**:
+   - 関税・外国為替等審議会（`mof-1135-20990101-014`）の `2099/01/01` 仮日付を実ページの正規日付（`2026/06/10`）へ補正。
+   - 個人情報保護委員会（`ppc-*`）のグローバルナビ（`?ref=gnavi`）誤吸い上げ重複レコード 3 件を除去。
+
+#### 3. 達成された指標・成果
+- **新規登録実績**:
+  - 新規会議体: **17 組織**（総会議体数 **1,920 組織**）
+  - 新規開催回: **195 開催回**
+  - 新規配付資料: **1,682 件**
+- **統合テストスイート（`testing/run_test_suite.py --all-layers`）**:
+  - 統合 10 ケース（リンク疎通確認 255 件 200 OK、重複・2099・康煕部首ゼロ、3者間同期一致）＋単体 14 種すべて完全合格。
+
+#### 4. 今後の課題・ネクストアクション
+- 現役 7 会議体における次回定期クロールでの新着開催回（第X+1回等）の自動検知・追記動作確認。
