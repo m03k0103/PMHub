@@ -2844,8 +2844,7 @@
       "name": "公共料金等専門調査会",
       "officialUrl": "https://www.cao.go.jp/consumer/kabusoshiki/kokyoryokin/index.html",
       "description": "電気・ガス・鉄道等の公共料金改定等について消費者の立場から適正性を検証・調査審議する専門調査会。",
-      "pastYearCount": 5,
-      "isNewlyDiscovered": true
+      "pastYearCount": 5
     },
     {
       "id": "cao-kourei_shakai_taisaku",
@@ -6125,7 +6124,8 @@
       "category": "WORKING_GROUP",
       "name": "プラットフォームにおけるデータ取扱いルールの実装に関するサブワーキンググループ",
       "officialUrl": "https://www.digital.go.jp/councils/data-platform-sub-wg",
-      "pastYearCount": 3
+      "pastYearCount": 3,
+      "isNewlyDiscovered": true
     },
     {
       "id": "digital-389",
@@ -6317,8 +6317,7 @@
       "category": "STUDY",
       "name": "デジタル庁情報システム調達改革検討会",
       "officialUrl": "https://www.digital.go.jp/councils/procurement-reform",
-      "pastYearCount": 9,
-      "isNewlyDiscovered": true
+      "pastYearCount": 9
     },
     {
       "id": "digital-423",
@@ -9955,7 +9954,7 @@
       "name": "食品安全委員会",
       "officialUrl": "https://www.fsc.go.jp/iinkai_annai/jisseki.html",
       "description": "食品安全委員会における食品安全委員会。",
-      "pastYearCount": 302,
+      "pastYearCount": 303,
       "isNewlyDiscovered": true
     },
     {
@@ -10393,6 +10392,15 @@
       "name": "海業推進全国協議会",
       "officialUrl": "https://www.jfa.maff.go.jp/j/keikaku/umigyo_kyougikai.html",
       "pastYearCount": 0
+    },
+    {
+      "id": "jsa-046_index",
+      "ministry": "JSA",
+      "category": "COUNCIL",
+      "name": "愛知・名古屋2026アジア・アジアパラ競技大会競技結果に関する検証会議",
+      "officialUrl": "https://www.mext.go.jp/sports/b_menu/shingi/046_index/index.html",
+      "pastYearCount": 0,
+      "isNewlyDiscovered": true
     },
     {
       "id": "jsa-2227",
@@ -12154,6 +12162,15 @@
       "pastYearCount": 0
     },
     {
+      "id": "mext-uchuu",
+      "ministry": "MEXT",
+      "category": "COMMITTEE",
+      "name": "宇宙開発委員会（2012年（平成24年）7月12日廃止）の一覧を見る",
+      "officialUrl": "http://warp.ndl.go.jp/info:ndljp/pid/11293659/www.mext.go.jp/b_menu/shingi/uchuu/index.htm",
+      "pastYearCount": 0,
+      "isNewlyDiscovered": true
+    },
+    {
       "id": "mhlw-1000",
       "ministry": "MHLW",
       "category": "SECTION",
@@ -12600,8 +12617,7 @@
       "category": "COUNCIL",
       "name": "脳死下での臓器提供事例に係る検証会議",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/other-kenkou_128512.html",
-      "pastYearCount": 49,
-      "isNewlyDiscovered": true
+      "pastYearCount": 49
     },
     {
       "id": "mhlw-2868",
@@ -12865,7 +12881,8 @@
       "category": "COMMITTEE",
       "name": "年金保険料の徴収体制強化等に関する専門委員会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_161422.html",
-      "pastYearCount": 6
+      "pastYearCount": 6,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-794",
@@ -12873,8 +12890,7 @@
       "category": "SECTION",
       "name": "企業年金・個人年金部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_163664_00006.html",
-      "pastYearCount": 41,
-      "isNewlyDiscovered": true
+      "pastYearCount": 41
     },
     {
       "id": "mhlw-795",
@@ -12922,7 +12938,8 @@
       "category": "SECTION",
       "name": "第3号被保険者不整合記録問題対策特別部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126728.html",
-      "pastYearCount": 5
+      "pastYearCount": 5,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-803",
@@ -13138,7 +13155,8 @@
       "category": "SECTION",
       "name": "医薬品等制度改正検討部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127718.html",
-      "pastYearCount": 10
+      "pastYearCount": 10,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-832",
@@ -13162,7 +13180,8 @@
       "category": "SECTION",
       "name": "感染症分科会予防接種部会ワクチン評価に関する小委員会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127721.html",
-      "pastYearCount": 6
+      "pastYearCount": 6,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-835",
@@ -13298,7 +13317,8 @@
       "category": "SECTION",
       "name": "科学技術部会再生医療の安全性確保と推進に関する専門委員会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127733.html",
-      "pastYearCount": 10
+      "pastYearCount": 10,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-852",
@@ -13546,7 +13566,8 @@
       "category": "COMMITTEE",
       "name": "次期国民健康づくり運動プラン策定専門委員会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127752.html",
-      "pastYearCount": 6
+      "pastYearCount": 6,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-883",
@@ -13562,7 +13583,8 @@
       "category": "WORKING_GROUP",
       "name": "歯科口腔保健の推進に関する専門委員会ワーキンググループ",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127754.html",
-      "pastYearCount": 4
+      "pastYearCount": 4,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-885",
@@ -13898,7 +13920,8 @@
       "category": "SECTION",
       "name": "労働条件分科会有期雇用特別部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-rousei_172430.html",
-      "pastYearCount": 9
+      "pastYearCount": 9,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-930",
@@ -14490,8 +14513,7 @@
       "category": "STUDY",
       "name": "国民年金第3号被保険者制度等に関する検討会",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_75817.html",
-      "pastYearCount": 3,
-      "isNewlyDiscovered": true
+      "pastYearCount": 3
     },
     {
       "id": "mhlw-engo_shinsa",
@@ -15092,8 +15114,7 @@
       "name": "社会保障審議会 医療保険部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_28708.html",
       "description": "厚生労働省社会保障審議会における医療保険部会。",
-      "pastYearCount": 38,
-      "isNewlyDiscovered": true
+      "pastYearCount": 38
     },
     {
       "id": "mhlw-shakai_hosho_kaigo_hoken",
@@ -15111,8 +15132,7 @@
       "name": "社会保障審議会 介護給付費分科会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126698_00022.html",
       "description": "厚生労働省社会保障審議会における社会保障審議会 介護給付費分科会。",
-      "pastYearCount": 83,
-      "isNewlyDiscovered": true
+      "pastYearCount": 83
     },
     {
       "id": "mhlw-shakai_hosho_nenkin",
@@ -18698,8 +18718,7 @@
       "category": "COUNCIL",
       "name": "OECD税務長官会議",
       "officialUrl": "https://www.nta.go.jp/taxes/shiraberu/kokusai/fta/index.htm",
-      "pastYearCount": 7,
-      "isNewlyDiscovered": true
+      "pastYearCount": 7
     },
     {
       "id": "nta-idenshi",
@@ -19254,7 +19273,8 @@
       "category": "COMMITTEE",
       "name": "水源林造成事業評価委員会",
       "officialUrl": "https://www.rinya.maff.go.jp/j/seibi/suigenrin/hyouka/index.html",
-      "pastYearCount": 7
+      "pastYearCount": 7,
+      "isNewlyDiscovered": true
     },
     {
       "id": "smea-043haifu",
@@ -19343,6 +19363,14 @@
       "name": "商工中金の在り方検討会",
       "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/syokoutyukinarikata/180111syokoutyukinarikata.html",
       "pastYearCount": 0
+    },
+    {
+      "id": "smea-190424smartsme",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "name": "平成31年",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/smartsme/190424smartsme.html",
+      "pastYearCount": 1
     },
     {
       "id": "smea-keiei_bansou",
@@ -19524,7 +19552,6 @@
       "name": "第153回 脳死下での臓器提供事例に係る検証会議",
       "date": "2026/12/04",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/other-kenkou_128512.html",
-      "isNewlyDiscovered": true,
       "materials": []
     },
     {
@@ -19565,7 +19592,6 @@
       "name": "第223回 社会保障審議会 医療保険部会",
       "date": "2026/12/03",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_28708.html",
-      "isNewlyDiscovered": true,
       "materials": []
     },
     {
@@ -19599,6 +19625,36 @@
       "date": "2026/12/02",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/index_13914.html",
       "materials": []
+    },
+    {
+      "id": "fsc-honkaigi-20261201-1044",
+      "councilId": "fsc-honkaigi",
+      "name": "第1044回 食品安全委員会",
+      "date": "2026/12/01",
+      "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20261201fsc",
+      "isNewlyDiscovered": true,
+      "materials": [
+        {
+          "name": "議事次第",
+          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20261201fsc&fileId=010"
+        },
+        {
+          "name": "座席表",
+          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20261201fsc&fileId=020"
+        },
+        {
+          "name": "資料1_農薬第二専門調査会における審議結果について<トルクロホスメチル>",
+          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20261201fsc&fileId=100"
+        },
+        {
+          "name": "資料2_農薬に係る食品健康影響評価の審議結果について<イプトリアゾピリド>",
+          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20261201fsc&fileId=200"
+        },
+        {
+          "name": "議事概要",
+          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20261201fsc&fileId=900"
+        }
+      ]
     },
     {
       "id": "mhlw-2857-20261201-027",
@@ -19819,7 +19875,6 @@
       "name": "第94回 公共料金等専門調査会",
       "date": "2026/11/27",
       "officialUrl": "https://www.cao.go.jp/consumer/kabusoshiki/kokyoryokin/senmon/094/shiryou/index.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -20998,7 +21053,6 @@
       "name": "第19回OECD税務長官会議(FTA)コミュニケ(2026年11月25日 於:ブラジル)",
       "date": "2026/11/25",
       "officialUrl": "https://www.nta.go.jp/taxes/shiraberu/kokusai/fta/press/20261126.htm",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "コミュニケの仮訳【",
@@ -21804,7 +21858,6 @@
       "name": "令和8年度(2026年度)デジタル庁情報システム調達改革検討会(第3回)",
       "date": "2026/11/18",
       "officialUrl": "https://www.digital.go.jp/councils/procurement-reform/FY2026/35785e8e-40a4-4ee5-a4d2-77b27d476375",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -227191,8 +227244,8 @@
     "cas-zensedai_hosyo",
     "mof-zaiseiseido_bunkakai"
   ],
-  "lastCrawlTime": "2026/12/01 09:43",
+  "lastCrawlTime": "2026/12/02 13:36",
   "hasArchive": true,
-  "totalMeetingsCount": 25790,
-  "totalMaterialsCount": 163886
+  "totalMeetingsCount": 25792,
+  "totalMaterialsCount": 163894
 }
