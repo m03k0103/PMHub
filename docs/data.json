@@ -5940,7 +5940,7 @@
       "category": "COUNCIL",
       "name": "補償金・優生手術等一時金認定審査部会",
       "officialUrl": "https://www.cfa.go.jp/councils/hoshokin-yuseishujutsu/",
-      "pastYearCount": 22,
+      "pastYearCount": 0,
       "isNewlyDiscovered": true
     },
     {
@@ -6117,7 +6117,8 @@
       "category": "WORKING_GROUP",
       "name": "トラストを確保したDX推進サブワーキンググループ",
       "officialUrl": "https://www.digital.go.jp/councils/trust-dx-sub-wg",
-      "pastYearCount": 12
+      "pastYearCount": 12,
+      "isClosed": true
     },
     {
       "id": "digital-388",
@@ -6125,7 +6126,8 @@
       "category": "WORKING_GROUP",
       "name": "プラットフォームにおけるデータ取扱いルールの実装に関するサブワーキンググループ",
       "officialUrl": "https://www.digital.go.jp/councils/data-platform-sub-wg",
-      "pastYearCount": 3
+      "pastYearCount": 3,
+      "isClosed": true
     },
     {
       "id": "digital-389",
@@ -6133,7 +6135,8 @@
       "category": "COMMITTEE",
       "name": "EBPM推進委員会",
       "officialUrl": "https://www.digital.go.jp/councils/ebpm",
-      "pastYearCount": 0
+      "pastYearCount": 0,
+      "isClosed": true
     },
     {
       "id": "digital-390",
@@ -6141,7 +6144,8 @@
       "category": "COMMITTEE",
       "name": "EBPM推進委員会幹事会",
       "officialUrl": "https://www.digital.go.jp/councils/ebpm-executive",
-      "pastYearCount": 0
+      "pastYearCount": 0,
+      "isClosed": true
     },
     {
       "id": "digital-392",
@@ -6149,7 +6153,8 @@
       "category": "WORKING_GROUP",
       "name": "デジタル関係制度改革検討会 デジタル法制ワーキンググループ",
       "officialUrl": "https://www.digital.go.jp/councils/digital-system-reform-wg-legal-practice",
-      "pastYearCount": 6
+      "pastYearCount": 6,
+      "isClosed": true
     },
     {
       "id": "digital-393",
@@ -6157,7 +6162,8 @@
       "category": "STUDY",
       "name": "デジタル関係制度改革検討会 テクノロジーベースの規制改革推進委員会",
       "officialUrl": "https://www.digital.go.jp/councils/digital-system-reform-technology-based-regulatory-reform",
-      "pastYearCount": 7
+      "pastYearCount": 7,
+      "isClosed": true
     },
     {
       "id": "digital-394",
@@ -6165,7 +6171,8 @@
       "category": "SECTION",
       "name": "デジタル臨時行政調査会作業部会",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg",
-      "pastYearCount": 26
+      "pastYearCount": 26,
+      "isClosed": true
     },
     {
       "id": "digital-395",
@@ -6173,7 +6180,8 @@
       "category": "SECTION",
       "name": "デジタル臨時行政調査会作業部会 法制事務のデジタル化検討チーム",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg-legal-practice-team",
-      "pastYearCount": 0
+      "pastYearCount": 0,
+      "isClosed": true
     },
     {
       "id": "digital-396",
@@ -6181,7 +6189,8 @@
       "category": "SECTION",
       "name": "デジタル臨時行政調査会作業部会 テクノロジーベースの規制改革推進委員会",
       "officialUrl": "https://www.digital.go.jp/councils/administrative-research-wg-technology_based_regulatory_reform",
-      "pastYearCount": 8
+      "pastYearCount": 8,
+      "isClosed": true
     },
     {
       "id": "digital-397",
@@ -6472,6 +6481,16 @@
       "pastYearCount": 2
     },
     {
+      "id": "digital-administrative_research",
+      "ministry": "DIGITAL",
+      "category": "審議会等",
+      "name": "デジタル臨時行政調査会",
+      "officialUrl": "https://www.digital.go.jp/councils/administrative-research",
+      "pastYearCount": 0,
+      "isClosed": true,
+      "closedReason": "廃止（デジタル庁公式ページにて廃止表記）"
+    },
+    {
       "id": "digital-agile_kentoukai",
       "ministry": "DIGITAL",
       "category": "COUNCIL",
@@ -6488,11 +6507,27 @@
       "pastYearCount": 0
     },
     {
+      "id": "digital-ai_digital_expert",
+      "ministry": "DIGITAL",
+      "category": "審議会等",
+      "name": "AI・デジタル改革推進専門調査会",
+      "officialUrl": "https://www.digital.go.jp/councils/ai-digital-expert",
+      "pastYearCount": 0
+    },
+    {
       "id": "digital-atena_kanri_wt",
       "ministry": "DIGITAL",
       "category": "STUDY",
       "name": "地方公共団体の基幹業務システムの統一・標準化に関する共通機能等技術要件検討会 宛名管理ワーキングチーム",
       "officialUrl": "https://www.digital.go.jp/councils/local-governments-common-features-identification-management-wt",
+      "pastYearCount": 0
+    },
+    {
+      "id": "digital-base_registry",
+      "ministry": "DIGITAL",
+      "category": "審議会等",
+      "name": "ベース・レジストリ推進有識者会合",
+      "officialUrl": "https://www.digital.go.jp/councils/base-registry-advisory-board",
       "pastYearCount": 0
     },
     {
@@ -6528,6 +6563,22 @@
       "pastYearCount": 1
     },
     {
+      "id": "digital-kyotsu",
+      "ministry": "DIGITAL",
+      "category": "審議会等",
+      "name": "国・地方デジタル共通基盤推進連絡協議会",
+      "officialUrl": "https://www.digital.go.jp/councils/kyotsu",
+      "pastYearCount": 0
+    },
+    {
+      "id": "digital-kyotsuwt",
+      "ministry": "DIGITAL",
+      "category": "審議会等",
+      "name": "国・地方デジタル共通基盤推進連絡協議会ワーキングチーム",
+      "officialUrl": "https://www.digital.go.jp/councils/kyotsuwt",
+      "pastYearCount": 0
+    },
+    {
       "id": "digital-kyoutsuu_kinou_gijutsu",
       "ministry": "DIGITAL",
       "category": "STUDY",
@@ -6558,6 +6609,24 @@
       "name": "地方公共団体情報システムにおける文字の標準化に関する有識者会議",
       "officialUrl": "https://www.digital.go.jp/councils/local-governments-character-specification-revise-experts-meeting",
       "pastYearCount": 1
+    },
+    {
+      "id": "digital-multi_stakeholder_dx",
+      "ministry": "DIGITAL",
+      "category": "審議会等",
+      "name": "デジタル改革に向けたマルチステークホルダーモデルの運用(処分通知等のデジタル化)",
+      "officialUrl": "https://www.digital.go.jp/councils/multi-stakeholder-model-for-digital-transformation",
+      "pastYearCount": 0
+    },
+    {
+      "id": "digital-mynumber_all_check",
+      "ministry": "DIGITAL",
+      "category": "審議会等",
+      "name": "マイナンバー情報総点検本部",
+      "officialUrl": "https://www.digital.go.jp/councils/mynumber-all-check",
+      "pastYearCount": 0,
+      "isClosed": true,
+      "closedReason": "廃止・終了（デジタル庁公式ページにて終了表記）"
     },
     {
       "id": "digital-oss_kentoukai",
@@ -9954,7 +10023,8 @@
       "name": "食品安全委員会",
       "officialUrl": "https://www.fsc.go.jp/iinkai_annai/jisseki.html",
       "description": "食品安全委員会における食品安全委員会。",
-      "pastYearCount": 303
+      "pastYearCount": 302,
+      "isNewlyDiscovered": true
     },
     {
       "id": "fsc-hyoukagijyutukikaku_wg",
@@ -14505,7 +14575,8 @@
       "category": "STUDY",
       "name": "国民年金第3号被保険者制度等に関する検討会",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_75817.html",
-      "pastYearCount": 3
+      "pastYearCount": 3,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-engo_shinsa",
@@ -15042,7 +15113,7 @@
       "name": "労働政策審議会 労働条件分科会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126969_00004.html",
       "description": "労働基準法、賃金支払確保法、労働時間制度等の労働条件全般に係る重要施策・法改正事項を調査審議する労働政策審議会の主要分科会。",
-      "pastYearCount": 32,
+      "pastYearCount": 29,
       "materials": [
         {
           "name": "参考資料No.1 労働条件分科会委員名簿［PDF形式：128KB］",
@@ -15117,7 +15188,7 @@
       "name": "社会保障審議会 介護保険部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734.html",
       "description": "厚生労働省社会保障審議会における社会保障審議会 介護保険部会。",
-      "pastYearCount": 52,
+      "pastYearCount": 49,
       "isNewlyDiscovered": true
     },
     {
@@ -15127,7 +15198,8 @@
       "name": "社会保障審議会 介護給付費分科会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126698_00022.html",
       "description": "厚生労働省社会保障審議会における社会保障審議会 介護給付費分科会。",
-      "pastYearCount": 83
+      "pastYearCount": 83,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-shakai_hosho_nenkin",
@@ -15145,7 +15217,7 @@
       "name": "社会保障審議会 生活保護基準部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126702.html",
       "description": "厚生労働省社会保障審議会における生活保護基準部会。",
-      "pastYearCount": 66,
+      "pastYearCount": 65,
       "isNewlyDiscovered": true
     },
     {
@@ -19655,6 +19727,35 @@
       ]
     },
     {
+      "id": "digital-ai_digital_expert-20261203-002",
+      "councilId": "digital-ai_digital_expert",
+      "name": "第2回 AI・デジタル改革推進専門調査会",
+      "date": "2026/12/03",
+      "officialUrl": "https://www.digital.go.jp/councils/ai-digital-expert/593ce00b-e109-4394-b879-79f42bc8e8c3",
+      "materials": [
+        {
+          "name": "議事次第",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/593ce00b-e109-4394-b879-79f42bc8e8c3/6d3886b0/20261203_meeting_ai-digital-expert_agenda.pdf"
+        },
+        {
+          "name": "【資料1】事務局説明資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/593ce00b-e109-4394-b879-79f42bc8e8c3/80d3823c/20261203_meeting_ai-digital-expert_outline_01.pdf"
+        },
+        {
+          "name": "【参考資料1】構成員からの御意見",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/593ce00b-e109-4394-b879-79f42bc8e8c3/541dd034/20261203_meeting_ai-digital-expert_outline_02.pdf"
+        },
+        {
+          "name": "【参考資料2】制度の在り方検討WG とりまとめ(案)概要",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/593ce00b-e109-4394-b879-79f42bc8e8c3/0383a2c2/20261203_meeting_ai-digital-expert_outline_03.pdf"
+        },
+        {
+          "name": "【参考資料3】規制改革推進会議における取組等",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/593ce00b-e109-4394-b879-79f42bc8e8c3/46fef462/20261203_meeting_ai-digital-expert_outline_04.pdf"
+        }
+      ]
+    },
+    {
       "id": "mhlw-2884-20261203-160",
       "councilId": "mhlw-2884",
       "name": "第160回 先進医療会議",
@@ -21285,6 +21386,35 @@
         {
           "name": "参考資料5:特別養子縁組の現状",
           "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/1bec26a7-8321-45ba-9868-613310514d00/2d010165/20261120_councils_shingikai_shakai_katei_tokubetsu-yoshi_1bec26a7_07.pdf"
+        }
+      ]
+    },
+    {
+      "id": "digital-ai_digital_expert-20261124-001",
+      "councilId": "digital-ai_digital_expert",
+      "name": "第1回 AI・デジタル改革推進専門調査会",
+      "date": "2026/11/24",
+      "officialUrl": "https://www.digital.go.jp/councils/ai-digital-expert/51c8f805-29b4-404e-8332-29d0d753708f",
+      "materials": [
+        {
+          "name": "議事次第",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/51c8f805-29b4-404e-8332-29d0d753708f/2ae89799/20261124_meeting_ai-digital-expert_agenda.pdf"
+        },
+        {
+          "name": "【資料1】AI・デジタル改革推進専門調査会の開催について",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/51c8f805-29b4-404e-8332-29d0d753708f/acf0104a/20261124_meeting_ai-digital-expert_outline_01.pdf"
+        },
+        {
+          "name": "【資料2】AI・デジタル改革推進専門調査会構成員名簿",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/51c8f805-29b4-404e-8332-29d0d753708f/af190f00/20261124_meeting_ai-digital-expert_outline_02.pdf"
+        },
+        {
+          "name": "【資料3】AI・デジタル改革推進会議 運営要領",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/51c8f805-29b4-404e-8332-29d0d753708f/b11d2cef/20261124_meeting_ai-digital-expert_outline_03.pdf"
+        },
+        {
+          "name": "【資料4】事務局説明資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/51c8f805-29b4-404e-8332-29d0d753708f/ebdfec23/20261124_meeting_ai-digital-expert_outline_04.pdf"
         }
       ]
     },
@@ -32081,6 +32211,43 @@
       ]
     },
     {
+      "id": "digital-kyotsu-20261006-008",
+      "councilId": "digital-kyotsu",
+      "name": "第8回 国・地方デジタル共通基盤推進連絡協議会",
+      "date": "2026/10/06",
+      "officialUrl": "https://www.digital.go.jp/councils/kyotsu/d28b2235-3290-4d80-8a08-c992fceda49d",
+      "materials": [
+        {
+          "name": "資料1_共通化の対象選定に向けた令和8年度の対象候補の選定及び作業依頼について(案)(デジタル庁提出資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d28b2235-3290-4d80-8a08-c992fceda49d/56a02ee1/20261006_meeting_kyotsu_docs_01.pdf"
+        },
+        {
+          "name": "議事要旨",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d28b2235-3290-4d80-8a08-c992fceda49d/4d93aa4f/20261006_meeting_kyotsu_docs_02.pdf"
+        },
+        {
+          "name": "参考資料1_国・地方デジタル共通基盤推進連絡協議会の開催について(関係省庁等申合せ)(デジタル庁提出資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d28b2235-3290-4d80-8a08-c992fceda49d/9a95acc6/20261006_meeting_kyotsu_docs_03.pdf"
+        },
+        {
+          "name": "参考資料2_共通化候補(令和8年度選定分(=第3クール分))案について(デジタル庁提出資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d28b2235-3290-4d80-8a08-c992fceda49d/403b2c53/20261006_meeting_kyotsu_docs_04.pdf"
+        },
+        {
+          "name": "参考資料3-1_共通化候補(令和8年度選定分(=第3クール分))案に対する地方公共団体からの意見等の概要について(デジタル庁提出資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d28b2235-3290-4d80-8a08-c992fceda49d/9157852b/20261006_meeting_kyotsu_docs_05.pdf"
+        },
+        {
+          "name": "参考資料3-2_共通化候補(令和8年度選定分(=第3クール分))案に対する地方公共団体からの意見について(デジタル庁提出資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d28b2235-3290-4d80-8a08-c992fceda49d/f21ed5b3/20261006_meeting_kyotsu_docs_06.pdf"
+        },
+        {
+          "name": "参考資料4_今後の進め方について(デジタル庁提出資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d28b2235-3290-4d80-8a08-c992fceda49d/b90aa345/20261006_meeting_kyotsu_docs_07.pdf"
+        }
+      ]
+    },
+    {
       "id": "fsc-honkaigi-20261006-1038",
       "councilId": "fsc-honkaigi",
       "name": "第1038回 食品安全委員会",
@@ -32875,6 +33042,43 @@
         {
           "name": "議事録",
           "url": "https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai8/gijiroku.pdf"
+        }
+      ]
+    },
+    {
+      "id": "digital-kyotsuwt-20261001-016",
+      "councilId": "digital-kyotsuwt",
+      "name": "第16回 国・地方デジタル共通基盤推進連絡協議会ワーキングチーム",
+      "date": "2026/10/01",
+      "officialUrl": "https://www.digital.go.jp/councils/kyotsuwt/b152169b-f876-4d57-9cd9-2b3a211d3826",
+      "materials": [
+        {
+          "name": "資料1-1_共通化推進方針案に対する地方公共団体からの意見等について(デジタル庁戦略・組織グループ提出資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b152169b-f876-4d57-9cd9-2b3a211d3826/5b42d6f4/20261001_meeting_kyotsuwt_docs_01.pdf"
+        },
+        {
+          "name": "資料1-2_共通化候補(令和8年度選定分(=第3クール分))案に対する地方公共団体からの意見について(デジタル庁戦略・組織グループ提出資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b152169b-f876-4d57-9cd9-2b3a211d3826/5ba98d2c/20261001_meeting_kyotsuwt_docs_02.pdf"
+        },
+        {
+          "name": "資料2_共通化の対象選定に向けた令和8年度の対象候補の選定及び作業依頼について(案)(デジタル庁戦略・組織グループ提出資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b152169b-f876-4d57-9cd9-2b3a211d3826/4bf7b5d8/20261001_meeting_kyotsuwt_docs_03.pdf"
+        },
+        {
+          "name": "資料3_今後の進め方について(デジタル庁戦略・組織グループ提出資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b152169b-f876-4d57-9cd9-2b3a211d3826/8d6db5d9/20261001_meeting_kyotsuwt_docs_04.pdf"
+        },
+        {
+          "name": "議事要旨",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b152169b-f876-4d57-9cd9-2b3a211d3826/6abc554d/20261001_meeting_kyotsuwt_docs_07.pdf"
+        },
+        {
+          "name": "参考資料1_国・地方デジタル共通基盤推進連絡協議会の開催について(関係省庁等申合せ)(デジタル庁戦略・組織グループ提出資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b152169b-f876-4d57-9cd9-2b3a211d3826/b426ff79/20261001_meeting_kyotsuwt_docs_05.pdf"
+        },
+        {
+          "name": "参考資料2_ワーキングチーム運営要領(デジタル庁戦略・組織グループ提出資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b152169b-f876-4d57-9cd9-2b3a211d3826/848b0ecd/20261001_meeting_kyotsuwt_docs_06.pdf"
         }
       ]
     },
@@ -74641,6 +74845,27 @@
       ]
     },
     {
+      "id": "digital-base_registry-20260611-006",
+      "councilId": "digital-base_registry",
+      "name": "第6回 ベース・レジストリ推進有識者会合",
+      "date": "2026/06/11",
+      "officialUrl": "https://www.digital.go.jp/councils/base-registry-advisory-board/a165d4be-6d0e-45fc-ab2d-6a08b2c7cb9d",
+      "materials": [
+        {
+          "name": "議事次第(第6回)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/a165d4be-6d0e-45fc-ab2d-6a08b2c7cb9d/38fb448a/20260611_base-registry-advisory-board_6th_agenda.pdf"
+        },
+        {
+          "name": "【資料1】公的基礎情報データベース整備改善計画(案)(概要)(事務局説明資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/a165d4be-6d0e-45fc-ab2d-6a08b2c7cb9d/f137a7fb/20260611_base-registry-advisory-board_6th_outline_01.pdf"
+        },
+        {
+          "name": "【資料2】公的基礎情報データベース整備改善計画(案)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/a165d4be-6d0e-45fc-ab2d-6a08b2c7cb9d/2c3aacfe/20260611_base-registry-advisory-board_6th_outline_02.pdf"
+        }
+      ]
+    },
+    {
       "id": "fsa-chuugoku_kinyu-20260611-014",
       "councilId": "fsa-chuugoku_kinyu",
       "name": "第14回中国金融研究会",
@@ -94693,6 +94918,35 @@
       ]
     },
     {
+      "id": "digital-base_registry-20260330-005",
+      "councilId": "digital-base_registry",
+      "name": "第5回 ベース・レジストリ推進有識者会合",
+      "date": "2026/03/30",
+      "officialUrl": "https://www.digital.go.jp/councils/base-registry-advisory-board/38114226-507b-4df1-b94a-def9acbae0b5",
+      "materials": [
+        {
+          "name": "議事次第(第5回)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/38114226-507b-4df1-b94a-def9acbae0b5/ee466c85/20260330_base-registry-advisory-board_5th_agenda.pdf"
+        },
+        {
+          "name": "【資料1】外国人の受入れ・秩序ある共生のための総合的対応策も踏まえた不動産ベース・レジストリの今後の方針について(事務局説明資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/38114226-507b-4df1-b94a-def9acbae0b5/37f99e08/20260330_base-registry-advisory-board_5th_outline_01.pdf"
+        },
+        {
+          "name": "【資料2】法人ベース・レジストリの今後の在り方について(事務局説明資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/38114226-507b-4df1-b94a-def9acbae0b5/be7c5c98/20260330_base-registry-advisory-board_5th_outline_02.pdf"
+        },
+        {
+          "name": "【資料3】アドレス・ベース・レジストリの今後の方針について",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/38114226-507b-4df1-b94a-def9acbae0b5/1647c887/20260330_base-registry-advisory-board_5th_outline_03.pdf"
+        },
+        {
+          "name": "議事録等",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/38114226-507b-4df1-b94a-def9acbae0b5/12614377/20260330_base-registry-advisory-board_5th_outline_04.pdf"
+        }
+      ]
+    },
+    {
       "id": "fsc-nouyaku_dai2-20260330-048",
       "councilId": "fsc-nouyaku_dai2",
       "name": "第48回農薬第二専門調査会",
@@ -114067,6 +114321,39 @@
         {
           "name": "議事録",
           "url": "https://www.cas.go.jp/jp/seisakukaigi/titeki2/kokusai_hyoujun/gijisidai/dai9/gijiroku.pdf"
+        }
+      ]
+    },
+    {
+      "id": "digital-base_registry-20260218-004",
+      "councilId": "digital-base_registry",
+      "name": "第4回 ベース・レジストリ推進有識者会合",
+      "date": "2026/02/18",
+      "officialUrl": "https://www.digital.go.jp/councils/base-registry-advisory-board/f66f277e-4fcb-41da-b3b8-20cbe8b02cdf",
+      "materials": [
+        {
+          "name": "議事次第(第4回)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/f66f277e-4fcb-41da-b3b8-20cbe8b02cdf/c91980d9/20260218_base-registry-advisory-board_4th_agenda.pdf"
+        },
+        {
+          "name": "【資料1】ベース・レジストリ推進有識者会合構成員等の変更について",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/f66f277e-4fcb-41da-b3b8-20cbe8b02cdf/6f0988be/20260218_base-registry-advisory-board_4th_outline_01.pdf"
+        },
+        {
+          "name": "【資料2】法人ベース・レジストリの計画策定以降の検討状況について(事務局説明資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/f66f277e-4fcb-41da-b3b8-20cbe8b02cdf/74b60708/20260218_base-registry-advisory-board_4th_outline_02.pdf"
+        },
+        {
+          "name": "【資料3】不動産ベース・レジストリにおける地図の取扱いについて(事務局説明資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/f66f277e-4fcb-41da-b3b8-20cbe8b02cdf/1e604015/20260218_base-registry-advisory-board_4th_outline_03.pdf"
+        },
+        {
+          "name": "【資料4】「町字」より下位のデータ整備の方針について(事務局説明資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/f66f277e-4fcb-41da-b3b8-20cbe8b02cdf/63534bb2/20260218_base-registry-advisory-board_4th_outline_04.pdf"
+        },
+        {
+          "name": "議事録等",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/f66f277e-4fcb-41da-b3b8-20cbe8b02cdf/67201831/20260218_base-registry-advisory-board_4th_outline_05.pdf"
         }
       ]
     },
@@ -185230,6 +185517,51 @@
       ]
     },
     {
+      "id": "digital-base_registry-20250526-003",
+      "councilId": "digital-base_registry",
+      "name": "第3回 ベース・レジストリ推進有識者会合",
+      "date": "2025/05/26",
+      "officialUrl": "https://www.digital.go.jp/councils/base-registry-advisory-board/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0",
+      "materials": [
+        {
+          "name": "議事次第(第3回)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/bcdbd278/20250526_base-registry-advisory-board_3rd_agenda.pdf"
+        },
+        {
+          "name": "【資料1】公的基礎情報データベース整備改善計画(案)に関するご指摘と修正案について(事務局説明資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/d02768ba/20250526_base-registry-advisory-board_3rd_outline_01.pdf"
+        },
+        {
+          "name": "【資料2】公的基礎情報データベース整備改善計画(案)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/a1230650/20250526_base-registry-advisory-board_3rd_outline_02.pdf"
+        },
+        {
+          "name": "【資料3】日本土地家屋調査士連合会提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/c9a1f0dd/20250526_base-registry-advisory-board_3rd_outline_03.pdf"
+        },
+        {
+          "name": "【資料4】法人ベース・レジストリの民間利用に関するこれまでのご指摘について(事務局説明資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/c85910be/20250526_base-registry-advisory-board_3rd_outline_04.pdf"
+        },
+        {
+          "name": "【資料5】フリー株式会社提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/76a1b93d/20250526_base-registry-advisory-board_3rd_outline_05.pdf"
+        },
+        {
+          "name": "【資料6】シンプルフォーム株式会社提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/d7360869/20250526_base-registry-advisory-board_3rd_outline_06.pdf"
+        },
+        {
+          "name": "【資料7】今後の検討スケジュールについて(事務局説明資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/20625724/20250526_base-registry-advisory-board_3rd_outline_07.pdf"
+        },
+        {
+          "name": "議事録等",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/10af78d6/20250526_base-registry-advisory-board_3rd_outline_08%201.pdf"
+        }
+      ]
+    },
+    {
       "id": "fsc-tenkabutu-20250526-202",
       "councilId": "fsc-tenkabutu",
       "name": "第202回 添加物専門調査会",
@@ -190084,6 +190416,59 @@
         {
           "name": "議事録(PDF/531KB)",
           "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/3ceb48ed-aee1-46ce-82a8-b2d56a8e05a4/ad2aed7f/20250521_councils_shingikai_3ceb48ed_12.pdf"
+        }
+      ]
+    },
+    {
+      "id": "digital-base_registry-20250425-002",
+      "councilId": "digital-base_registry",
+      "name": "第2回 ベース・レジストリ推進有識者会合",
+      "date": "2025/04/25",
+      "officialUrl": "https://www.digital.go.jp/councils/base-registry-advisory-board/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef",
+      "materials": [
+        {
+          "name": "議事次第(第2回)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/22eeeddf/20250425_base-registry-advisory-board_agenda_01.pdf"
+        },
+        {
+          "name": "【資料1】ベース・レジストリ推進有識者会合の開催について",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/9642d00e/20250425_base-registry-advisory-board_outline_01.pdf"
+        },
+        {
+          "name": "【資料2】公的基礎情報データベース整備改善計画案(法人ベース・レジストリ)について(事務局説明資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/cb45dda6/20250425_base-registry-advisory-board_outline_02.pdf"
+        },
+        {
+          "name": "【資料3】公的基礎情報データベース整備改善計画案",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/e190a9f2/20250425_base-registry-advisory-board_outline_03.pdf"
+        },
+        {
+          "name": "【資料4】法人ベース・レジストリの整備に向けた制度的な対応について(事務局説明資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/671b6a95/20250425_base-registry-advisory-board_outline_04.pdf"
+        },
+        {
+          "name": "【資料5】ベース・レジストリにおける地図の取扱いとアドレス・ベース・レジストリにおけるレジストリの範囲について(事務局説明資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/ae6b13df/20250425_base-registry-advisory-board_outline_05.pdf"
+        },
+        {
+          "name": "【資料6】商業法人・不動産登記データに係る「外字」の取扱いについて(事務局説明資料)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/60b43962/20250425_base-registry-advisory-board_outline_06.pdf"
+        },
+        {
+          "name": "【資料7】京都産業大学原田シニアディレクター(元京都府CIO)提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/1fd3b170/20250425_base-registry-advisory-board_outline_07.pdf"
+        },
+        {
+          "name": "【資料8】国税庁提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/499ca0a9/20250425_base-registry-advisory-board_outline_08.pdf"
+        },
+        {
+          "name": "【資料9】デジタル庁提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/88c62ef2/20250425_base-registry-advisory-board_outline_09.pdf"
+        },
+        {
+          "name": "議事録等",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/9d8266e3/20250425_base-registry-advisory-board_2nd_outline_10.pdf"
         }
       ]
     },
@@ -195149,6 +195534,71 @@
         {
           "name": "障害者に対する偏見や差別のない共生社会の実現に向けた対策推進本部 資料 (kanjikai_gijigaiyou)",
           "url": "https://www.cas.go.jp/jp/seisaku/kyouseishakai/kanjikai_dai8/kanjikai_gijigaiyou.pdf"
+        }
+      ]
+    },
+    {
+      "id": "digital-base_registry-20250331-001",
+      "councilId": "digital-base_registry",
+      "name": "第1回 ベース・レジストリ推進有識者会合",
+      "date": "2025/03/31",
+      "officialUrl": "https://www.digital.go.jp/councils/base-registry-advisory-board/4124132b-4ad2-41b1-8890-459ba5e76367",
+      "materials": [
+        {
+          "name": "議事次第(第1回)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/755c5e12/20250331_base-registry-advisory-board_1st_outline_01.pdf"
+        },
+        {
+          "name": "【資料1】ベース・レジストリ推進有識者会合の開催について",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/0596572c/20250331_base-registry-advisory-board_1st_outline_02.pdf"
+        },
+        {
+          "name": "【資料2】ベース・レジストリ推進有識者会合 運営要領",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/a63b5014/20250331_base-registry-advisory-board_1st_outline_03.pdf"
+        },
+        {
+          "name": "【資料3】これまでの検討と今後の検討項目(案)について",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/dc34b04e/20250331_base-registry-advisory-board_1st_outline_04.pdf"
+        },
+        {
+          "name": "【資料4】公的基礎情報データベース整備改善計画の骨子(案)について",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/6cb05f0a/20250331_base-registry-advisory-board_1st_outline_05.pdf"
+        },
+        {
+          "name": "【資料5】アドレス・ベース・レジストリにおける「町字」より下位の情報の取扱いについて",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/72856b95/20250331_base-registry-advisory-board_1st_outline_06.pdf"
+        },
+        {
+          "name": "【資料6】エヌ・ティ・ティインフラネット株式会社提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/0b6b8034/20250331_base-registry-advisory-board_1st_outline_07.pdf"
+        },
+        {
+          "name": "【資料7】箕面市提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/ae941d81/20250331_base-registry-advisory-board_1st_outline_08.pdf"
+        },
+        {
+          "name": "【資料8】不動産登記ベース・レジストリにおける地図の取扱いについて",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/e923dfb4/20250331_base-registry-advisory-board_1st_outline_09.pdf"
+        },
+        {
+          "name": "【資料9】ひたちなか市提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/bd903b37/20250331_base-registry-advisory-board_1st_outline_10.pdf"
+        },
+        {
+          "name": "【資料10】和歌山県提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/2c608a85/20250331_base-registry-advisory-board_1st_outline_11.pdf"
+        },
+        {
+          "name": "【資料11】国税庁提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/a44be094/20250331_base-registry-advisory-board_1st_outline_12.pdf"
+        },
+        {
+          "name": "【資料12】資源エネルギー庁提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/6e4a1302/20250331_base-registry-advisory-board_1st_outline_13.pdf"
+        },
+        {
+          "name": "議事録等",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/70f4beb1/20250331_base-registry-advisory-board_1st_outline_01.pdf"
         }
       ]
     },
@@ -227019,287 +227469,6 @@
           "url": "https://www.nta.go.jp/about/council/shingikai/241203/shiryo/pdf/meibo.pdf"
         }
       ]
-    },
-    {
-      "id": "fsa-kinyu_sustainability_wg-20241202-005",
-      "councilId": "fsa-kinyu_sustainability_wg",
-      "name": "第5回 サステナビリティ情報の開示と保証のあり方に関するワーキング・グループ",
-      "date": "2024/12/02",
-      "round": 5,
-      "officialUrl": "https://www.fsa.go.jp/singi/singi_kinyu/sustainability_disclose_wg/shiryou/20241202.html",
-      "materials": [
-        {
-          "name": "事務局説明資料",
-          "url": "https://www.fsa.go.jp/singi/singi_kinyu/sustainability_disclose_wg/shiryou/20241202/01.pdf"
-        },
-        {
-          "name": "参考資料",
-          "url": "https://www.fsa.go.jp/singi/singi_kinyu/sustainability_disclose_wg/shiryou/20241202/02.pdf"
-        },
-        {
-          "name": "議事録",
-          "url": "https://www.fsa.go.jp/singi/singi_kinyu/sustainability_disclose_wg/gijiroku/20241202.html"
-        }
-      ]
-    },
-    {
-      "id": "fsc-nouyaku_dai4-20241202-038",
-      "councilId": "fsc-nouyaku_dai4",
-      "name": "第38回農薬第四専門調査会",
-      "date": "2024/12/02",
-      "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20241202no1",
-      "materials": [
-        {
-          "name": "議事次第",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241202no1&fileId=010"
-        },
-        {
-          "name": "座席表",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241202no1&fileId=020"
-        },
-        {
-          "name": "農薬第四専門調査会 専門委員等名簿",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241202no1&fileId=030"
-        },
-        {
-          "name": "議事録",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241202no1&fileId=210"
-        },
-        {
-          "name": "議事概要",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241202no1&fileId=310"
-        }
-      ]
-    },
-    {
-      "id": "meti-sankoshin_hoan_shohi_carbon_dioxide-20241202-002",
-      "councilId": "meti-sankoshin_hoan_shohi_carbon_dioxide",
-      "name": "第2回 産業構造審議会 保安・消費生活用品安全分科会 二酸化炭素貯留事業等安全小委員会",
-      "date": "2024/12/02",
-      "officialUrl": "https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/carbon_dioxide/002.html",
-      "materials": [
-        {
-          "name": "資料1 議事次第(PDF形式:90KB)",
-          "url": "https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/carbon_dioxide/pdf/002_01_00.pdf"
-        },
-        {
-          "name": "資料2 委員名簿(PDF形式:111KB)",
-          "url": "https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/carbon_dioxide/pdf/002_02_00.pdf"
-        },
-        {
-          "name": "資料3 石油資源開発の国内CCSプロジェクトにおける地上設備(導管・貯留)について(石油資源開発株式会社)(PDF形式:1,512KB)",
-          "url": "https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/carbon_dioxide/pdf/002_03_00.pdf"
-        },
-        {
-          "name": "資料4 CO2導管輸送施設概要(JX石油開発株式会社)(PDF形式:820KB)",
-          "url": "https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/carbon_dioxide/pdf/002_04_00.pdf"
-        },
-        {
-          "name": "資料5 首都圏CCS事業における導管輸送事業の概要(株式会社INPEX)(PDF形式:1,614KB)",
-          "url": "https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/carbon_dioxide/pdf/002_05_00.pdf"
-        },
-        {
-          "name": "資料6 液化炭酸ガスの性質と危険性(一般社団法人日本産業・医療ガス協会)(PDF形式:1,875KB)",
-          "url": "https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/carbon_dioxide/pdf/002_06_00.pdf"
-        },
-        {
-          "name": "資料7 CO2パイプラインに関する事故情報(特別民間法人高圧ガス保安協会)(PDF形式:1,557KB)",
-          "url": "https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/carbon_dioxide/pdf/002_07_00.pdf"
-        },
-        {
-          "name": "資料8 ISO 27913:2024Pipeline transportation systems(公益財団法人地球環境産業技術研究機構)(PDF形式:1,249KB)",
-          "url": "https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/carbon_dioxide/pdf/002_08_00.pdf"
-        },
-        {
-          "name": "資料9 CO2導管輸送事業において考慮すべきハザードについて(案)(事務局資料)(PDF形式:91KB)",
-          "url": "https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/carbon_dioxide/pdf/002_09_00.pdf"
-        },
-        {
-          "name": "参考資料 導管輸送事業の保安規制の枠組み(PDF形式:573KB)",
-          "url": "https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/carbon_dioxide/pdf/002_s01_00.pdf"
-        },
-        {
-          "name": "議事要旨(PDF形式:227KB)",
-          "url": "https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/carbon_dioxide/pdf/002_gijiyoshi.pdf"
-        },
-        {
-          "name": "議事録(PDF形式:545KB)",
-          "url": "https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/carbon_dioxide/pdf/002_gijiroku.pdf"
-        }
-      ]
-    },
-    {
-      "id": "mhlw-794-20241202-038",
-      "councilId": "mhlw-794",
-      "name": "第38回 企業年金・個人年金部会",
-      "date": "2024/12/02",
-      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_51333.html",
-      "materials": [
-        {
-          "name": "議事次第[53KB]",
-          "url": "https://www.mhlw.go.jp/content/10600000/001342950.pdf"
-        },
-        {
-          "name": "座席図[123KB]",
-          "url": "https://www.mhlw.go.jp/content/10600000/001342951.pdf"
-        },
-        {
-          "name": "【資料1】DC制度・その他[1.8MB]",
-          "url": "https://www.mhlw.go.jp/content/10600000/001342953.pdf"
-        },
-        {
-          "name": "【資料2】公的年金シミュレーター[2.3MB]",
-          "url": "https://www.mhlw.go.jp/content/10600000/001342954.pdf"
-        },
-        {
-          "name": "【参考資料1】制度改正に向けた論点と企業年金・個人年金部会におけるこれまでの議論 [329KB]",
-          "url": "https://www.mhlw.go.jp/content/10600000/001342955.pdf"
-        },
-        {
-          "name": "【参考資料2】参考資料[2.0MB]",
-          "url": "https://www.mhlw.go.jp/content/10600000/001342956.pdf"
-        },
-        {
-          "name": "【参考資料3】社会保障審議会企業年金・個人年金部会委員名簿[117KB]",
-          "url": "https://www.mhlw.go.jp/content/10600000/001342957.pdf"
-        }
-      ]
-    },
-    {
-      "id": "mhlw-hosho_shikinunyou-20241202-024",
-      "councilId": "mhlw-hosho_shikinunyou",
-      "name": "第24回 社会保障審議会 資金運用部会",
-      "date": "2024/12/02",
-      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_shikinshiryo24.html",
-      "materials": [
-        {
-          "name": "第24回議事次第[PDF形式:43KB]",
-          "url": "https://www.mhlw.go.jp/content/12501000/001342990.pdf"
-        },
-        {
-          "name": "資金運用部会委員名簿[PDF形式:76KB]",
-          "url": "https://www.mhlw.go.jp/content/12501000/001342991.pdf"
-        },
-        {
-          "name": "座席図[PDF形式:150KB]",
-          "url": "https://www.mhlw.go.jp/content/12501000/001342992.pdf"
-        },
-        {
-          "name": "資料1 GPIFの次期運用目標等について[PDF形式:1.8MB]",
-          "url": "https://www.mhlw.go.jp/content/12501000/001342993.pdf"
-        },
-        {
-          "name": "資料2 GPIFの業務運営体制等について[PDF形式:1.3MB]",
-          "url": "https://www.mhlw.go.jp/content/12501000/001342994.pdf"
-        },
-        {
-          "name": "参考資料1 自家(インハウス)運用における業務プロセスの改善について[PDF形式:469KB]",
-          "url": "https://www.mhlw.go.jp/content/12501000/001342995.pdf"
-        },
-        {
-          "name": "参考資料2 独立行政法人の中(長)期目標の策定等について(抄)(令和6年11月21日総務省独立行政法人評価制度委員会決定)[PDF形式:218KB]",
-          "url": "https://www.mhlw.go.jp/content/12501000/001342996.pdf"
-        },
-        {
-          "name": "第24回 議事録",
-          "url": "https://www.mhlw.go.jp/stf/newpage_shikingiji24.html"
-        }
-      ]
-    },
-    {
-      "id": "mic-denki_tsusin_seisaku_bukai-20241202-077",
-      "councilId": "mic-denki_tsusin_seisaku_bukai",
-      "name": "情報通信審議会 電気通信事業政策部会（第77回）配付資料・議事概要・議事録（2024年12月2日開催）",
-      "date": "2024/12/02",
-      "officialUrl": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denki_seisaku/02tsushin10_04000637.html",
-      "materials": [
-        {
-          "name": "資料77-1-1 令和6年度第4四半期の電話のユニバーサルサービス交付金の算定方法の在り方 諮問書",
-          "url": "https://www.soumu.go.jp/main_content/000979803.pdf"
-        },
-        {
-          "name": "資料77-1-2 令和6年度第4四半期の電話のユニバーサルサービス交付金の算定方法の在り方 概要",
-          "url": "https://www.soumu.go.jp/main_content/000979804.pdf"
-        },
-        {
-          "name": "資料77-2-1 「市場環境の変化に対応した通信政策の在り方」について 最終報告書",
-          "url": "https://www.soumu.go.jp/main_content/000979805.pdf"
-        },
-        {
-          "name": "資料77-2-2 「市場環境の変化に対応した通信政策の在り方」について 最終報告書概要",
-          "url": "https://www.soumu.go.jp/main_content/000979807.pdf"
-        },
-        {
-          "name": "議事概要",
-          "url": "https://www.soumu.go.jp/main_content/000980190.pdf"
-        },
-        {
-          "name": "議事録",
-          "url": "https://www.soumu.go.jp/main_content/000985224.pdf"
-        }
-      ]
-    },
-    {
-      "id": "mic-denki_tsusin_system_iinkai-20241202-021",
-      "councilId": "mic-denki_tsusin_system_iinkai",
-      "name": "情報通信審議会 情報通信技術分科会 ITU部会 電気通信システム委員会（第21回） 会議資料（2024年12月2日開催）",
-      "date": "2024/12/02",
-      "officialUrl": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denki_tsusin/02tsushin04_04000251.html",
-      "materials": [
-        {
-          "name": "ITU部会 電気通信システム委員会 名簿",
-          "url": "https://www.soumu.go.jp/main_content/000991683.pdf"
-        },
-        {
-          "name": "2024年ITU世界電気通信標準化総会(WTSA-24)結果概要",
-          "url": "https://www.soumu.go.jp/main_content/000991684.pdf"
-        },
-        {
-          "name": "「電気通信システム委員会の運営について」の改正について",
-          "url": "https://www.soumu.go.jp/main_content/000991685.pdf"
-        },
-        {
-          "name": "議事概要",
-          "url": "https://www.soumu.go.jp/main_content/000997191.pdf"
-        }
-      ]
-    },
-    {
-      "id": "mic-ipnet_iinkai-20241202-002",
-      "councilId": "mic-ipnet_iinkai",
-      "name": "情報通信審議会 情報通信技術分科会 IPネットワーク設備委員会非常時における事業者間ローミング等に関する検討作業班（第2回）配布資料（2024年12月2日開催）",
-      "date": "2024/12/02",
-      "officialUrl": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/02kiban05_04000701.html",
-      "materials": [
-        {
-          "name": "IPネットワーク設備委員会報告(案)についての意見募集の結果",
-          "url": "https://www.soumu.go.jp/main_content/000979790.pdf"
-        },
-        {
-          "name": "IPネットワーク設備委員会報告(案)-非常時における携帯電話サービスの事業者間ローミング等に関する電気通信設備に係る技術的条件-",
-          "url": "https://www.soumu.go.jp/main_content/000979791.pdf"
-        },
-        {
-          "name": "IPネットワーク設備委員会報告(案)-非常時における携帯電話サービスの事業者間ローミング等に関する電気通信設備に係る技術的条件- 概要",
-          "url": "https://www.soumu.go.jp/main_content/000979792.pdf"
-        },
-        {
-          "name": "非常時における事業者間ローミング検討状況報告",
-          "url": "https://www.soumu.go.jp/main_content/000979793.pdf"
-        },
-        {
-          "name": "令和6年度技術試験事務実施状況報告",
-          "url": "https://www.soumu.go.jp/main_content/000979794.pdf"
-        },
-        {
-          "name": "今後の検討スケジュール(案)",
-          "url": "https://www.soumu.go.jp/main_content/000979795.pdf"
-        },
-        {
-          "name": "議事要旨",
-          "url": "https://www.soumu.go.jp/main_content/000981580.pdf"
-        }
-      ]
     }
   ],
   "categories": {
@@ -227333,6 +227502,6 @@
   ],
   "lastCrawlTime": "2026/12/02 16:35",
   "hasArchive": true,
-  "totalMeetingsCount": 25800,
-  "totalMaterialsCount": 163899
+  "totalMeetingsCount": 25825,
+  "totalMaterialsCount": 164110
 }

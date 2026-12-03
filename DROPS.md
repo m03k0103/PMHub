@@ -1,8 +1,8 @@
 # PMHub 改善・機能実装（Drop）マスタードキュメント (DROPS.md)
 
-> **最終更新**: 2026-12-02  
-> **最新 Drop**: **Drop 154**（2026-12-02 完了）  
-> **次期予定 Drop**: **Drop 155**（Track [Core-Policy-Filter]: 「重要政策会議のみ」クイック絞り込み機能、または Track [Search]）  
+> **最終更新**: 2026-12-03  
+> **最新 Drop**: **Drop 155**（2026-12-03 完了）  
+> **次期予定 Drop**: **Drop 156**（Track [Core-Policy-Filter]: 「重要政策会議のみ」クイック絞り込み機能、または Track [Search]）  
 > 
 > 本ドキュメントは、PMHub の継続的改善ロードマップおよび実装記録を一元管理するマスタードキュメントです。  `
 > 今後の構想テーマは **「Track（トラック）」** として管理し、着手・個別実装単位は最新連番を付与した **「Drop（ドロップ）」** として連番アーカイブします。  `
@@ -299,6 +299,7 @@ GitHub Actions で自動更新・push されたリモートの最新データ（
 | **Drop 152** | **フェーズ2: 新規会議体ディスカバリー自動化・多段親URL逆引き・Daily未マッチ連携・外局7機関ポータル拡充** | **`Track [Crawl-Discovery-Accuracy]` フェーズ2の実装・CI定時統合**<br>1. **`discover_councils.py` の非破壊DB同期・DOM最適テンプレート判定・`--crawl-new`・CI組込（`admin/discover_councils.py`, `.github/workflows/crawl.yml`）**: `seed_db()` による全消去を廃止し `sync_from_json.py` の `sync_database()`＋直接 `scraping_rules` 同期へ改修。URL/DOM構造から最適テンプレートを推定する `infer_scraping_rule_for_council()` とワンストップ初回クロール（`--crawl-new`）を追加し、Weekly前段（`--from-ministry-news`）・Monthly前段（`--mode normal --crawl-new`）を CI へ統合。<br>2. **親ページ多段逆引き＆スラグID生成（`parent_resolver.py`, `name_cleaner.py`）**: `/singi/`, `/shingikai/`, `/councils/`, `/stf/shingi` 等へのパス辞書拡充、パンくずリスト（`.breadcrumb` 等）加点、上位ディレクトリ `index.html` の `200 OK` 実在フォールバックを実装。`generate_council_slug_id()` で `{省庁}-{会議体スラグ}`（ハイフン1個）を自動生成。<br>3. **Daily 未マッチ記事からの新設・URL移転検知（`admin/crawler.py`）**: `_process_unmatched_news_items()` を新設し、既存コア名一致でのURL移転追跡（`manualLock` 保護付き `archiveUrl` 退避）および未知新設会議体の自動登録・同一回ピンポイント巡回を実現。<br>4. **外局7機関の `MINISTRY_NEWS_PORTALS` 追加（`admin/pmhub.db` → 2系統JSON）**: `ACA`, `ANRE`, `JSA`, `SMEA`, `NPA`, `ISA`, `RA` の新着ポータル（全7URL `200 OK`）を配備。 | **外局7機関（170会議体）のDaily網羅、ディスカバリーCI完全自動化、非破壊DB同期化、統合10ケース＋単体14種完全合格** |
 | **Drop 153** | **フェーズ3: スクレイピングルール自動診断ツール（`diagnose_rules.py`）& `Track [LLM-Assist]` フェーズ2 バッチLLM構造補完** | **`Track [Crawl-Discovery-Accuracy]`（全3フェーズ）＆ `Track [LLM-Assist]`（フェーズ1・2）完遂**<br>1. **決定論的ルール自己診断ツール（`admin/tools/diagnose_rules.py`）新設**: `partial` / `failed` アクティブ会議体を走査し、`warp_archive`・`waf_legacy_skip`・`template_mismatch`・`zero_material_partial`・`date_missing_partial`・`zero_extraction_failed` へ自動分類。`--fetch` で実HTMLベースのDOM診断、`--apply` で推奨テンプレートのDB・JSON適用に対応。<br>2. **`Track [LLM-Assist]` フェーズ2（`admin/llm/crawl_fallback.py`）**: `compute_crawl_anomaly_score()`（0件+100 / 資料0件+60 / 日付欠落+50 / ページ新着日付未抽出+45 / 汎用タイトル過多+30）、`build_compact_dom_snippet()`（連番 `L01` リンクID化・UI除去）、`run_batched_llm_crawl_fallback()`（5件一括バッチ・`llm_cache` SHA-256キャッシュ・予算上限・ハルシネーション遮断）を実装し `crawler.py` に統合。<br>3. **単体テスト拡充（U12: `test_llm_discovery.py`） & 完了済2 Trackアーカイブ整理（`DROPS.md`）**。 | **ルール自動診断CLI配備、バッチLLM補完統合、`Track [Crawl-Discovery-Accuracy]` & `Track [LLM-Assist]` 完遂、統合10ケース＋単体14種完全合格** |
 | **Drop 154** | **国家サイバー統括室の会議体・開催回ワンストップ新規登録 & 品質ガード是正** | **国家サイバー統括室（`cyber.go.jp`）配下の未登録17会議体・195開催回・1,682資料を一括登録**<br>既存のサイバーセキュリティ戦略本部を除く現役7組織・終了10組織（`is_closed=1`）を内閣官房（`CAS`）配下に登録。全195開催回・末端PDF資料1,682件・スクレイピングルール（`tpl-parent-table-direct`）を連動反映し、`manual_lock=1` で保護。併せてリモート由来の2099ダミー日付（`mof-1135`）およびPPCグローバルナビ重複（`?ref=gnavi`）を是正。 | **新規17会議体・195開催回・1,682資料登録、統合10ケース＋単体14種完全合格** |
+| **Drop 155** | **デジタル庁会議体の網羅補完（ベース・レジストリ等7組織追加）& 廃止明記11会議体のクロール対象外化** | **デジタル庁（`digital.go.jp/councils`）全70会議体突合・完全整備**<br>未登録7組織（ベース・レジストリ推進有識者会合、AI・デジタル改革推進専門調査会、国・地方デジタル共通基盤推進連絡協議会・同WT、マルチステークホルダーモデル、デジタル臨時行政調査会、マイナンバー情報総点検本部）を全開催回・配付資料・スクレイピングルール含めワンストップ登録。廃止・終了明記11会議体（新規2＋既存9、`is_closed=1`）をクロール対象外化し、EBPM推進委員会（`digital-389`）を全2回へ補完是正。 | **新規7会議体・24開催回・180資料登録、廃止11組織クローズ、全10ケース+単体14種完全合格** |
 
 ---
 
@@ -5226,3 +5227,36 @@ python testing/run_test_suite.py --all-layers : PASSED（統合10ケース＋全
 
 #### 4. 今後の課題・ネクストアクション
 - 現役 7 会議体における次回定期クロールでの新着開催回（第X+1回等）の自動検知・追記動作確認。
+
+### Drop 155: デジタル庁会議体の網羅補完（ベース・レジストリ等7組織追加）& 廃止明記11会議体のクロール対象外化 (2026-12-03 完了)
+
+#### 1. 背景と目的
+- **デジタル庁ポータル（`https://www.digital.go.jp/councils`）の未登録会議体追加要請**:
+  ユーザーより、同ページ掲載の「ベース・レジストリ推進有識者会合」が未登録である旨の指摘とともに、同ページ内の他会議体の不足確認・追加、および「デジタル臨時行政調査会作業部会 テクノロジーベースの規制改革推進委員会（2023年10月6日廃止）」等の廃止明示会議体のクロール対象外化（最新回まで登録前提）を依頼。
+
+#### 2. 主要な施策・修正内容
+1. **未登録 7 会議体のワンストップ新規登録（`DIGITAL`）**:
+   - **現役 5 組織**:
+     - `digital-base_registry`: ベース・レジストリ推進有識者会合（全 6 回 / 48 資料）
+     - `digital-ai_digital_expert`: AI・デジタル改革推進専門調査会（全 2 回 / 10 資料）
+     - `digital-kyotsu`: 国・地方デジタル共通基盤推進連絡協議会（第 8 回 / 7 資料）
+     - `digital-kyotsuwt`: 国・地方デジタル共通基盤推進連絡協議会ワーキングチーム（第 16 回 / 7 資料）
+     - `digital-multi_stakeholder_dx`: デジタル改革に向けたマルチステークホルダーモデルの運用(処分通知等のデジタル化)（1 回 / 8 資料）
+   - **廃止明記 2 組織（`is_closed = 1`）**:
+     - `digital-administrative_research`: デジタル臨時行政調査会（全 7 回 / 78 資料）
+     - `digital-mynumber_all_check`: マイナンバー情報総点検本部（全 6 回 / 22 資料）
+   - 全 7 会議体に標準テンプレート `tpl-councils-uuid-subpage` と各専用 `subpage_discovery_pattern`、`manual_lock = 1` を設定。
+2. **廃止明記済み既存 9 会議体のクロール対象外化（`is_closed = 1`）と補完**:
+   - ポータル上で廃止・終了が明記されている `digital-387`, `388`, `389`, `390`, `392`, `393`, `394`, `395`, `396` に `is_closed = 1`（うち 6 組織は公式ページが既に 404 化）を設定し、定期クロール対象外へ移行。
+   - `digital-389`（EBPM推進委員会）の不足・誤日付データを実ページの全 2 回（第1回 2021/11/04・第2回 2022/06/17、計 34 資料）へ補完是正。
+
+#### 3. 達成された指標・成果
+- **新規登録・補完実績**:
+  - 新規会議体: **7 組織**（総会議体数 **1,930 組織**）
+  - 処理開催回・資料: 新規 24 回 / 180 資料 ＋ `digital-389` 補完 2 回 / 34 資料（計 26 回 / 214 資料）
+  - 廃止会議体クローズ: **11 組織**（新規 2 ＋ 既存 9）を `is_closed = 1` として定期クロール除外。
+- **統合テストスイート（`testing/run_test_suite.py --all-layers`）**:
+  - 統合 10 ケース（リンク疎通・品質・3者間同期・廃止フィルタリング）＋単体 14 種すべて完全合格。
+
+#### 4. 今後の課題・ネクストアクション
+- 現役 5 会議体における次回定時クロールでの新着開催回自動検知確認、および廃止 11 会議体の 404 巡回ゼロ化の継続監視。

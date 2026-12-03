@@ -2693,6 +2693,11 @@
       "template": "tpl-councils-uuid-subpage",
       "manualLock": true
     },
+    "digital-administrative_research": {
+      "template": "tpl-councils-uuid-subpage",
+      "manualLock": true,
+      "subpage_discovery_pattern": "https://www\\.digital\\.go\\.jp/councils/administrative\\-research/[^\"'#]+"
+    },
     "digital-agile_kentoukai": {
       "template": "tpl-councils-uuid-subpage",
       "manualLock": true,
@@ -2703,10 +2708,20 @@
       "manualLock": true,
       "subpage_discovery_pattern": "/councils/ai_digital/[a-f0-9-]+"
     },
+    "digital-ai_digital_expert": {
+      "template": "tpl-councils-uuid-subpage",
+      "manualLock": true,
+      "subpage_discovery_pattern": "https://www\\.digital\\.go\\.jp/councils/ai\\-digital\\-expert/[^\"'#]+"
+    },
     "digital-atena_kanri_wt": {
       "template": "tpl-councils-uuid-subpage",
       "manualLock": true,
       "subpage_discovery_pattern": "(/councils/local-governments-common-features-identification-management-wt/[a-zA-Z0-9_-]{8,})/?"
+    },
+    "digital-base_registry": {
+      "template": "tpl-councils-uuid-subpage",
+      "manualLock": true,
+      "subpage_discovery_pattern": "https://www\\.digital\\.go\\.jp/councils/base\\-registry\\-advisory\\-board/[^\"'#]+"
     },
     "digital-datalinkage_wt": {
       "template": "tpl-councils-uuid-subpage",
@@ -2726,6 +2741,16 @@
       "manualLock": true,
       "subpage_discovery_pattern": "(/councils/local-governments/[a-zA-Z0-9_-]{8,})/?"
     },
+    "digital-kyotsu": {
+      "template": "tpl-councils-uuid-subpage",
+      "manualLock": true,
+      "subpage_discovery_pattern": "https://www\\.digital\\.go\\.jp/councils/kyotsu/[^\"'#]+"
+    },
+    "digital-kyotsuwt": {
+      "template": "tpl-councils-uuid-subpage",
+      "manualLock": true,
+      "subpage_discovery_pattern": "https://www\\.digital\\.go\\.jp/councils/kyotsuwt/[^\"'#]+"
+    },
     "digital-kyoutsuu_kinou_gijutsu": {
       "template": "tpl-councils-uuid-subpage",
       "manualLock": true,
@@ -2743,6 +2768,16 @@
     "digital-moji_hyoujunka": {
       "template": "tpl-parent-table-direct",
       "manualLock": true
+    },
+    "digital-multi_stakeholder_dx": {
+      "template": "tpl-councils-uuid-subpage",
+      "manualLock": true,
+      "subpage_discovery_pattern": "https://www\\.digital\\.go\\.jp/councils/multi\\-stakeholder\\-model\\-for\\-digital\\-transformation/[^\"'#]+"
+    },
+    "digital-mynumber_all_check": {
+      "template": "tpl-councils-uuid-subpage",
+      "manualLock": true,
+      "subpage_discovery_pattern": "https://www\\.digital\\.go\\.jp/councils/mynumber\\-all\\-check/[^\"'#]+"
     },
     "digital-oss_kentoukai": {
       "template": "tpl-councils-uuid-subpage",
@@ -34511,16 +34546,31 @@
       "cfa-shakai_katei",
       "cfa-shougaiji_shien",
       "cfa-tokubetsu_yoshi",
+      "digital-387",
+      "digital-388",
+      "digital-389",
+      "digital-390",
+      "digital-392",
+      "digital-393",
+      "digital-394",
       "digital-395",
+      "digital-396",
       "digital-424",
       "digital-428",
+      "digital-administrative_research",
       "digital-agile_kentoukai",
       "digital-ai_digital",
+      "digital-ai_digital_expert",
       "digital-atena_kanri_wt",
+      "digital-base_registry",
       "digital-datalinkage_wt",
       "digital-kikan_system_touitsu",
+      "digital-kyotsu",
+      "digital-kyotsuwt",
       "digital-kyoutsuu_kinou_gijutsu",
       "digital-kyoutsuu_kinou_kadai",
+      "digital-multi_stakeholder_dx",
+      "digital-mynumber_all_check",
       "digital-oss_kentoukai",
       "digital-procurement_agile_opensource",
       "digital-shinsei_kanri_wt",
@@ -40919,7 +40969,8 @@
       "digital-387-20220525-008",
       "digital-387-20220804-004",
       "digital-388-20230413-001",
-      "digital-389-20230413-001",
+      "digital-389-20211104-001",
+      "digital-389-20220617-002",
       "digital-390-20230413-001",
       "digital-392-20231120-001",
       "digital-392-20231215-002",
@@ -41127,6 +41178,13 @@
       "digital-442-20250121-003",
       "digital-442-20260220-005",
       "digital-442-20260326-004",
+      "digital-administrative_research-20211116-001",
+      "digital-administrative_research-20211222-002",
+      "digital-administrative_research-20220330-003",
+      "digital-administrative_research-20220603-004",
+      "digital-administrative_research-20221027-005",
+      "digital-administrative_research-20221221-006",
+      "digital-administrative_research-20230626-007",
       "digital-agile_kentoukai-20251031-001",
       "digital-agile_kentoukai-20251107-002",
       "digital-agile_kentoukai-20251126-003",
@@ -41136,9 +41194,17 @@
       "digital-agile_kentoukai-20260128-007",
       "digital-agile_kentoukai-20260213-008",
       "digital-ai_digital-20261022-001",
+      "digital-ai_digital_expert-20261124-001",
+      "digital-ai_digital_expert-20261203-002",
       "digital-atena_kanri_wt-20221115-001",
       "digital-atena_kanri_wt-20221213-002",
       "digital-atena_kanri_wt-20230112-003",
+      "digital-base_registry-20250331-001",
+      "digital-base_registry-20250425-002",
+      "digital-base_registry-20250526-003",
+      "digital-base_registry-20260218-004",
+      "digital-base_registry-20260330-005",
+      "digital-base_registry-20260611-006",
       "digital-datalinkage_wt-20221021-001",
       "digital-datalinkage_wt-20221213-002",
       "digital-jinzai_ikusei-20260909-001",
@@ -41149,6 +41215,8 @@
       "digital-kikan_system_touitsu-20241219-004",
       "digital-kikan_system_touitsu-20250616-005",
       "digital-kikan_system_touitsu-20251224-006",
+      "digital-kyotsu-20261006-008",
+      "digital-kyotsuwt-20261001-016",
       "digital-kyoutsuu_kinou_gijutsu-20221012-001",
       "digital-kyoutsuu_kinou_gijutsu-20221223-002",
       "digital-kyoutsuu_kinou_gijutsu-20230201-003",
@@ -41159,6 +41227,13 @@
       "digital-moji_hyoujunka-20250217-001",
       "digital-moji_hyoujunka-20250324-002",
       "digital-moji_hyoujunka-20260323-003",
+      "digital-multi_stakeholder_dx-20221221-s01",
+      "digital-mynumber_all_check-20230621-001",
+      "digital-mynumber_all_check-20230808-002",
+      "digital-mynumber_all_check-20231006-003",
+      "digital-mynumber_all_check-20231110-004",
+      "digital-mynumber_all_check-20231213-005",
+      "digital-mynumber_all_check-20240116-006",
       "digital-oss_kentoukai-20251118-001",
       "digital-oss_kentoukai-20251218-002",
       "digital-oss_kentoukai-20251223-003",
@@ -79387,6 +79462,118 @@
       "cfa-tokubetsu_yoshi-20260928-005:https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/b96b26c4-af66-4711-b556-872530b38092/f7acc5b8/20260925_councils_shingikai_shakai_katei_tokubetsu-yoshi_b96b26c4_03.pdf",
       "cfa-tokubetsu_yoshi-20261019-006:https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/076d89ea-c12b-4a90-b47c-ce37a4da9780/7cca5fc1/20261015_councils_shingikai_shakai_katei_tokubetsu-yoshi_076d89ea_01.pdf",
       "cfa-tokubetsu_yoshi-20261021-007:https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/2664f41f-0943-4a08-b926-b0da477b2e35/87515210/20261016_councils_shingikai_shakai_katei_tokubetsu-yoshi_2664f41f_01.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_01.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_02.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_03.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_04.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_05.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_06.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_07.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_08.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_09.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_10.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_11.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_12.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_13.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_14.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_15.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_16.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_17.pdf",
+      "digital-389-20211104-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5535bc46-b873-42a7-99d6-bb0b70e2470d/20211104_meeting_EBPM_18.pdf",
+      "digital-389-20220617-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2acb2e88-035c-4f38-acb9-fc54e61d6fd7/35897745/20220623_meeting_EBPM_outline_01.pdf",
+      "digital-389-20220617-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2acb2e88-035c-4f38-acb9-fc54e61d6fd7/42ccc05c/20220623_meeting_EBPM_outline_14.pdf",
+      "digital-389-20220617-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2acb2e88-035c-4f38-acb9-fc54e61d6fd7/49a4628d/20220623_meeting_EBPM_outline_04.pdf",
+      "digital-389-20220617-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2acb2e88-035c-4f38-acb9-fc54e61d6fd7/4a4de3e2/20220623_meeting_EBPM_outline_12.pdf",
+      "digital-389-20220617-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2acb2e88-035c-4f38-acb9-fc54e61d6fd7/577e1a0c/20220623_meeting_EBPM_outline_06.pdf",
+      "digital-389-20220617-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2acb2e88-035c-4f38-acb9-fc54e61d6fd7/5811eb29/20220623_meeting_EBPM_outline_11.pdf",
+      "digital-389-20220617-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2acb2e88-035c-4f38-acb9-fc54e61d6fd7/5ab85aa9/20220623_meeting_EBPM_outline_05.pdf",
+      "digital-389-20220617-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2acb2e88-035c-4f38-acb9-fc54e61d6fd7/610b646f/20220623_meeting_EBPM_outline_10.pdf",
+      "digital-389-20220617-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2acb2e88-035c-4f38-acb9-fc54e61d6fd7/646e5e57/20220623_meeting_EBPM_agenda_00.pdf",
+      "digital-389-20220617-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2acb2e88-035c-4f38-acb9-fc54e61d6fd7/672f5dcb/20220623_meeting_EBPM_outline_03.pdf",
+      "digital-389-20220617-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2acb2e88-035c-4f38-acb9-fc54e61d6fd7/915960ba/20220623_meeting_EBPM_outline_02.pdf",
+      "digital-389-20220617-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2acb2e88-035c-4f38-acb9-fc54e61d6fd7/99d0db40/20220623_meeting_EBPM_outline_09.pdf",
+      "digital-389-20220617-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2acb2e88-035c-4f38-acb9-fc54e61d6fd7/a0061658/20220623_meeting_EBPM_outline_07.pdf",
+      "digital-389-20220617-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2acb2e88-035c-4f38-acb9-fc54e61d6fd7/a2ac467d/20220623_meeting_EBPM_outline_08.pdf",
+      "digital-389-20220617-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2acb2e88-035c-4f38-acb9-fc54e61d6fd7/bfbb9f12/20220805_meeting_EBPM_summary_01.pdf",
+      "digital-389-20220617-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2acb2e88-035c-4f38-acb9-fc54e61d6fd7/cef5fb1c/20220623_meeting_EBPM_outline_13.pdf",
+      "digital-administrative_research-20211116-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/33ba342e-840b-4bbc-b18a-ee6848f9e5d9/20211116_meeting_extraordinary_administrative_research_committee_01.pdf",
+      "digital-administrative_research-20211116-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/33ba342e-840b-4bbc-b18a-ee6848f9e5d9/20211116_meeting_extraordinary_administrative_research_committee_02.pdf",
+      "digital-administrative_research-20211116-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/33ba342e-840b-4bbc-b18a-ee6848f9e5d9/20211116_meeting_extraordinary_administrative_research_committee_03.pdf",
+      "digital-administrative_research-20211116-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/33ba342e-840b-4bbc-b18a-ee6848f9e5d9/20211116_meeting_extraordinary_administrative_research_committee_04.pdf",
+      "digital-administrative_research-20211116-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/33ba342e-840b-4bbc-b18a-ee6848f9e5d9/20211116_meeting_extraordinary_administrative_research_committee_05.pdf",
+      "digital-administrative_research-20211116-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/33ba342e-840b-4bbc-b18a-ee6848f9e5d9/20211116_meeting_extraordinary_administrative_research_committee_06.pdf",
+      "digital-administrative_research-20211116-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/33ba342e-840b-4bbc-b18a-ee6848f9e5d9/20211116_meeting_extraordinary_administrative_research_committee_07.pdf",
+      "digital-administrative_research-20211116-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/33ba342e-840b-4bbc-b18a-ee6848f9e5d9/20211116_meeting_extraordinary_administrative_research_committee_08.pdf",
+      "digital-administrative_research-20211116-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/33ba342e-840b-4bbc-b18a-ee6848f9e5d9/20211116_meeting_extraordinary_administrative_research_committee_09.pdf",
+      "digital-administrative_research-20211116-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/33ba342e-840b-4bbc-b18a-ee6848f9e5d9/20211116_meeting_extraordinary_administrative_research_committee_10r.pdf",
+      "digital-administrative_research-20211222-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c98d7d7a-24f2-45fe-a3b9-14c635966105/20211222_meeting_extraordinary_administrative_research_committee_00.pdf",
+      "digital-administrative_research-20211222-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c98d7d7a-24f2-45fe-a3b9-14c635966105/20211222_meeting_extraordinary_administrative_research_committee_01.pdf",
+      "digital-administrative_research-20211222-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c98d7d7a-24f2-45fe-a3b9-14c635966105/20211222_meeting_extraordinary_administrative_research_committee_02.pdf",
+      "digital-administrative_research-20211222-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c98d7d7a-24f2-45fe-a3b9-14c635966105/20211222_meeting_extraordinary_administrative_research_committee_03.pdf",
+      "digital-administrative_research-20211222-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c98d7d7a-24f2-45fe-a3b9-14c635966105/20211222_meeting_extraordinary_administrative_research_committee_04.pdf",
+      "digital-administrative_research-20211222-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c98d7d7a-24f2-45fe-a3b9-14c635966105/20211222_meeting_extraordinary_administrative_research_committee_05.pdf",
+      "digital-administrative_research-20211222-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c98d7d7a-24f2-45fe-a3b9-14c635966105/20211222_meeting_extraordinary_administrative_research_committee_06.pdf",
+      "digital-administrative_research-20211222-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c98d7d7a-24f2-45fe-a3b9-14c635966105/20211222_meeting_extraordinary_administrative_research_committee_07.pdf",
+      "digital-administrative_research-20211222-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c98d7d7a-24f2-45fe-a3b9-14c635966105/20211222_meeting_extraordinary_administrative_research_committee_08.pdf",
+      "digital-administrative_research-20211222-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c98d7d7a-24f2-45fe-a3b9-14c635966105/20211222_meeting_extraordinary_administrative_research_committee_09.pdf",
+      "digital-administrative_research-20211222-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c98d7d7a-24f2-45fe-a3b9-14c635966105/20211222_meeting_extraordinary_administrative_research_committee_10.pdf",
+      "digital-administrative_research-20211222-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c98d7d7a-24f2-45fe-a3b9-14c635966105/20211222_meeting_extraordinary_administrative_research_committee_11.pdf",
+      "digital-administrative_research-20220330-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/77bcb85a-52bb-4f82-b8d1-568b310b77a7/20220330_meeting_administrative_research_order_00.pdf",
+      "digital-administrative_research-20220330-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/77bcb85a-52bb-4f82-b8d1-568b310b77a7/20220330_meeting_administrative_research_outline_01.pdf",
+      "digital-administrative_research-20220330-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/77bcb85a-52bb-4f82-b8d1-568b310b77a7/20220330_meeting_administrative_research_outline_02.pdf",
+      "digital-administrative_research-20220330-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/77bcb85a-52bb-4f82-b8d1-568b310b77a7/20220330_meeting_administrative_research_outline_03.pdf",
+      "digital-administrative_research-20220330-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/77bcb85a-52bb-4f82-b8d1-568b310b77a7/20220330_meeting_administrative_research_outline_04.pdf",
+      "digital-administrative_research-20220330-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/77bcb85a-52bb-4f82-b8d1-568b310b77a7/20220330_meeting_administrative_research_outline_05.pdf",
+      "digital-administrative_research-20220330-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/77bcb85a-52bb-4f82-b8d1-568b310b77a7/20220330_meeting_administrative_research_outline_06.pdf",
+      "digital-administrative_research-20220330-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/77bcb85a-52bb-4f82-b8d1-568b310b77a7/d21ae425/20220330_meeting_administrative_research_minute_07.pdf",
+      "digital-administrative_research-20220603-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/cb5865d2-8031-4595-8930-8761fb6bbe10/00f504c3/20220603_meeting_administrative_research_outline_01.pdf",
+      "digital-administrative_research-20220603-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/cb5865d2-8031-4595-8930-8761fb6bbe10/06939f62/20220603_meeting_administrative_research_outline_05.pdf",
+      "digital-administrative_research-20220603-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/cb5865d2-8031-4595-8930-8761fb6bbe10/1cc13da2/20220603_meeting_administrative_research_outline_03.pdf",
+      "digital-administrative_research-20220603-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/cb5865d2-8031-4595-8930-8761fb6bbe10/3f9ba640/20220603_meeting_administrative_research_outline_12.pdf",
+      "digital-administrative_research-20220603-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/cb5865d2-8031-4595-8930-8761fb6bbe10/6e9831f5/20220603_meeting_administrative_research_minute_13.pdf",
+      "digital-administrative_research-20220603-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/cb5865d2-8031-4595-8930-8761fb6bbe10/76e55026/20220603_meeting_administrative_research_outline_09.pdf",
+      "digital-administrative_research-20220603-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/cb5865d2-8031-4595-8930-8761fb6bbe10/7a62de91/20220603_meeting_administrative_research_order_00.pdf",
+      "digital-administrative_research-20220603-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/cb5865d2-8031-4595-8930-8761fb6bbe10/8b530b74/20220603_meeting_administrative_research_outline_04.pdf",
+      "digital-administrative_research-20220603-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/cb5865d2-8031-4595-8930-8761fb6bbe10/8d01f72a/20220603_meeting_administrative_research_outline_11.pdf",
+      "digital-administrative_research-20220603-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/cb5865d2-8031-4595-8930-8761fb6bbe10/9f85cf7b/20220603_meeting_administrative_research_outline_06.pdf",
+      "digital-administrative_research-20220603-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/cb5865d2-8031-4595-8930-8761fb6bbe10/cccb5b0f/20220603_meeting_administrative_research_outline_10.pdf",
+      "digital-administrative_research-20220603-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/cb5865d2-8031-4595-8930-8761fb6bbe10/cf824a9c/20220603_meeting_administrative_research_outline_02.pdf",
+      "digital-administrative_research-20220603-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/cb5865d2-8031-4595-8930-8761fb6bbe10/e3650360/20220603_meeting_administrative_research_outline_07.pdf",
+      "digital-administrative_research-20220603-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/cb5865d2-8031-4595-8930-8761fb6bbe10/f5d02df7/20220603_meeting_administrative_research_outline_08.pdf",
+      "digital-administrative_research-20221027-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/9abb8161-865e-4a57-96ca-1877c44e092d/1230409f/20221027_meeting_administrative_research_order_00.pdf",
+      "digital-administrative_research-20221027-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/9abb8161-865e-4a57-96ca-1877c44e092d/16924095/20221027_meeting_administrative_research_minute_08.pdf",
+      "digital-administrative_research-20221027-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/9abb8161-865e-4a57-96ca-1877c44e092d/3199e277/20221027_meeting_administrative_research_outline_02.pdf",
+      "digital-administrative_research-20221027-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/9abb8161-865e-4a57-96ca-1877c44e092d/6f65199c/20221027_meeting_administrative_research_member_01.pdf",
+      "digital-administrative_research-20221027-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/9abb8161-865e-4a57-96ca-1877c44e092d/8e6c5348/20221027_meeting_administrative_research_outline_05.pdf",
+      "digital-administrative_research-20221027-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/9abb8161-865e-4a57-96ca-1877c44e092d/a66258a2/20221027_meeting_administrative_research_outline_07.pdf",
+      "digital-administrative_research-20221027-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/9abb8161-865e-4a57-96ca-1877c44e092d/cb188020/20221027_meeting_administrative_research_outline_06.pdf",
+      "digital-administrative_research-20221027-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/9abb8161-865e-4a57-96ca-1877c44e092d/d1b173d2/20221027_meeting_administrative_research_outline_04.pdf",
+      "digital-administrative_research-20221027-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/9abb8161-865e-4a57-96ca-1877c44e092d/d95f611e/20221027_meeting_administrative_research_outline_03.pdf",
+      "digital-administrative_research-20221221-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c43e8643-e807-41f3-b929-94fb7054377e/08b5ce8a/20221221_meeting_administrative_research_outline_05.pdf",
+      "digital-administrative_research-20221221-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c43e8643-e807-41f3-b929-94fb7054377e/1f70fa8e/20221221_meeting_administrative_research_outline_06.pdf",
+      "digital-administrative_research-20221221-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c43e8643-e807-41f3-b929-94fb7054377e/2d4f14c1/20221221_meeting_administrative_research_outline_04.pdf",
+      "digital-administrative_research-20221221-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c43e8643-e807-41f3-b929-94fb7054377e/573e5c21/20221221_meeting_administrative_research_outline_01.pdf",
+      "digital-administrative_research-20221221-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c43e8643-e807-41f3-b929-94fb7054377e/71f3134a/20230621_meeting_administrative_research_outline_02.pdf.pdf",
+      "digital-administrative_research-20221221-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c43e8643-e807-41f3-b929-94fb7054377e/72e06f2c/20221221_meeting_administrative_research_summary_10.pdf",
+      "digital-administrative_research-20221221-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c43e8643-e807-41f3-b929-94fb7054377e/73de52cd/20221221_meeting_administrative_research_agenda_00.pdf",
+      "digital-administrative_research-20221221-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c43e8643-e807-41f3-b929-94fb7054377e/8ec96c79/20221221_meeting_administrative_research_outline_09.pdf",
+      "digital-administrative_research-20221221-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c43e8643-e807-41f3-b929-94fb7054377e/a1423883/20221221_meeting_administrative_research_outline_07.pdf",
+      "digital-administrative_research-20221221-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c43e8643-e807-41f3-b929-94fb7054377e/b142f03e/20221221_meeting_administrative_research_outline_02.pdf",
+      "digital-administrative_research-20221221-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c43e8643-e807-41f3-b929-94fb7054377e/bd7eabea/20221221_meeting_administrative_research_outline_03.pdf",
+      "digital-administrative_research-20230626-007:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/24217e04-5169-44de-90fe-135b314e6d45/07dd48a2/20230530_meeting_administrative_research_outline_01.pdf",
+      "digital-administrative_research-20230626-007:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/24217e04-5169-44de-90fe-135b314e6d45/19b3c952/20230530_meeting_administrative_research_outline_05.pdf",
+      "digital-administrative_research-20230626-007:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/24217e04-5169-44de-90fe-135b314e6d45/1d2039c6/20230530_meeting_administrative_research_outline_03.pdf",
+      "digital-administrative_research-20230626-007:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/24217e04-5169-44de-90fe-135b314e6d45/1e800c0f/20230530_meeting_administrative_research_outline_08.pdf",
+      "digital-administrative_research-20230626-007:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/24217e04-5169-44de-90fe-135b314e6d45/34d68845/20230530_meeting_administrative_research_outline_11.pdf",
+      "digital-administrative_research-20230626-007:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/24217e04-5169-44de-90fe-135b314e6d45/6d864a8c/20230530_meeting_administrative_research_outline_07.pdf",
+      "digital-administrative_research-20230626-007:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/24217e04-5169-44de-90fe-135b314e6d45/935ea761/20230626_meeting_administrative_research_summary_01.pdf",
+      "digital-administrative_research-20230626-007:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/24217e04-5169-44de-90fe-135b314e6d45/995ff6fd/20230530_meeting_administrative_research_agenda_00.pdf",
+      "digital-administrative_research-20230626-007:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/24217e04-5169-44de-90fe-135b314e6d45/9b64e23c/20230530_meeting_administrative_research_outline_12.pdf",
+      "digital-administrative_research-20230626-007:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/24217e04-5169-44de-90fe-135b314e6d45/ae5105d8/20230530_meeting_administrative_research_outline_09.pdf",
+      "digital-administrative_research-20230626-007:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/24217e04-5169-44de-90fe-135b314e6d45/d0efe13d/20230530_meeting_administrative_research_outline_06.pdf",
+      "digital-administrative_research-20230626-007:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/24217e04-5169-44de-90fe-135b314e6d45/d40ea1bd/20230530_meeting_administrative_research_outline_10.pdf",
+      "digital-administrative_research-20230626-007:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/24217e04-5169-44de-90fe-135b314e6d45/ef7f0f48/20230530_meeting_administrative_research_outline_04.pdf",
+      "digital-administrative_research-20230626-007:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/24217e04-5169-44de-90fe-135b314e6d45/f99748be/20230530_meeting_administrative_research_outline_02.pdf",
       "digital-agile_kentoukai-20251031-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/03d62639-9af9-49c1-b01c-a6091ee3aee8/8565dbfd/20251031_meeting_procurement_reform_agile-opensource_agile_agenda.pdf",
       "digital-agile_kentoukai-20251031-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/03d62639-9af9-49c1-b01c-a6091ee3aee8/88162f95/20251031_meeting_procurement_reform_agile-opensource_agile_eventabstract.pdf",
       "digital-agile_kentoukai-20251031-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/03d62639-9af9-49c1-b01c-a6091ee3aee8/a8f07f3d/20251031_meeting_procurement_reform_agile-opensource_agile_documents2.pdf",
@@ -79422,6 +79609,16 @@
       "digital-ai_digital-20261022-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1f3aa34a-786d-4b56-99a4-469f8f933f1c/cef866e4/20261022_meeting_ai-digital_docs_06.pdf",
       "digital-ai_digital-20261022-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1f3aa34a-786d-4b56-99a4-469f8f933f1c/db9e98f4/20261022_meeting_ai-digital_docs_10.pdf",
       "digital-ai_digital-20261022-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1f3aa34a-786d-4b56-99a4-469f8f933f1c/e2ff8c6e/20261022_meeting_ai-digital_agenda.pdf",
+      "digital-ai_digital_expert-20261124-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/51c8f805-29b4-404e-8332-29d0d753708f/2ae89799/20261124_meeting_ai-digital-expert_agenda.pdf",
+      "digital-ai_digital_expert-20261124-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/51c8f805-29b4-404e-8332-29d0d753708f/acf0104a/20261124_meeting_ai-digital-expert_outline_01.pdf",
+      "digital-ai_digital_expert-20261124-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/51c8f805-29b4-404e-8332-29d0d753708f/af190f00/20261124_meeting_ai-digital-expert_outline_02.pdf",
+      "digital-ai_digital_expert-20261124-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/51c8f805-29b4-404e-8332-29d0d753708f/b11d2cef/20261124_meeting_ai-digital-expert_outline_03.pdf",
+      "digital-ai_digital_expert-20261124-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/51c8f805-29b4-404e-8332-29d0d753708f/ebdfec23/20261124_meeting_ai-digital-expert_outline_04.pdf",
+      "digital-ai_digital_expert-20261203-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/593ce00b-e109-4394-b879-79f42bc8e8c3/0383a2c2/20261203_meeting_ai-digital-expert_outline_03.pdf",
+      "digital-ai_digital_expert-20261203-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/593ce00b-e109-4394-b879-79f42bc8e8c3/46fef462/20261203_meeting_ai-digital-expert_outline_04.pdf",
+      "digital-ai_digital_expert-20261203-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/593ce00b-e109-4394-b879-79f42bc8e8c3/541dd034/20261203_meeting_ai-digital-expert_outline_02.pdf",
+      "digital-ai_digital_expert-20261203-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/593ce00b-e109-4394-b879-79f42bc8e8c3/6d3886b0/20261203_meeting_ai-digital-expert_agenda.pdf",
+      "digital-ai_digital_expert-20261203-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/593ce00b-e109-4394-b879-79f42bc8e8c3/80d3823c/20261203_meeting_ai-digital-expert_outline_01.pdf",
       "digital-atena_kanri_wt-20221115-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/a1220fe1-7745-46e0-b058-390d9233187e/2f334ca5/20221118_meeting_local_governments_datalinkage_outline_04.pdf",
       "digital-atena_kanri_wt-20221115-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/a1220fe1-7745-46e0-b058-390d9233187e/ab3accdb/20221115_meeting_local_governments_datalinkage_member_01.pdf",
       "digital-atena_kanri_wt-20221115-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/a1220fe1-7745-46e0-b058-390d9233187e/bc5638b3/20221115_meeting_local_governments_datalinkage_summary_06.pdf",
@@ -79443,6 +79640,54 @@
       "digital-atena_kanri_wt-20230112-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2d1e689e-7a90-4238-99c1-527145038a0c/e4775536/20230113_meeting_local-governments-application-management_summary_01.pdf",
       "digital-atena_kanri_wt-20230112-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2d1e689e-7a90-4238-99c1-527145038a0c/f3b199b1/20221220_meeting_local-governments-application-management_outline_08.pdf",
       "digital-atena_kanri_wt-20230112-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2d1e689e-7a90-4238-99c1-527145038a0c/f6df0ef3/20221220_meeting_local-governments-application-management_outline_04.pdf",
+      "digital-base_registry-20250331-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/0596572c/20250331_base-registry-advisory-board_1st_outline_02.pdf",
+      "digital-base_registry-20250331-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/0b6b8034/20250331_base-registry-advisory-board_1st_outline_07.pdf",
+      "digital-base_registry-20250331-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/2c608a85/20250331_base-registry-advisory-board_1st_outline_11.pdf",
+      "digital-base_registry-20250331-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/6cb05f0a/20250331_base-registry-advisory-board_1st_outline_05.pdf",
+      "digital-base_registry-20250331-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/6e4a1302/20250331_base-registry-advisory-board_1st_outline_13.pdf",
+      "digital-base_registry-20250331-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/70f4beb1/20250331_base-registry-advisory-board_1st_outline_01.pdf",
+      "digital-base_registry-20250331-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/72856b95/20250331_base-registry-advisory-board_1st_outline_06.pdf",
+      "digital-base_registry-20250331-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/755c5e12/20250331_base-registry-advisory-board_1st_outline_01.pdf",
+      "digital-base_registry-20250331-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/a44be094/20250331_base-registry-advisory-board_1st_outline_12.pdf",
+      "digital-base_registry-20250331-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/a63b5014/20250331_base-registry-advisory-board_1st_outline_03.pdf",
+      "digital-base_registry-20250331-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/ae941d81/20250331_base-registry-advisory-board_1st_outline_08.pdf",
+      "digital-base_registry-20250331-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/bd903b37/20250331_base-registry-advisory-board_1st_outline_10.pdf",
+      "digital-base_registry-20250331-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/dc34b04e/20250331_base-registry-advisory-board_1st_outline_04.pdf",
+      "digital-base_registry-20250331-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/4124132b-4ad2-41b1-8890-459ba5e76367/e923dfb4/20250331_base-registry-advisory-board_1st_outline_09.pdf",
+      "digital-base_registry-20250425-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/1fd3b170/20250425_base-registry-advisory-board_outline_07.pdf",
+      "digital-base_registry-20250425-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/22eeeddf/20250425_base-registry-advisory-board_agenda_01.pdf",
+      "digital-base_registry-20250425-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/499ca0a9/20250425_base-registry-advisory-board_outline_08.pdf",
+      "digital-base_registry-20250425-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/60b43962/20250425_base-registry-advisory-board_outline_06.pdf",
+      "digital-base_registry-20250425-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/671b6a95/20250425_base-registry-advisory-board_outline_04.pdf",
+      "digital-base_registry-20250425-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/88c62ef2/20250425_base-registry-advisory-board_outline_09.pdf",
+      "digital-base_registry-20250425-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/9642d00e/20250425_base-registry-advisory-board_outline_01.pdf",
+      "digital-base_registry-20250425-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/9d8266e3/20250425_base-registry-advisory-board_2nd_outline_10.pdf",
+      "digital-base_registry-20250425-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/ae6b13df/20250425_base-registry-advisory-board_outline_05.pdf",
+      "digital-base_registry-20250425-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/cb45dda6/20250425_base-registry-advisory-board_outline_02.pdf",
+      "digital-base_registry-20250425-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/c30d3c8e-17bf-4107-a1ab-b00c2f4c74ef/e190a9f2/20250425_base-registry-advisory-board_outline_03.pdf",
+      "digital-base_registry-20250526-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/10af78d6/20250526_base-registry-advisory-board_3rd_outline_08%201.pdf",
+      "digital-base_registry-20250526-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/20625724/20250526_base-registry-advisory-board_3rd_outline_07.pdf",
+      "digital-base_registry-20250526-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/76a1b93d/20250526_base-registry-advisory-board_3rd_outline_05.pdf",
+      "digital-base_registry-20250526-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/a1230650/20250526_base-registry-advisory-board_3rd_outline_02.pdf",
+      "digital-base_registry-20250526-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/bcdbd278/20250526_base-registry-advisory-board_3rd_agenda.pdf",
+      "digital-base_registry-20250526-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/c85910be/20250526_base-registry-advisory-board_3rd_outline_04.pdf",
+      "digital-base_registry-20250526-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/c9a1f0dd/20250526_base-registry-advisory-board_3rd_outline_03.pdf",
+      "digital-base_registry-20250526-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/d02768ba/20250526_base-registry-advisory-board_3rd_outline_01.pdf",
+      "digital-base_registry-20250526-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1d6fa3e7-7606-49a9-a297-4b6aef0cf6d0/d7360869/20250526_base-registry-advisory-board_3rd_outline_06.pdf",
+      "digital-base_registry-20260218-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/f66f277e-4fcb-41da-b3b8-20cbe8b02cdf/1e604015/20260218_base-registry-advisory-board_4th_outline_03.pdf",
+      "digital-base_registry-20260218-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/f66f277e-4fcb-41da-b3b8-20cbe8b02cdf/63534bb2/20260218_base-registry-advisory-board_4th_outline_04.pdf",
+      "digital-base_registry-20260218-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/f66f277e-4fcb-41da-b3b8-20cbe8b02cdf/67201831/20260218_base-registry-advisory-board_4th_outline_05.pdf",
+      "digital-base_registry-20260218-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/f66f277e-4fcb-41da-b3b8-20cbe8b02cdf/6f0988be/20260218_base-registry-advisory-board_4th_outline_01.pdf",
+      "digital-base_registry-20260218-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/f66f277e-4fcb-41da-b3b8-20cbe8b02cdf/74b60708/20260218_base-registry-advisory-board_4th_outline_02.pdf",
+      "digital-base_registry-20260218-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/f66f277e-4fcb-41da-b3b8-20cbe8b02cdf/c91980d9/20260218_base-registry-advisory-board_4th_agenda.pdf",
+      "digital-base_registry-20260330-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/38114226-507b-4df1-b94a-def9acbae0b5/12614377/20260330_base-registry-advisory-board_5th_outline_04.pdf",
+      "digital-base_registry-20260330-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/38114226-507b-4df1-b94a-def9acbae0b5/1647c887/20260330_base-registry-advisory-board_5th_outline_03.pdf",
+      "digital-base_registry-20260330-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/38114226-507b-4df1-b94a-def9acbae0b5/37f99e08/20260330_base-registry-advisory-board_5th_outline_01.pdf",
+      "digital-base_registry-20260330-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/38114226-507b-4df1-b94a-def9acbae0b5/be7c5c98/20260330_base-registry-advisory-board_5th_outline_02.pdf",
+      "digital-base_registry-20260330-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/38114226-507b-4df1-b94a-def9acbae0b5/ee466c85/20260330_base-registry-advisory-board_5th_agenda.pdf",
+      "digital-base_registry-20260611-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/a165d4be-6d0e-45fc-ab2d-6a08b2c7cb9d/2c3aacfe/20260611_base-registry-advisory-board_6th_outline_02.pdf",
+      "digital-base_registry-20260611-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/a165d4be-6d0e-45fc-ab2d-6a08b2c7cb9d/38fb448a/20260611_base-registry-advisory-board_6th_agenda.pdf",
+      "digital-base_registry-20260611-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/a165d4be-6d0e-45fc-ab2d-6a08b2c7cb9d/f137a7fb/20260611_base-registry-advisory-board_6th_outline_01.pdf",
       "digital-datalinkage_wt-20221021-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2fbde396-54c5-4321-a938-a6f35d98d4c5/2dc51260/20221107_meeting_local_governments_datalinkage_outline_03.pdf",
       "digital-datalinkage_wt-20221021-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2fbde396-54c5-4321-a938-a6f35d98d4c5/3f62e1a5/20221012_meeting_local_governments_datalinkage_outline_05.pdf",
       "digital-datalinkage_wt-20221021-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2fbde396-54c5-4321-a938-a6f35d98d4c5/48a9b708/20221012_meeting_local_governments_datalinkage_agenda_00.pdf",
@@ -79465,6 +79710,50 @@
       "digital-jinzai_ikusei-20261117-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e22fb804-ff1f-4e5f-9aa0-ee356ebf3967/bc90c0a2/20261117_council_digital-talent-development-policy_documents_05.pdf",
       "digital-jinzai_ikusei-20261117-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e22fb804-ff1f-4e5f-9aa0-ee356ebf3967/dea446bd/20261117_council_digital-talent-development-policy_documents_02.pdf",
       "digital-jinzai_ikusei-20261117-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e22fb804-ff1f-4e5f-9aa0-ee356ebf3967/fba75a8b/20261117_council_digital-talent-development-policy_documents_07.pdf",
+      "digital-kyotsu-20261006-008:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d28b2235-3290-4d80-8a08-c992fceda49d/403b2c53/20261006_meeting_kyotsu_docs_04.pdf",
+      "digital-kyotsu-20261006-008:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d28b2235-3290-4d80-8a08-c992fceda49d/4d93aa4f/20261006_meeting_kyotsu_docs_02.pdf",
+      "digital-kyotsu-20261006-008:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d28b2235-3290-4d80-8a08-c992fceda49d/56a02ee1/20261006_meeting_kyotsu_docs_01.pdf",
+      "digital-kyotsu-20261006-008:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d28b2235-3290-4d80-8a08-c992fceda49d/9157852b/20261006_meeting_kyotsu_docs_05.pdf",
+      "digital-kyotsu-20261006-008:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d28b2235-3290-4d80-8a08-c992fceda49d/9a95acc6/20261006_meeting_kyotsu_docs_03.pdf",
+      "digital-kyotsu-20261006-008:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d28b2235-3290-4d80-8a08-c992fceda49d/b90aa345/20261006_meeting_kyotsu_docs_07.pdf",
+      "digital-kyotsu-20261006-008:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d28b2235-3290-4d80-8a08-c992fceda49d/f21ed5b3/20261006_meeting_kyotsu_docs_06.pdf",
+      "digital-kyotsuwt-20261001-016:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b152169b-f876-4d57-9cd9-2b3a211d3826/4bf7b5d8/20261001_meeting_kyotsuwt_docs_03.pdf",
+      "digital-kyotsuwt-20261001-016:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b152169b-f876-4d57-9cd9-2b3a211d3826/5b42d6f4/20261001_meeting_kyotsuwt_docs_01.pdf",
+      "digital-kyotsuwt-20261001-016:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b152169b-f876-4d57-9cd9-2b3a211d3826/5ba98d2c/20261001_meeting_kyotsuwt_docs_02.pdf",
+      "digital-kyotsuwt-20261001-016:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b152169b-f876-4d57-9cd9-2b3a211d3826/6abc554d/20261001_meeting_kyotsuwt_docs_07.pdf",
+      "digital-kyotsuwt-20261001-016:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b152169b-f876-4d57-9cd9-2b3a211d3826/848b0ecd/20261001_meeting_kyotsuwt_docs_06.pdf",
+      "digital-kyotsuwt-20261001-016:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b152169b-f876-4d57-9cd9-2b3a211d3826/8d6db5d9/20261001_meeting_kyotsuwt_docs_04.pdf",
+      "digital-kyotsuwt-20261001-016:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b152169b-f876-4d57-9cd9-2b3a211d3826/b426ff79/20261001_meeting_kyotsuwt_docs_05.pdf",
+      "digital-multi_stakeholder_dx-20221221-s01:https://www.caa.go.jp/policies/policy/consumer_policy/caution/caution_016/pdf/caution_016_180722_0001.pdf",
+      "digital-multi_stakeholder_dx-20221221-s01:https://www.caa.go.jp/policies/policy/consumer_policy/caution/caution_016/pdf/caution_016_180722_0002.pdf",
+      "digital-multi_stakeholder_dx-20221221-s01:https://www.caa.go.jp/policies/policy/consumer_research/white_paper/assets/2022_whitepaper_0002.pdf",
+      "digital-multi_stakeholder_dx-20221221-s01:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/19256b0d-e0fb-4bd0-921a-9287189d7451/81d53800/20221214_meeting_multi-stakeholder-model-for-digital-transformation_outline_02.pdf",
+      "digital-multi_stakeholder_dx-20221221-s01:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/19256b0d-e0fb-4bd0-921a-9287189d7451/9520ac88/20221214_meeting_multi-stakeholder-model-for-digital-transformation_summary_04.pdf",
+      "digital-multi_stakeholder_dx-20221221-s01:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/19256b0d-e0fb-4bd0-921a-9287189d7451/9839a991/20221214_meeting_multi-stakeholder-model-for-digital-transformation_outline_03.pdf",
+      "digital-multi_stakeholder_dx-20221221-s01:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/19256b0d-e0fb-4bd0-921a-9287189d7451/dba9224c/20221214_meeting_multi-stakeholder-model-for-digital-transformation_outline_01.pdf",
+      "digital-multi_stakeholder_dx-20221221-s01:https://www.soumu.go.jp/main_content/000683651.pdf",
+      "digital-mynumber_all_check-20230621-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/baab515c-3b31-4089-8647-2d76f5efba29/11a05017/20230621_meeting_councilsmynumber_all_check_outline_02.pdf",
+      "digital-mynumber_all_check-20230621-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/baab515c-3b31-4089-8647-2d76f5efba29/75463125/20230621_meeting_councilsmynumber_all_check_outline_00.pdf",
+      "digital-mynumber_all_check-20230621-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/baab515c-3b31-4089-8647-2d76f5efba29/a90a9905/20230621_meeting_councilsmynumber_all_check_outline_01.pdf",
+      "digital-mynumber_all_check-20230621-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/baab515c-3b31-4089-8647-2d76f5efba29/bc4e538b/20230710_meeting_councilsmynumber_all_check_summary_01.pdf",
+      "digital-mynumber_all_check-20230808-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/ccc4719c-d557-4d61-873f-4c9627342e5d/18a35873/20230808_meeting_councilsmynumber_all_check_outline_01.pdf",
+      "digital-mynumber_all_check-20230808-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/ccc4719c-d557-4d61-873f-4c9627342e5d/1be5a17c/20230808_meeting_councilsmynumber_all_check_outline_03.pdf",
+      "digital-mynumber_all_check-20230808-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/ccc4719c-d557-4d61-873f-4c9627342e5d/5e4870ea/20230808_meeting_councilsmynumber_all_check_outline_02.pdf",
+      "digital-mynumber_all_check-20230808-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/ccc4719c-d557-4d61-873f-4c9627342e5d/5f77a174/20230817_meeting_councilsmynumber_all_check_summary_01.pdf",
+      "digital-mynumber_all_check-20230808-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/ccc4719c-d557-4d61-873f-4c9627342e5d/e43a5136/20230808_meeting_councilsmynumber_all_check_outline_00.pdf",
+      "digital-mynumber_all_check-20230808-002:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/ccc4719c-d557-4d61-873f-4c9627342e5d/eb5af099/20230808_meeting_councilsmynumber_all_check_outline_04.pdf",
+      "digital-mynumber_all_check-20231006-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/03221b7f-75b7-41ee-a0c8-cf58b5e805ff/15266755/20231006_meeting_councilsmynumber_all_check_outline_00.pdf",
+      "digital-mynumber_all_check-20231006-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/03221b7f-75b7-41ee-a0c8-cf58b5e805ff/66490c14/20231006_meeting_councilsmynumber_all_check_outline_01.pdf",
+      "digital-mynumber_all_check-20231006-003:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/03221b7f-75b7-41ee-a0c8-cf58b5e805ff/d3dc2387/20231016_meeting_councilsmynumber_all_check_summary_01.pdf",
+      "digital-mynumber_all_check-20231110-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/71736e4c-29c5-46b5-ab89-23b546dfc03e/37266fb5/20231109_meeting_councilsmynumber_all_check_outline_01.pdf",
+      "digital-mynumber_all_check-20231110-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/71736e4c-29c5-46b5-ab89-23b546dfc03e/60006b6c/20231109_meeting_councilsmynumber_all_check_agenda_00.pdf",
+      "digital-mynumber_all_check-20231110-004:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/71736e4c-29c5-46b5-ab89-23b546dfc03e/c0d6a8fb/20231110_meeting_councilsmynumber_all_check_summary_01.pdf",
+      "digital-mynumber_all_check-20231213-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/368a251f-02a6-48a5-9125-1e3f138d6b9d/7044ad7b/20231212_meeting_councilsmynumber_all_check_agenda_00.pdf",
+      "digital-mynumber_all_check-20231213-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/368a251f-02a6-48a5-9125-1e3f138d6b9d/8c1ffc7e/20231213_meeting_councilsmynumber_all_check_summary_01.pdf",
+      "digital-mynumber_all_check-20231213-005:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/368a251f-02a6-48a5-9125-1e3f138d6b9d/94da690d/20231212_meeting_councilsmynumber_all_check_outline_01.pdf",
+      "digital-mynumber_all_check-20240116-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/ba532a32-e47a-45f4-a2e6-937d456c69f5/168b8303/20240116_meeting_councilsmynumber_all_check_agenda_00.pdf",
+      "digital-mynumber_all_check-20240116-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/ba532a32-e47a-45f4-a2e6-937d456c69f5/33ea0432/20240116_meeting_councilsmynumber_all_check_outline_02.pdf",
+      "digital-mynumber_all_check-20240116-006:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/ba532a32-e47a-45f4-a2e6-937d456c69f5/afa8828a/20240116_meeting_councilsmynumber_all_check_outline_01.pdf",
       "digital-oss_kentoukai-20251118-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/113598cb-aa62-4f42-ac4f-8f6cf3e3f606/894b7b11/20251118_meeting_procurement_reform_agile-opensource_opensource_eventabstract.pdf",
       "digital-oss_kentoukai-20251118-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/74b670a0-389e-4ad8-bcee-fbfa65d44f8d/33304a6f/20251118_meeting_procurement_reform_agile-opensource_opensource_agenda.pdf",
       "digital-oss_kentoukai-20251118-001:https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/74b670a0-389e-4ad8-bcee-fbfa65d44f8d/a584e226/20251118_meeting_procurement_reform_agile-opensource_opensource_documents2.pdf",
@@ -118332,9 +118621,6 @@
     "digital-388-20220419-s03": {
       "discoveredAt": "2026/09/19 11:49"
     },
-    "digital-388-20230413-001": {
-      "lastUpdatedFromCrawl": "2026/12/02 13:25"
-    },
     "digital-388-20230606-s04": {
       "discoveredAt": "2026/11/29 22:28"
     },
@@ -129742,9 +130028,6 @@
     "mhlw-792-20130802-004": {
       "discoveredAt": "2026/11/07 07:37"
     },
-    "mhlw-793-20131011-001": {
-      "lastUpdatedFromCrawl": "2026/12/02 13:28"
-    },
     "mhlw-793-20131025-002": {
       "discoveredAt": "2026/11/07 07:37"
     },
@@ -130114,9 +130397,6 @@
     },
     "mhlw-800-20151020-003": {
       "lastUpdatedFromCrawl": "2026/11/07 07:41"
-    },
-    "mhlw-801-20110405-001": {
-      "lastUpdatedFromCrawl": "2026/12/02 13:29"
     },
     "mhlw-801-20110411-002": {
       "discoveredAt": "2026/11/07 07:41",
@@ -131454,9 +131734,6 @@
     "mhlw-830-20261015-017": {
       "discoveredAt": "2026/10/24 07:17"
     },
-    "mhlw-831-20110322-001": {
-      "lastUpdatedFromCrawl": "2026/12/02 13:29"
-    },
     "mhlw-831-20110421-002": {
       "discoveredAt": "2026/11/07 07:50",
       "lastUpdatedFromCrawl": "2026/11/22 21:48"
@@ -131559,9 +131836,6 @@
     },
     "mhlw-833-20110221-006": {
       "discoveredAt": "2026/11/07 07:50"
-    },
-    "mhlw-834-20100827-001": {
-      "lastUpdatedFromCrawl": "2026/12/02 13:29"
     },
     "mhlw-834-20101018-002": {
       "discoveredAt": "2026/11/07 07:51",
@@ -131919,9 +132193,6 @@
     },
     "mhlw-850-20140829-008": {
       "discoveredAt": "2026/11/07 07:53"
-    },
-    "mhlw-851-20120926-001": {
-      "lastUpdatedFromCrawl": "2026/12/02 13:32"
     },
     "mhlw-851-20121116-002": {
       "discoveredAt": "2026/11/07 07:53"
@@ -133315,9 +133586,6 @@
     "mhlw-881-20190605-005": {
       "discoveredAt": "2026/11/07 08:01"
     },
-    "mhlw-882-20111125-001": {
-      "lastUpdatedFromCrawl": "2026/12/02 13:35"
-    },
     "mhlw-882-20111207-002": {
       "discoveredAt": "2026/11/07 08:01"
     },
@@ -133350,9 +133618,6 @@
     },
     "mhlw-883-20220517-010": {
       "discoveredAt": "2026/09/19 18:31"
-    },
-    "mhlw-884-20111227-001": {
-      "lastUpdatedFromCrawl": "2026/12/02 13:35"
     },
     "mhlw-884-20120116-002": {
       "discoveredAt": "2026/11/07 08:01"
@@ -134351,9 +134616,6 @@
     },
     "mhlw-928-20261208-011": {
       "discoveredAt": "2026/12/02 16:35"
-    },
-    "mhlw-929-20131225-001": {
-      "lastUpdatedFromCrawl": "2026/12/02 13:33"
     },
     "mhlw-929-20140114-002": {
       "discoveredAt": "2026/11/07 08:10"
