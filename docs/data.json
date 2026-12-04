@@ -3911,6 +3911,15 @@
       "pastYearCount": 9
     },
     {
+      "id": "cas-chiikimirai_yushikishakaigi",
+      "ministry": "CAS",
+      "category": "PANEL",
+      "name": "地域未来戦略有識者会議",
+      "officialUrl": "https://www.cas.go.jp/jp/seisaku/chiikimirai_yushikishakaigi/index.html",
+      "pastYearCount": 1,
+      "isNewlyDiscovered": true
+    },
+    {
       "id": "cas-chotatsu",
       "ministry": "CAS",
       "category": "LIAISON",
@@ -12722,8 +12731,7 @@
       "category": "COUNCIL",
       "name": "所属集団判定会議",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/newpage_12481.html",
-      "pastYearCount": 30,
-      "isNewlyDiscovered": true
+      "pastYearCount": 30
     },
     {
       "id": "mhlw-2884",
@@ -14051,7 +14059,7 @@
       "category": "SECTION",
       "name": "職業安定分科会雇用保険部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126980_00007.html",
-      "pastYearCount": 31,
+      "pastYearCount": 32,
       "isNewlyDiscovered": true
     },
     {
@@ -17400,8 +17408,7 @@
       "name": "「太陽電池廃棄物の再資源化等の推進に関する法律」の下位法令の策定等に係る検討会",
       "officialUrl": "https://www.env.go.jp/council/03recycle/yoshi03-16_00001.html",
       "description": "太陽電池廃棄物の再資源化等の推進に関する法律の下位法令の策定等に向けた有識者検討会。",
-      "pastYearCount": 3,
-      "isNewlyDiscovered": true
+      "pastYearCount": 3
     },
     {
       "id": "moe-2970",
@@ -19416,6 +19423,14 @@
       "pastYearCount": 0
     },
     {
+      "id": "smea-170606smartsme",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "name": "平成29年",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/smartsme/170606smartsme.html",
+      "pastYearCount": 1
+    },
+    {
       "id": "smea-180111syokoutyukinarikata",
       "ministry": "SMEA",
       "category": "STUDY",
@@ -19438,6 +19453,15 @@
       "name": "平成31年",
       "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/smartsme/190424smartsme.html",
       "pastYearCount": 1
+    },
+    {
+      "id": "smea-jinzai_platform_guideline",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "name": "中小企業・小規模事業者における人材活躍の好循環創出プラットフォーム(仮称)構築及び人材活用ガイドライン改訂支援事業実務検討会",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/jinzai_platform_guideline/001.html",
+      "pastYearCount": 0,
+      "isNewlyDiscovered": true
     },
     {
       "id": "smea-keiei_bansou",
@@ -19577,8 +19601,21 @@
       "name": "第30回 所属集団判定会議",
       "date": "2026/12/11",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/newpage_12481.html",
-      "isNewlyDiscovered": true,
       "materials": []
+    },
+    {
+      "id": "mhlw-938-20261211-218",
+      "councilId": "mhlw-938",
+      "name": "第218回 職業安定分科会雇用保険部会",
+      "date": "2026/12/11",
+      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_77848.html",
+      "isNewlyDiscovered": true,
+      "materials": [
+        {
+          "name": "傍聴される皆さまへの留意事項[54KB]",
+          "url": "https://www.mhlw.go.jp/content/11607000/000671510.pdf"
+        }
+      ]
     },
     {
       "id": "mhlw-engo_shinsa-20261211-679",
@@ -19788,7 +19825,6 @@
       "name": "「太陽電池廃棄物の再資源化等の推進に関する法律」の下位法令の策定等に係る検討会(第3回)",
       "date": "2026/12/04",
       "officialUrl": "https://www.env.go.jp/recycle/car/page_00018.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -21995,6 +22031,28 @@
         {
           "name": "【資料5-3】令和8年度介護従事者処遇状況等調査結果(案)[3.6MB]",
           "url": "https://www.mhlw.go.jp/content/12300000/001771227.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cas-chiikimirai_yushikishakaigi-20261119-001",
+      "councilId": "cas-chiikimirai_yushikishakaigi",
+      "name": "第1回地域未来戦略有識者会議",
+      "date": "2026/11/19",
+      "officialUrl": "https://www.cas.go.jp/jp/seisaku/chiikimirai_yushikishakaigi/dai1/gijisidai.html",
+      "isNewlyDiscovered": true,
+      "materials": [
+        {
+          "name": "議事次第",
+          "url": "https://www.cas.go.jp/jp/seisaku/chiikimirai_yushikishakaigi/dai1/gijisidai.pdf"
+        },
+        {
+          "name": "【第1回 地域未来戦略有識者会議 資料】地域未来戦略について",
+          "url": "https://www.cas.go.jp/jp/seisaku/chiikimirai_yushikishakaigi/dai1/shiryo1.pdf"
+        },
+        {
+          "name": "議事概要",
+          "url": "https://www.cas.go.jp/jp/seisaku/chiikimirai_yushikishakaigi/dai1/gijigaiyo.pdf"
         }
       ]
     },
@@ -227517,8 +227575,8 @@
     "cas-zensedai_hosyo",
     "mof-zaiseiseido_bunkakai"
   ],
-  "lastCrawlTime": "2026/12/04 10:32",
+  "lastCrawlTime": "2026/12/04 23:04",
   "hasArchive": true,
-  "totalMeetingsCount": 25831,
-  "totalMaterialsCount": 164155
+  "totalMeetingsCount": 25834,
+  "totalMaterialsCount": 164160
 }
