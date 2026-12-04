@@ -9115,8 +9115,7 @@
       "category": "WORKING_GROUP",
       "name": "成長企業への資金供給の在り方等に関するワーキング・グループ",
       "officialUrl": "https://www.fsa.go.jp/singi/singi_kinyu/seityousikin_wg/seityousikin_wg_index.html",
-      "pastYearCount": 4,
-      "isNewlyDiscovered": true
+      "pastYearCount": 4
     },
     {
       "id": "fsa-kinyu_shihyou_kisei",
@@ -10077,8 +10076,7 @@
       "name": "農薬第一専門調査会",
       "officialUrl": "https://www.fsc.go.jp/senmon/nouyaku/nou_dai1_senmon_susa_index.html",
       "description": "食品安全委員会における農薬第一専門調査会。",
-      "pastYearCount": 54,
-      "isNewlyDiscovered": true
+      "pastYearCount": 54
     },
     {
       "id": "fsc-nouyaku_dai2",
@@ -12724,7 +12722,8 @@
       "category": "COUNCIL",
       "name": "所属集団判定会議",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/newpage_12481.html",
-      "pastYearCount": 29
+      "pastYearCount": 30,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-2884",
@@ -14052,7 +14051,8 @@
       "category": "SECTION",
       "name": "職業安定分科会雇用保険部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126980_00007.html",
-      "pastYearCount": 29
+      "pastYearCount": 31,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-939",
@@ -14164,8 +14164,7 @@
       "category": "SECTION",
       "name": "労働政策基本部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-rousei_471121.html",
-      "pastYearCount": 44,
-      "isNewlyDiscovered": true
+      "pastYearCount": 44
     },
     {
       "id": "mhlw-953",
@@ -14253,8 +14252,7 @@
       "category": "SECTION",
       "name": "医師分科会医師専門研修部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-idou_127790_00003.html",
-      "pastYearCount": 7,
-      "isNewlyDiscovered": true
+      "pastYearCount": 7
     },
     {
       "id": "mhlw-964",
@@ -15175,8 +15173,7 @@
       "name": "社会保障審議会 医療保険部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_28708.html",
       "description": "厚生労働省社会保障審議会における医療保険部会。",
-      "pastYearCount": 40,
-      "isNewlyDiscovered": true
+      "pastYearCount": 40
     },
     {
       "id": "mhlw-shakai_hosho_kaigo_hoken",
@@ -17403,7 +17400,8 @@
       "name": "「太陽電池廃棄物の再資源化等の推進に関する法律」の下位法令の策定等に係る検討会",
       "officialUrl": "https://www.env.go.jp/council/03recycle/yoshi03-16_00001.html",
       "description": "太陽電池廃棄物の再資源化等の推進に関する法律の下位法令の策定等に向けた有識者検討会。",
-      "pastYearCount": 1
+      "pastYearCount": 3,
+      "isNewlyDiscovered": true
     },
     {
       "id": "moe-2970",
@@ -19574,6 +19572,15 @@
       "materials": []
     },
     {
+      "id": "mhlw-2883-20261211-030",
+      "councilId": "mhlw-2883",
+      "name": "第30回 所属集団判定会議",
+      "date": "2026/12/11",
+      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/newpage_12481.html",
+      "isNewlyDiscovered": true,
+      "materials": []
+    },
+    {
       "id": "mhlw-engo_shinsa-20261211-679",
       "councilId": "mhlw-engo_shinsa",
       "name": "第679回 援護審査会",
@@ -19678,7 +19685,6 @@
       "name": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」(第4回)",
       "date": "2026/12/04",
       "officialUrl": "https://www.fsa.go.jp/singi/singi_kinyu/seityousikin_wg/gijishidai/20261204.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "金融審議会 成長企業への資金供給の在り方等に関するワーキング・グループ報告(案)",
@@ -19737,7 +19743,6 @@
       "name": "第3回 医師分科会医師専門研修部会 (2026年)",
       "date": "2026/12/04",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_77757.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第[58KB]",
@@ -19778,6 +19783,28 @@
       ]
     },
     {
+      "id": "moe-2961-20261204-003",
+      "councilId": "moe-2961",
+      "name": "「太陽電池廃棄物の再資源化等の推進に関する法律」の下位法令の策定等に係る検討会(第3回)",
+      "date": "2026/12/04",
+      "officialUrl": "https://www.env.go.jp/recycle/car/page_00018.html",
+      "isNewlyDiscovered": true,
+      "materials": [
+        {
+          "name": "議事次第",
+          "url": "https://www.env.go.jp/council/content/03recycle03/000445999.pdf"
+        },
+        {
+          "name": "資料1_太陽光パネルのリサイクル制度について(事業用太陽電池廃棄者の判断基準等)",
+          "url": "https://www.env.go.jp/council/content/03recycle03/000446000.pdf"
+        },
+        {
+          "name": "参考資料1_委員等名簿",
+          "url": "https://www.env.go.jp/council/content/03recycle03/000446001.pdf"
+        }
+      ]
+    },
+    {
       "id": "cfa-hoshokin_yuseishujutsu-20261203-022",
       "councilId": "cfa-hoshokin_yuseishujutsu",
       "name": "補償金・優生手術等一時金認定審査部会(第22回)",
@@ -19799,6 +19826,10 @@
         {
           "name": "参考資料3:補償金・優生手術等一時金認定審査部会 委員名簿",
           "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/2b888b82-7302-4cba-8f89-9ea9b23f114c/4a5db5d2/20261125_councils_hoshokin-yuseishujutsu_2b888b82_03.pdf"
+        },
+        {
+          "name": "議事要旨",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/2b888b82-7302-4cba-8f89-9ea9b23f114c/e9993a68/20261204_councils_hoshokin-yuseishujutsu_2b888b82_04.pdf"
         }
       ]
     },
@@ -19845,7 +19876,48 @@
       "name": "第217回 職業安定分科会雇用保険部会",
       "date": "2026/12/03",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_77578.html",
-      "materials": []
+      "materials": [
+        {
+          "name": "第217回議事次第",
+          "url": "https://www.mhlw.go.jp/content/11601000/001775765.pdf"
+        },
+        {
+          "name": "【資料1】これまでの議論の整理と具体的な制度設計案",
+          "url": "https://www.mhlw.go.jp/content/11601000/001775766.pdf"
+        },
+        {
+          "name": "【資料2】財政運営について➁",
+          "url": "https://www.mhlw.go.jp/content/11601000/001775767.pdf"
+        },
+        {
+          "name": "【資料3】雇用保険の適用拡大の施行に向けた取組について​",
+          "url": "https://www.mhlw.go.jp/content/11601000/001775768.pdf"
+        },
+        {
+          "name": "【資料4】高年齢雇用継続給付について",
+          "url": "https://www.mhlw.go.jp/content/11601000/001775769.pdf"
+        },
+        {
+          "name": "【資料5】雇用保険二事業について(報告)",
+          "url": "https://www.mhlw.go.jp/content/11601000/001775770.pdf"
+        },
+        {
+          "name": "【資料6】雇用保険二事業に基づく助成金の効果検証の取組強化(報告)",
+          "url": "https://www.mhlw.go.jp/content/11601000/001775771.pdf"
+        },
+        {
+          "name": "【参考資料1】雇用保険制度の概要",
+          "url": "https://www.mhlw.go.jp/content/11601000/001775772.pdf"
+        },
+        {
+          "name": "【参考資料2】雇用保険制度の主要指標",
+          "url": "https://www.mhlw.go.jp/content/11601000/001775773.pdf"
+        },
+        {
+          "name": "【参考資料3】雇用保険二事業 令和7年度評価・令和8年度目標設定,及び令和9年度の概算要求の反映状況",
+          "url": "https://www.mhlw.go.jp/content/11601000/001775774.pdf"
+        }
+      ]
     },
     {
       "id": "mhlw-shakai_hosho_iryou_hoken-20261203-223",
@@ -21780,7 +21852,6 @@
       "name": "第55回農薬第一専門調査会",
       "date": "2026/11/20",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20261120no1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -34356,7 +34427,6 @@
       "name": "第54回農薬第一専門調査会",
       "date": "2026/09/28",
       "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20260928no1",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -227416,220 +227486,6 @@
           "type": "HTML"
         }
       ]
-    },
-    {
-      "id": "fsc-honkaigi-20241203-964",
-      "councilId": "fsc-honkaigi",
-      "name": "第964回 食品安全委員会",
-      "date": "2024/12/03",
-      "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20241203fsc",
-      "materials": [
-        {
-          "name": "議事録",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241203fsc&fileId=999",
-          "type": "HTML"
-        },
-        {
-          "name": "議事次第",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241203fsc&fileId=010"
-        },
-        {
-          "name": "座席表",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241203fsc&fileId=021"
-        },
-        {
-          "name": "資料1-1:食品健康影響評価について<アクリナトリン>",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241203fsc&fileId=110"
-        },
-        {
-          "name": "資料1-2:食品健康影響評価について<インピルフルキサム>",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241203fsc&fileId=120"
-        },
-        {
-          "name": "資料1-3:食品健康影響評価について<クロフェンテジン>",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241203fsc&fileId=130"
-        },
-        {
-          "name": "資料1-4:食品健康影響評価について<スピロジクロフェン>",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241203fsc&fileId=140"
-        },
-        {
-          "name": "資料1-5:食品健康影響評価について<スピロピジオン>",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241203fsc&fileId=150"
-        },
-        {
-          "name": "資料1-6:食品健康影響評価について<スルホキサフロル>",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241203fsc&fileId=160"
-        },
-        {
-          "name": "資料1-7:食品健康影響評価について<フルチアニル>",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241203fsc&fileId=170"
-        },
-        {
-          "name": "資料1-8:食品健康影響評価について<マンジプロパミド>",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241203fsc&fileId=180"
-        },
-        {
-          "name": "資料1-9:「アクリナトリン」「インピルフルキサム」「クロフェンテジン」「スピロジクロフェン」「スピロピジオン」「スルホキサフロル」「フルチアニル」「マンジプロパミド」の食品安全基本法第24条第1項第1号に基づく食品健康影響評価について",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241203fsc&fileId=190"
-        },
-        {
-          "name": "資料2:農薬第三専門調査会における審議結果について<プロパモカルブ>",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241203fsc&fileId=200"
-        },
-        {
-          "name": "資料3:動物用医薬品専門調査会における審議結果について<プラレトリン>",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241203fsc&fileId=300"
-        },
-        {
-          "name": "資料4:動物用医薬品に係る食品健康影響評価の審議結果について<ワクチン添加剤(ベンジルペニシリンカリウム)>",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241203fsc&fileId=400"
-        },
-        {
-          "name": "議事概要",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241203fsc&fileId=900"
-        }
-      ]
-    },
-    {
-      "id": "mhlw-938-20241203-200",
-      "councilId": "mhlw-938",
-      "name": "第200回 職業安定分科会雇用保険部会",
-      "date": "2024/12/03",
-      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_45977.html",
-      "materials": [
-        {
-          "name": "第200回 議事次第",
-          "url": "https://www.mhlw.go.jp/content/11601000/001343219.pdf"
-        },
-        {
-          "name": "【資料1】財政運営(失業等給付・雇用保険二事業2)について",
-          "url": "https://www.mhlw.go.jp/content/11601000/001343220.pdf"
-        },
-        {
-          "name": "【資料2】財政運営(育児休業給付2)について",
-          "url": "https://www.mhlw.go.jp/content/11601000/001343221.pdf"
-        },
-        {
-          "name": "【資料3-1】雇用保険二事業について(報告)",
-          "url": "https://www.mhlw.go.jp/content/11601000/001343222.pdf"
-        },
-        {
-          "name": "【資料3-2】雇用保険二事業に基づく助成金の効果検証の取組強化(報告)",
-          "url": "https://www.mhlw.go.jp/content/11601000/001343223.pdf"
-        },
-        {
-          "name": "【参考資料】雇用保険制度の主要指標",
-          "url": "https://www.mhlw.go.jp/content/11601000/001343224.pdf"
-        },
-        {
-          "name": "第200回 職業安定分科会雇用保険部会 議事録",
-          "url": "https://www.mhlw.go.jp/stf/newpage_48879.html",
-          "type": "HTML"
-        }
-      ]
-    },
-    {
-      "id": "mhlw-shakai_hosho_nenkin-20241203-022",
-      "councilId": "mhlw-shakai_hosho_nenkin",
-      "name": "第22回 社会保障審議会 年金部会",
-      "date": "2024/12/03",
-      "officialUrl": "https://www.mhlw.go.jp/stf/shingi2/nenkin_20241203.html",
-      "materials": [
-        {
-          "name": "議事次第[36KB]",
-          "url": "https://www.mhlw.go.jp/content/12401000/001343847.pdf"
-        },
-        {
-          "name": "委員名簿[101KB]",
-          "url": "https://www.mhlw.go.jp/content/12401000/001343848.pdf"
-        },
-        {
-          "name": "座席図[112KB]",
-          "url": "https://www.mhlw.go.jp/content/12401000/001344265.pdf"
-        },
-        {
-          "name": "資料1[991KB]",
-          "url": "https://www.mhlw.go.jp/content/12401000/001343851.pdf"
-        },
-        {
-          "name": "資料2[583KB]",
-          "url": "https://www.mhlw.go.jp/content/12401000/001344173.pdf"
-        },
-        {
-          "name": "島村委員提出資料[571KB]",
-          "url": "https://www.mhlw.go.jp/content/12401000/001344466.pdf"
-        },
-        {
-          "name": "嵩委員提出資料[344KB]",
-          "url": "https://www.mhlw.go.jp/content/12401000/001344467.pdf"
-        },
-        {
-          "name": "第22回 議事録",
-          "url": "https://www.mhlw.go.jp/stf/newpage_20241211.html"
-        }
-      ]
-    },
-    {
-      "id": "mic-5_2_6ghz_lan_wg-20241203-002",
-      "councilId": "mic-5_2_6ghz_lan_wg",
-      "name": "情報通信審議会 情報通信技術分科会 陸上無線通信委員会 5.2GHz帯及び6GHz帯無線LAN作業班 AFCシステム運用検討アドホックグループ（第2回）（2024年12月3日開催）",
-      "date": "2024/12/03",
-      "officialUrl": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/rikujou/02kiban12_04000401.html",
-      "materials": [
-        {
-          "name": "AFCシステム運用検討アドホックグループ(第1回)議事概要(案)",
-          "url": "https://www.soumu.go.jp/main_content/000984654.pdf"
-        },
-        {
-          "name": "諸外国における6GHz帯周波数共用システム運用等に関する調査の現状報告",
-          "url": "https://www.soumu.go.jp/main_content/000984656.pdf"
-        },
-        {
-          "name": "第2回会合において議論いただきたいこと",
-          "url": "https://www.soumu.go.jp/main_content/000984657.pdf"
-        },
-        {
-          "name": "AFCシステム運用検討アドホックグループ構成員名簿",
-          "url": "https://www.soumu.go.jp/main_content/000984658.pdf"
-        }
-      ]
-    },
-    {
-      "id": "nta-shingikai-20241203-027",
-      "councilId": "nta-shingikai",
-      "name": "第27回 国税審議会",
-      "date": "2024/12/03",
-      "round": 27,
-      "officialUrl": "https://www.nta.go.jp/about/council/shingikai/241203/shiryo/kenkyu.htm",
-      "materials": [
-        {
-          "name": "第27回 議事要旨 (HTML)",
-          "url": "https://www.nta.go.jp/about/council/shingikai/241203/yoshi/01.htm",
-          "type": "HTML"
-        },
-        {
-          "name": "第27回 議事録 (HTML)",
-          "url": "https://www.nta.go.jp/about/council/shingikai/241203/gijiroku/index.htm",
-          "type": "HTML"
-        },
-        {
-          "name": "第27回 議事次第",
-          "url": "https://www.nta.go.jp/about/council/shingikai/241203/shiryo/pdf/01.pdf"
-        },
-        {
-          "name": "国税審議会等の概要及び最近の活動状況",
-          "url": "https://www.nta.go.jp/about/council/shingikai/241203/shiryo/pdf/02.pdf"
-        },
-        {
-          "name": "税務行政の現状と課題",
-          "url": "https://www.nta.go.jp/about/council/shingikai/241203/shiryo/pdf/03.pdf"
-        },
-        {
-          "name": "国税審議会委員名簿",
-          "url": "https://www.nta.go.jp/about/council/shingikai/241203/shiryo/pdf/meibo.pdf"
-        }
-      ]
     }
   ],
   "categories": {
@@ -227661,8 +227517,8 @@
     "cas-zensedai_hosyo",
     "mof-zaiseiseido_bunkakai"
   ],
-  "lastCrawlTime": "2026/12/03 20:52",
+  "lastCrawlTime": "2026/12/04 10:32",
   "hasArchive": true,
-  "totalMeetingsCount": 25829,
-  "totalMaterialsCount": 164141
+  "totalMeetingsCount": 25831,
+  "totalMaterialsCount": 164155
 }
