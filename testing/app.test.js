@@ -13,7 +13,9 @@ const {
   sortMeetings,
   sortCouncils,
   normalizeForSearch,
-  getReferenceDate
+  getReferenceDate,
+  serializeStateToSearchParams,
+  parseSearchParamsToState
 } = require('../docs/app.js');
 
 test('sanitizeUrl utility function (Security / XSS prevention)', async (t) => {
@@ -330,6 +332,79 @@ test('getReferenceDate utility function (Reference date for date filters and pas
     const todayMeeting = { date: todayStr };
     assert.strictEqual(isMeetingInDateRange(todayMeeting, '7D'), true, 'today meeting should be within 7D of current time');
     assert.strictEqual(isMeetingInDateRange(todayMeeting, 'PAST_YEAR'), true, 'today meeting should be within PAST_YEAR of current time');
+  });
+});
+
+test('URL search parameter serialization and parsing round-trip (Drop 156)', async (t) => {
+  await t.test('omits default state values to keep URL clean', () => {
+    const query = serializeStateToSearchParams({
+      currentTab: 'main',
+      viewMode: 'BY_COUNCIL',
+      ministryFilter: 'ALL',
+      categoryFilter: 'ALL',
+      docTypeFilter: 'ALL',
+      dateRangeFilter: 'PAST_YEAR',
+      sortBy: 'NEWEST',
+      newArrivalOnly: false,
+      watchlistOnly: false,
+      expandedCouncilIds: new Set()
+    });
+    assert.strictEqual(query, '');
+  });
+
+  await t.test('serializes and parses filter, entity focus, modal meeting, and analytics axes', () => {
+    const original = {
+      currentTab: 'main',
+      viewMode: 'BY_DATE',
+      focusedCouncilId: 'fsa-digital_finance',
+      activeModalMeeting: { id: 'fsa-digital_finance-20261102-002' },
+      searchQuery: '暗号資産',
+      ministryFilter: 'FSA',
+      categoryFilter: 'STUDY',
+      docTypeFilter: 'MINUTES',
+      dateRangeFilter: 'ALL',
+      sortBy: 'DOCS_DESC',
+      newArrivalOnly: true,
+      watchlistOnly: true
+    };
+    const qs = serializeStateToSearchParams(original);
+    const parsed = parseSearchParamsToState(qs);
+
+    assert.strictEqual(parsed.currentTab, 'main');
+    assert.strictEqual(parsed.viewMode, 'BY_DATE');
+    assert.strictEqual(parsed.councilId, 'fsa-digital_finance');
+    assert.strictEqual(parsed.meetingId, 'fsa-digital_finance-20261102-002');
+    assert.strictEqual(parsed.searchQuery, '暗号資産');
+    assert.strictEqual(parsed.ministryFilter, 'FSA');
+    assert.strictEqual(parsed.categoryFilter, 'STUDY');
+    assert.strictEqual(parsed.docTypeFilter, 'MINUTES');
+    assert.strictEqual(parsed.dateRangeFilter, 'ALL');
+    assert.strictEqual(parsed.hasExplicitRange, true);
+    assert.strictEqual(parsed.sortBy, 'DOCS_DESC');
+    assert.strictEqual(parsed.newArrivalOnly, true);
+    assert.strictEqual(parsed.watchlistOnly, true);
+
+    const analyticsQs = serializeStateToSearchParams({
+      currentTab: 'analytics',
+      analyticsMetric: 'COUNCILS',
+      analyticsFiscalYear: 2026
+    });
+    const parsedAnalytics = parseSearchParamsToState(analyticsQs);
+    assert.strictEqual(parsedAnalytics.currentTab, 'analytics');
+    assert.strictEqual(parsedAnalytics.analyticsMetric, 'COUNCILS');
+    assert.strictEqual(parsedAnalytics.analyticsFiscalYear, 2026);
+  });
+
+  await t.test('falls back safely on unrecognized or malformed parameter values', () => {
+    const parsed = parseSearchParamsToState('?tab=unknown&mode=BAD&docType=XYZ&range=999&sort=NONE&metric=INVALID&fy=abcd');
+    assert.strictEqual(parsed.currentTab, 'main');
+    assert.strictEqual(parsed.viewMode, 'BY_COUNCIL');
+    assert.strictEqual(parsed.docTypeFilter, 'ALL');
+    assert.strictEqual(parsed.dateRangeFilter, 'PAST_YEAR');
+    assert.strictEqual(parsed.hasExplicitRange, false);
+    assert.strictEqual(parsed.sortBy, 'NEWEST');
+    assert.strictEqual(parsed.analyticsMetric, 'MEETINGS');
+    assert.strictEqual(parsed.analyticsFiscalYear, null);
   });
 });
 

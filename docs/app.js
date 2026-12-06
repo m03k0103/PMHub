@@ -86,6 +86,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     currentTab: 'main',
     viewMode: 'BY_COUNCIL',
     expandedCouncilIds: new Set(),
+    focusedCouncilId: null,
     searchQuery: '',
     ministryFilter: 'ALL',
     categoryFilter: 'ALL',
@@ -94,12 +95,20 @@ document.addEventListener('DOMContentLoaded', async () => {
     watchlistOnly: false,
     newArrivalOnly: false,
     sortBy: 'NEWEST',
+    analyticsMetric: 'MEETINGS',
+    analyticsFiscalYear: null,
     watchedCouncilIds: new Set(getStoredJson('pmhub_watched', INITIAL_WATCHED_COUNCIL_IDS).filter(id => validCouncilIdsSet.size === 0 || validCouncilIdsSet.has(id))),
     theme: getStoredItem('pmhub_theme', 'light'),
     enableAiSummary: getStoredItem('pmhub_enable_ai_summary', 'false') === 'true', // Default: false (Token cost control)
     activeModalMeeting: null,
     chartsInitialized: false
   };
+  let isRestoringFromUrl = false;
+  let pendingModalMeetingId = '';
+  let pendingFocusCouncilId = '';
+  const BASE_PAGE_TITLE = (typeof document !== 'undefined' && document.title)
+    ? document.title
+    : '政策会議ウォッチ | 日本政府 各種会議 資料集約ポータル';
 
   // Pre-group meetings by council ID for O(1) lookups
   const meetingsByCouncilMap = new Map();
@@ -145,6 +154,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const el = {
     body: document.body,
     themeToggleBtn: document.getElementById('themeToggleBtn'),
+    copyShareUrlBtn: document.getElementById('copyShareUrlBtn'),
     aiSummaryToggleBtn: document.getElementById('aiSummaryToggleBtn'),
     aiSummaryToggleLabel: document.getElementById('aiSummaryToggleLabel'),
     exportDataBtn: document.getElementById('exportDataBtn'),
@@ -214,6 +224,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     modalAgenda: document.getElementById('modalAgenda'),
     modalDocsList: document.getElementById('modalDocsList'),
     copyCitationBtn: document.getElementById('copyCitationBtn'),
+    copyModalShareUrlBtn: document.getElementById('copyModalShareUrlBtn'),
     modalOfficialLinkBtn: document.getElementById('modalOfficialLinkBtn'),
 
     // Toast
@@ -303,10 +314,224 @@ document.addEventListener('DOMContentLoaded', async () => {
       if (el.archiveLoadingBanner) {
         el.archiveLoadingBanner.classList.add('hidden');
       }
-      if (state.dateRangeFilter === 'ALL' || state.dateRangeFilter === 'PREV_YEAR') {
+      if (pendingModalMeetingId) {
+        const resolvedMeeting = MEETINGS.find(m => m && m.id === pendingModalMeetingId);
+        if (resolvedMeeting) {
+          pendingModalMeetingId = '';
+          openModal(resolvedMeeting);
+        }
+      }
+      if (state.dateRangeFilter === 'ALL' || state.dateRangeFilter === 'PREV_YEAR' || pendingFocusCouncilId) {
         renderMainView();
+        if (pendingFocusCouncilId) {
+          focusCouncilCard(pendingFocusCouncilId);
+          pendingFocusCouncilId = '';
+        }
       }
     }
+  }
+
+  function getBaseShareUrl() {
+    try {
+      const loc = window.location;
+      if (!loc) return '';
+      if (loc.origin && loc.origin !== 'null' && typeof loc.pathname === 'string') {
+        return `${loc.origin}${loc.pathname}`;
+      }
+      if (loc.href) {
+        return String(loc.href).split('?')[0].split('#')[0];
+      }
+    } catch (e) {}
+    return '';
+  }
+
+  function buildShareUrl(overridePatch = null) {
+    const base = getBaseShareUrl();
+    const targetState = overridePatch
+      ? {
+          currentTab: 'main',
+          viewMode: 'BY_COUNCIL',
+          focusedCouncilId: null,
+          expandedCouncilIds: null,
+          activeModalMeeting: null,
+          focusedMeetingId: null,
+          searchQuery: '',
+          ministryFilter: 'ALL',
+          categoryFilter: 'ALL',
+          docTypeFilter: 'ALL',
+          dateRangeFilter: 'PAST_YEAR',
+          sortBy: 'NEWEST',
+          newArrivalOnly: false,
+          watchlistOnly: false,
+          analyticsMetric: 'MEETINGS',
+          analyticsFiscalYear: null,
+          ...overridePatch
+        }
+      : state;
+    const query = serializeStateToSearchParams(targetState);
+    return `${base}${query}`;
+  }
+
+  async function copyTextToClipboard(text) {
+    if (!text) return false;
+    try {
+      if (typeof navigator !== 'undefined' && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch (e) {}
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      if (ta.style) {
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+      }
+      if (document.body && typeof document.body.appendChild === 'function') {
+        document.body.appendChild(ta);
+        if (typeof ta.select === 'function') ta.select();
+        const ok = typeof document.execCommand === 'function' ? document.execCommand('copy') : false;
+        if (typeof ta.remove === 'function') ta.remove();
+        return ok;
+      }
+    } catch (e) {}
+    return false;
+  }
+
+  function updateDocumentTitle() {
+    if (typeof document === 'undefined') return;
+    let suffix = '';
+    if (state.activeModalMeeting) {
+      suffix = state.activeModalMeeting.name || '';
+    } else if (state.currentTab === 'watchlist') {
+      suffix = 'ウォッチリスト';
+    } else if (state.currentTab === 'analytics') {
+      suffix = '統計';
+    } else if (state.currentTab === 'about') {
+      suffix = '仕様・収集方針';
+    } else if (state.focusedCouncilId && councilsByIdMap.has(state.focusedCouncilId)) {
+      suffix = councilsByIdMap.get(state.focusedCouncilId);
+    } else if (state.ministryFilter !== 'ALL' && MINISTRIES[state.ministryFilter]) {
+      suffix = MINISTRIES[state.ministryFilter].name || state.ministryFilter;
+    } else if (state.searchQuery) {
+      suffix = `検索: ${state.searchQuery}`;
+    }
+    document.title = suffix ? `${suffix} | 政策会議ウォッチ (PMHub)` : BASE_PAGE_TITLE;
+  }
+
+  function syncUrlWithState() {
+    if (isRestoringFromUrl) return;
+    updateDocumentTitle();
+    try {
+      if (typeof window === 'undefined' || !window.history || typeof window.history.replaceState !== 'function') {
+        return;
+      }
+      const query = serializeStateToSearchParams(state);
+      const pathName = (window.location && typeof window.location.pathname === 'string') ? window.location.pathname : '';
+      const nextUrl = `${pathName}${query}` || './';
+      window.history.replaceState(null, '', nextUrl);
+    } catch (e) {}
+  }
+
+  function syncControlsFromState() {
+    if (el.searchInput) el.searchInput.value = state.searchQuery;
+    if (el.clearSearchBtn) el.clearSearchBtn.classList.toggle('hidden', state.searchQuery === '');
+    if (el.ministrySelect) el.ministrySelect.value = state.ministryFilter;
+    if (el.categorySelect) el.categorySelect.value = state.categoryFilter;
+    if (el.docTypeSelect) el.docTypeSelect.value = state.docTypeFilter;
+    if (el.dateRangeSelect) el.dateRangeSelect.value = state.dateRangeFilter;
+    if (el.sortBySelect) el.sortBySelect.value = state.sortBy;
+    if (el.newArrivalFilterBtn) el.newArrivalFilterBtn.classList.toggle('active', Boolean(state.newArrivalOnly));
+    if (el.watchlistFilterBtn) el.watchlistFilterBtn.classList.toggle('active', Boolean(state.watchlistOnly));
+    if (el.modeByCouncilBtn) el.modeByCouncilBtn.classList.toggle('active', state.viewMode === 'BY_COUNCIL');
+    if (el.modeByDateBtn) el.modeByDateBtn.classList.toggle('active', state.viewMode === 'BY_DATE');
+    if (el.byCouncilView) el.byCouncilView.classList.toggle('hidden', state.viewMode !== 'BY_COUNCIL');
+    if (el.byDateView) el.byDateView.classList.toggle('hidden', state.viewMode !== 'BY_DATE');
+  }
+
+  function focusCouncilCard(councilId) {
+    if (!councilId || typeof document === 'undefined') return;
+    const cardEl = document.getElementById(`council-card-${councilId}`);
+    if (!cardEl) return;
+    if (cardEl.classList && typeof cardEl.classList.add === 'function') {
+      cardEl.classList.add('council-card-highlight');
+    }
+    if (typeof cardEl.scrollIntoView === 'function') {
+      try {
+        cardEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } catch (e) {
+        try { cardEl.scrollIntoView(); } catch (e2) {}
+      }
+    }
+  }
+
+  function applyUrlStateFromLocation(isInitial = false) {
+    const searchStr = (typeof window !== 'undefined' && window.location && window.location.search) ? window.location.search : '';
+    const parsed = parseSearchParamsToState(searchStr);
+
+    isRestoringFromUrl = true;
+    try {
+      state.currentTab = parsed.currentTab;
+      state.viewMode = parsed.viewMode;
+      state.searchQuery = parsed.searchQuery;
+      state.ministryFilter = (parsed.ministryFilter !== 'ALL' && Object.keys(MINISTRIES).length > 0 && !MINISTRIES[parsed.ministryFilter])
+        ? 'ALL'
+        : parsed.ministryFilter;
+      state.categoryFilter = parsed.categoryFilter;
+      state.docTypeFilter = parsed.docTypeFilter;
+      state.dateRangeFilter = parsed.dateRangeFilter;
+      state.sortBy = parsed.sortBy;
+      state.newArrivalOnly = parsed.newArrivalOnly;
+      state.watchlistOnly = parsed.watchlistOnly;
+      state.analyticsMetric = parsed.analyticsMetric;
+      if (parsed.analyticsFiscalYear) {
+        state.analyticsFiscalYear = parsed.analyticsFiscalYear;
+      }
+
+      state.expandedCouncilIds.clear();
+      state.focusedCouncilId = null;
+      pendingFocusCouncilId = '';
+      pendingModalMeetingId = '';
+
+      if (parsed.councilId && councilsMap.has(parsed.councilId)) {
+        state.expandedCouncilIds.add(parsed.councilId);
+        state.focusedCouncilId = parsed.councilId;
+        const targetCouncil = councilsMap.get(parsed.councilId);
+        if (!parsed.hasExplicitRange && targetCouncil && !councilMatchesFilters(targetCouncil)) {
+          state.dateRangeFilter = 'ALL';
+        }
+        if ((state.dateRangeFilter === 'ALL' || state.dateRangeFilter === 'PREV_YEAR') && !isArchiveLoaded) {
+          pendingFocusCouncilId = parsed.councilId;
+        }
+      }
+
+      syncControlsFromState();
+
+      if (state.currentTab !== 'main') {
+        switchTab(state.currentTab);
+      } else if (!isInitial) {
+        switchTab('main');
+      }
+
+      renderMainView();
+      if (state.focusedCouncilId && state.currentTab === 'main' && state.viewMode === 'BY_COUNCIL') {
+        focusCouncilCard(state.focusedCouncilId);
+      }
+
+      if (parsed.meetingId) {
+        const targetMeeting = MEETINGS.find(m => m && m.id === parsed.meetingId);
+        if (targetMeeting) {
+          openModal(targetMeeting);
+        } else if (window.HAS_ARCHIVE && !isArchiveLoaded) {
+          pendingModalMeetingId = parsed.meetingId;
+        }
+      } else if (!isInitial && state.activeModalMeeting) {
+        closeModal();
+      }
+    } finally {
+      isRestoringFromUrl = false;
+    }
+    updateDocumentTitle();
   }
 
   // --- INITIALIZATION ---
@@ -330,12 +555,21 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (el.loadingState) el.loadingState.classList.add('hidden');
     if (el.byCouncilView) el.byCouncilView.classList.remove('hidden');
     updateHeroStats();
-    renderMainView();
+    applyUrlStateFromLocation(true);
     renderWatchlist();
+
+    const needsPriorityArchive = Boolean(
+      pendingModalMeetingId ||
+      pendingFocusCouncilId ||
+      state.dateRangeFilter === 'ALL' ||
+      state.dateRangeFilter === 'PREV_YEAR'
+    );
 
     // Trigger progressive background fetch for archive
     if (window.HAS_ARCHIVE) {
-      if (typeof requestIdleCallback === 'function') {
+      if (needsPriorityArchive) {
+        fetchArchiveData(true);
+      } else if (typeof requestIdleCallback === 'function') {
         requestIdleCallback(() => fetchArchiveData(false), { timeout: 2000 });
       } else {
         setTimeout(() => fetchArchiveData(false), 600);
@@ -552,6 +786,35 @@ document.addEventListener('DOMContentLoaded', async () => {
     // Export Data Button
     el.exportDataBtn.addEventListener('click', exportFilteredData);
 
+    // Share URL Buttons
+    if (el.copyShareUrlBtn) {
+      el.copyShareUrlBtn.addEventListener('click', async () => {
+        const shareUrl = buildShareUrl();
+        const copied = await copyTextToClipboard(shareUrl);
+        showToast(copied ? '現在の表示状態のURLをクリップボードにコピーしました 🔗' : 'URLのコピーに失敗しました');
+      });
+    }
+
+    if (el.copyModalShareUrlBtn) {
+      el.copyModalShareUrlBtn.addEventListener('click', async () => {
+        if (!state.activeModalMeeting) return;
+        const m = state.activeModalMeeting;
+        const shareUrl = buildShareUrl({
+          councilId: null,
+          focusedCouncilId: m.councilId || null,
+          activeModalMeeting: m
+        });
+        const copied = await copyTextToClipboard(shareUrl);
+        showToast(copied ? 'この開催回の直リンクURLをコピーしました 🔗' : 'URLのコピーに失敗しました');
+      });
+    }
+
+    if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+      window.addEventListener('popstate', () => {
+        applyUrlStateFromLocation(false);
+      });
+    }
+
     if (el.copyRssBtn) {
       el.copyRssBtn.addEventListener('click', () => {
         navigator.clipboard.writeText(el.rssUrlInput.value);
@@ -634,6 +897,36 @@ document.addEventListener('DOMContentLoaded', async () => {
         return;
       }
 
+      const shareCouncilBtn = target.closest('[data-share-council-id]');
+      if (shareCouncilBtn) {
+        if (typeof e.stopPropagation === 'function') e.stopPropagation();
+        const cid = shareCouncilBtn.getAttribute('data-share-council-id');
+        if (cid) {
+          const shareUrl = buildShareUrl({ focusedCouncilId: cid });
+          copyTextToClipboard(shareUrl).then((ok) => {
+            showToast(ok ? '会議体の直リンクURLをコピーしました 🔗' : 'URLのコピーに失敗しました');
+          });
+        }
+        return;
+      }
+
+      const shareMeetingBtn = target.closest('[data-share-meeting-id]');
+      if (shareMeetingBtn) {
+        if (typeof e.stopPropagation === 'function') e.stopPropagation();
+        const mid = shareMeetingBtn.getAttribute('data-share-meeting-id');
+        if (mid) {
+          const mObj = MEETINGS.find(m => m && m.id === mid);
+          const shareUrl = buildShareUrl({
+            focusedCouncilId: (mObj && mObj.councilId) || null,
+            focusedMeetingId: mid
+          });
+          copyTextToClipboard(shareUrl).then((ok) => {
+            showToast(ok ? '開催回の直リンクURLをコピーしました 🔗' : 'URLのコピーに失敗しました');
+          });
+        }
+        return;
+      }
+
       const councilHeader = target.closest('.council-accordion-header[data-council-id]');
       if (councilHeader) {
         const cid = councilHeader.getAttribute('data-council-id');
@@ -646,6 +939,36 @@ document.addEventListener('DOMContentLoaded', async () => {
     document.addEventListener('keydown', (e) => {
       const target = e.target;
       if (!target || typeof target.closest !== 'function') return;
+      const shareCouncilBtn = target.closest('[data-share-council-id]');
+      if (shareCouncilBtn) {
+        if (typeof e.stopPropagation === 'function') e.stopPropagation();
+        const cid = shareCouncilBtn.getAttribute('data-share-council-id');
+        if (cid) {
+          const shareUrl = buildShareUrl({ focusedCouncilId: cid });
+          copyTextToClipboard(shareUrl).then((ok) => {
+            showToast(ok ? '会議体の直リンクURLをコピーしました 🔗' : 'URLのコピーに失敗しました');
+          });
+        }
+        return;
+      }
+
+      const shareMeetingBtn = target.closest('[data-share-meeting-id]');
+      if (shareMeetingBtn) {
+        if (typeof e.stopPropagation === 'function') e.stopPropagation();
+        const mid = shareMeetingBtn.getAttribute('data-share-meeting-id');
+        if (mid) {
+          const mObj = MEETINGS.find(m => m && m.id === mid);
+          const shareUrl = buildShareUrl({
+            focusedCouncilId: (mObj && mObj.councilId) || null,
+            focusedMeetingId: mid
+          });
+          copyTextToClipboard(shareUrl).then((ok) => {
+            showToast(ok ? '開催回の直リンクURLをコピーしました 🔗' : 'URLのコピーに失敗しました');
+          });
+        }
+        return;
+      }
+
       const councilHeader = target.closest('.council-accordion-header[data-council-id]');
       if (councilHeader) {
         const cid = councilHeader.getAttribute('data-council-id');
@@ -677,7 +1000,10 @@ document.addEventListener('DOMContentLoaded', async () => {
       renderCharts();
     }
 
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (!isRestoringFromUrl && typeof window.scrollTo === 'function') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    syncUrlWithState();
   }
 
   // --- VIEW MODE SWITCHING ---
@@ -704,6 +1030,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     } else {
       renderByDateView();
     }
+    syncUrlWithState();
   }
 
 
@@ -717,6 +1044,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     state.watchlistOnly = false;
     state.newArrivalOnly = false;
     state.sortBy = 'NEWEST';
+    state.focusedCouncilId = null;
+    state.expandedCouncilIds.clear();
 
     el.searchInput.value = '';
     el.clearSearchBtn.classList.add('hidden');
@@ -1047,6 +1376,9 @@ document.addEventListener('DOMContentLoaded', async () => {
           <div class="card-date-badge" title="会議の開催年月日">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
             <span>開催日: ${formatDate(meeting.date)}</span>
+            <button class="btn-share-icon" type="button" data-share-meeting-id="${escapeHtml(meeting.id)}" title="この開催回の直リンクURLをコピー" aria-label="この開催回のURLをコピー">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            </button>
           </div>
         </div>
 
@@ -1289,6 +1621,9 @@ document.addEventListener('DOMContentLoaded', async () => {
             <span class="meeting-row-date">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
               ${formatDate(m.date)}
+              <button class="btn-share-icon" type="button" data-share-meeting-id="${escapeHtml(m.id)}" title="この開催回の直リンクURLをコピー" aria-label="この開催回のURLをコピー">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              </button>
             </span>
           </div>
           ${(state.enableAiSummary && m.summary) ? `<div class="meeting-row-summary">${escapeHtml(m.summary)}</div>` : ''}
@@ -1305,10 +1640,16 @@ document.addEventListener('DOMContentLoaded', async () => {
                 <span class="badge-ministry ${c.ministry}">${minInfo.name}</span>
                 <span class="badge-category">${getCategoryLabel(c.category)}</span>
                 ${(Boolean(c.isNewlyDiscovered) || councilMeetings.some(m => m.isNewlyDiscovered)) ? `<span class="badge-new-arrival">新着${councilMeetings.filter(m => m.isNewlyDiscovered).length > 0 ? ` ${councilMeetings.filter(m => m.isNewlyDiscovered).length}件` : ''}</span>` : ''}
-                <button class="btn-watchlist-toggle ${isWatching ? 'watching' : ''}" style="margin-left: auto;" data-watchlist-council-id="${escapeHtml(c.id)}">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="${isWatching ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                  ${isWatching ? 'ウォッチ中' : 'ウォッチ'}
-                </button>
+                <div class="council-top-actions">
+                  <button class="btn-share-inline" type="button" data-share-council-id="${escapeHtml(c.id)}" title="この会議体のURLをコピー">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                    URL
+                  </button>
+                  <button class="btn-watchlist-toggle ${isWatching ? 'watching' : ''}" data-watchlist-council-id="${escapeHtml(c.id)}">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="${isWatching ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    ${isWatching ? 'ウォッチ中' : 'ウォッチ'}
+                  </button>
+                </div>
               </div>
               <span class="council-header-title">
                 ${escapeHtml(c.name)}
@@ -1349,12 +1690,19 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (state.expandedCouncilIds.has(councilId)) {
       state.expandedCouncilIds.delete(councilId);
       cardEl.classList.remove('expanded');
+      cardEl.classList.remove('council-card-highlight');
       if (headerEl) headerEl.setAttribute('aria-expanded', 'false');
+      if (state.focusedCouncilId === councilId) {
+        const remaining = Array.from(state.expandedCouncilIds);
+        state.focusedCouncilId = remaining.length > 0 ? remaining[remaining.length - 1] : null;
+      }
     } else {
       state.expandedCouncilIds.add(councilId);
+      state.focusedCouncilId = councilId;
       cardEl.classList.add('expanded');
       if (headerEl) headerEl.setAttribute('aria-expanded', 'true');
     }
+    syncUrlWithState();
   };
 
   window.handleCouncilAccordionKeydown = function(e, councilId) {
@@ -1442,11 +1790,13 @@ document.addEventListener('DOMContentLoaded', async () => {
       });
     }
     renderMinistryChart();
+    syncUrlWithState();
   };
 
   window.setAnalyticsFiscalYear = function(fy) {
     state.analyticsFiscalYear = parseInt(fy, 10);
     renderTimelineChart();
+    syncUrlWithState();
   };
 
   function renderMinistryChart() {
@@ -1758,6 +2108,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       el.modalCloseBtn.focus();
     }
     document.addEventListener('keydown', handleModalKeyDown);
+    syncUrlWithState();
   }
 
   function closeModal() {
@@ -1768,6 +2119,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       lastActiveElement.focus();
       lastActiveElement = null;
     }
+    syncUrlWithState();
   }
 
   function copyCitationText() {
@@ -2071,6 +2423,123 @@ function getReferenceDate() {
   return new Date();
 }
 
+const VALID_URL_TABS = new Set(['main', 'watchlist', 'analytics', 'about']);
+const VALID_URL_MODES = new Set(['BY_COUNCIL', 'BY_DATE']);
+const VALID_URL_DOC_TYPES = new Set(['ALL', 'MINUTES', 'MATERIALS']);
+const VALID_URL_RANGES = new Set(['PAST_YEAR', 'ALL', '7D', '30D', '90D', 'YEAR', 'PREV_YEAR']);
+const VALID_URL_SORTS = new Set(['NEWEST', 'OLDEST', 'DOCS_DESC', 'DOCS_ASC', 'MEETINGS_DESC', 'MEETINGS_ASC']);
+const VALID_URL_METRICS = new Set(['COUNCILS', 'MEETINGS', 'MATERIALS']);
+
+function serializeStateToSearchParams(s = {}) {
+  const params = new URLSearchParams();
+  const tab = VALID_URL_TABS.has(s.currentTab) ? s.currentTab : 'main';
+  if (tab !== 'main') params.set('tab', tab);
+
+  const mode = VALID_URL_MODES.has(s.viewMode) ? s.viewMode : 'BY_COUNCIL';
+  if (mode !== 'BY_COUNCIL') params.set('mode', mode);
+
+  if (tab === 'main') {
+    let councilId = typeof s.focusedCouncilId === 'string' ? s.focusedCouncilId.trim() : '';
+    if (!councilId && s.expandedCouncilIds && typeof s.expandedCouncilIds.size === 'number' && s.expandedCouncilIds.size > 0) {
+      const ids = Array.from(s.expandedCouncilIds);
+      councilId = ids[ids.length - 1] || '';
+    }
+    if (councilId) params.set('council', councilId);
+  }
+
+  const meetingId = (s.activeModalMeeting && s.activeModalMeeting.id)
+    ? String(s.activeModalMeeting.id).trim()
+    : (typeof s.focusedMeetingId === 'string' ? s.focusedMeetingId.trim() : '');
+  if (meetingId) params.set('meeting', meetingId);
+
+  const q = typeof s.searchQuery === 'string' ? s.searchQuery.trim() : '';
+  if (q) params.set('q', q);
+
+  if (s.ministryFilter && s.ministryFilter !== 'ALL') {
+    params.set('ministry', String(s.ministryFilter));
+  }
+  if (s.categoryFilter && s.categoryFilter !== 'ALL') {
+    params.set('category', String(s.categoryFilter));
+  }
+  if (s.docTypeFilter && s.docTypeFilter !== 'ALL' && VALID_URL_DOC_TYPES.has(s.docTypeFilter)) {
+    params.set('docType', s.docTypeFilter);
+  }
+  if (s.dateRangeFilter && s.dateRangeFilter !== 'PAST_YEAR' && VALID_URL_RANGES.has(s.dateRangeFilter)) {
+    params.set('range', s.dateRangeFilter);
+  }
+  if (s.sortBy && s.sortBy !== 'NEWEST' && VALID_URL_SORTS.has(s.sortBy)) {
+    params.set('sort', s.sortBy);
+  }
+  if (s.newArrivalOnly) params.set('new', '1');
+  if (s.watchlistOnly) params.set('watched', '1');
+
+  if (tab === 'analytics') {
+    if (s.analyticsMetric && s.analyticsMetric !== 'MEETINGS' && VALID_URL_METRICS.has(s.analyticsMetric)) {
+      params.set('metric', s.analyticsMetric);
+    }
+    if (s.analyticsFiscalYear) {
+      params.set('fy', String(s.analyticsFiscalYear));
+    }
+  }
+
+  const qs = params.toString();
+  return qs ? `?${qs}` : '';
+}
+
+function parseSearchParamsToState(searchStr = '') {
+  const raw = typeof searchStr === 'string' ? searchStr : '';
+  const params = new URLSearchParams(raw.startsWith('?') ? raw.slice(1) : raw);
+
+  const rawTab = params.get('tab') || '';
+  const currentTab = VALID_URL_TABS.has(rawTab) ? rawTab : 'main';
+
+  const rawMode = params.get('mode') || '';
+  const viewMode = VALID_URL_MODES.has(rawMode) ? rawMode : 'BY_COUNCIL';
+
+  const councilId = (params.get('council') || '').trim();
+  const meetingId = (params.get('meeting') || '').trim();
+  const searchQuery = (params.get('q') || '').trim();
+  const ministryFilter = (params.get('ministry') || '').trim() || 'ALL';
+  const categoryFilter = (params.get('category') || '').trim() || 'ALL';
+
+  const rawDocType = params.get('docType') || '';
+  const docTypeFilter = VALID_URL_DOC_TYPES.has(rawDocType) ? rawDocType : 'ALL';
+
+  const rawRange = params.get('range') || '';
+  const hasExplicitRange = VALID_URL_RANGES.has(rawRange);
+  const dateRangeFilter = hasExplicitRange ? rawRange : 'PAST_YEAR';
+
+  const rawSort = params.get('sort') || '';
+  const sortBy = VALID_URL_SORTS.has(rawSort) ? rawSort : 'NEWEST';
+
+  const newArrivalOnly = params.get('new') === '1' || params.get('new') === 'true';
+  const watchlistOnly = params.get('watched') === '1' || params.get('watched') === 'true';
+
+  const rawMetric = params.get('metric') || '';
+  const analyticsMetric = VALID_URL_METRICS.has(rawMetric) ? rawMetric : 'MEETINGS';
+
+  const rawFy = params.get('fy') || '';
+  const analyticsFiscalYear = /^\d{4}$/.test(rawFy) ? parseInt(rawFy, 10) : null;
+
+  return {
+    currentTab,
+    viewMode,
+    councilId,
+    meetingId,
+    searchQuery,
+    ministryFilter,
+    categoryFilter,
+    docTypeFilter,
+    dateRangeFilter,
+    hasExplicitRange,
+    sortBy,
+    newArrivalOnly,
+    watchlistOnly,
+    analyticsMetric,
+    analyticsFiscalYear
+  };
+}
+
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = {
     getFiscalYear,
@@ -2085,6 +2554,8 @@ if (typeof module !== 'undefined' && module.exports) {
     sortMeetings,
     sortCouncils,
     normalizeForSearch,
-    getReferenceDate
+    getReferenceDate,
+    serializeStateToSearchParams,
+    parseSearchParamsToState
   };
 }

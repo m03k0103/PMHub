@@ -191,6 +191,58 @@ function testUiDomStructureAndNoLeakage() {
   }
   logPass(`Security Quality Gate (Drop 148): CSP (<meta> / script-src 厳格)・SRI (${extScriptMatches.length}件)・インラインJS/イベント0件・rules.tsv検証完了`);
 
+  // OGP / Twitter Card / 静的OGP画像 / フッターポートフォリオ導線検証 (Drop 156)
+  const requiredOgpPatterns = [
+    /<meta\s+property=["']og:type["']\s+content=["']website["']/i,
+    /<meta\s+property=["']og:title["']\s+content=["'][^"']+["']/i,
+    /<meta\s+property=["']og:description["']/i,
+    /<meta\s+property=["']og:url["']\s+content=["']https:\/\/m03k0103\.github\.io\/PMHub\/["']/i,
+    /<meta\s+property=["']og:image["']\s+content=["']https:\/\/m03k0103\.github\.io\/PMHub\/ogp\.png["']/i,
+    /<meta\s+name=["']twitter:card["']\s+content=["']summary_large_image["']/i,
+    /<meta\s+name=["']twitter:image["']\s+content=["']https:\/\/m03k0103\.github\.io\/PMHub\/ogp\.png["']/i
+  ];
+  for (const pat of requiredOgpPatterns) {
+    if (!pat.test(htmlText)) {
+      logFail(`OGP/Twitter Card 検証失敗: 必須メタタグ (${pat}) が docs/index.html に存在しません`);
+      return false;
+    }
+  }
+
+  const ogpPngPath = path.join(PROJECT_ROOT, 'docs', 'ogp.png');
+  if (!fs.existsSync(ogpPngPath)) {
+    logFail("静的OGP画像 (docs/ogp.png) が存在しません");
+    return false;
+  }
+  const ogpBuf = fs.readFileSync(ogpPngPath);
+  const pngSig = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
+  if (ogpBuf.length < 24 || !ogpBuf.subarray(0, 8).equals(pngSig)) {
+    logFail("docs/ogp.png が有効な PNG フォーマットではありません");
+    return false;
+  }
+  const ogpWidth = ogpBuf.readUInt32BE(16);
+  const ogpHeight = ogpBuf.readUInt32BE(20);
+  if (ogpWidth !== 1200 || ogpHeight !== 630) {
+    logFail(`docs/ogp.png の画像サイズが 1200x630 ではありません (${ogpWidth}x${ogpHeight})`);
+    return false;
+  }
+
+  const requiredFooterLinks = [
+    'https://github.com/m03k0103',
+    'https://github.com/m03k0103/Giin',
+    'https://github.com/m03k0103/world-blocs'
+  ];
+  for (const href of requiredFooterLinks) {
+    if (!htmlText.includes(`href="${href}"`) || !htmlText.includes('rel="noopener noreferrer"')) {
+      logFail(`フッター導線検証失敗: 必須リンク (${href}) が見つかりません`);
+      return false;
+    }
+  }
+  if (!htmlText.includes('id="copyShareUrlBtn"') || !htmlText.includes('id="copyModalShareUrlBtn"')) {
+    logFail("URL共有コピーボタン (copyShareUrlBtn / copyModalShareUrlBtn) が不足しています");
+    return false;
+  }
+  logPass(`OGP / Twitter Card (summary_large_image, ogp.png ${ogpWidth}x${ogpHeight})・URLコピーUI・フッター導線検証完了`);
+
   return true;
 }
 
@@ -552,6 +604,52 @@ async function testPublicPortalRuntime(sampleData) {
     logPass("Design Quality Gate (Design.md §1.4-3): アコーディオン親要素 .expanded クラス連動開閉を検証完了");
   } catch (err) {
     logFail(`アコーディオン .expanded 検証中に例外発生: ${err.stack || err.message}`);
+    return false;
+  }
+
+  // URLパラメータ直リンク復元検証 (Drop 156): フィルタ復元および特定会議体展開フォーカス
+  try {
+    const sampleCouncilId = (sampleData.councils && sampleData.councils[0] && sampleData.councils[0].id) || '';
+    if (!sampleCouncilId) {
+      logFail("URLパラメータ復元検証用のサンプル会議体IDが取得できません");
+      return false;
+    }
+    const { mockDoc: urlDoc, mockWin: urlWin, elements: urlEls } = createMockDOM(sampleData, []);
+    let replacedUrl = '';
+    urlWin.location.search = `?ministry=FSA&q=AI&mode=BY_DATE&council=${encodeURIComponent(sampleCouncilId)}`;
+    urlWin.location.pathname = '/PMHub/';
+    urlWin.location.href = `http://localhost:8000/PMHub/${urlWin.location.search}`;
+    urlWin.history.replaceState = (_, __, nextUrl) => { replacedUrl = nextUrl; };
+
+    global.document = urlDoc;
+    global.window = urlWin;
+    global.localStorage = urlWin.localStorage;
+    global.fetch = urlWin.fetch;
+    global.Chart = urlWin.Chart;
+
+    eval(appJsCode);
+    await urlDoc.dispatchEvent({ type: 'DOMContentLoaded' });
+    await new Promise(r => setTimeout(r, 40));
+
+    if (urlEls['ministrySelect'].value !== 'FSA' || urlEls['searchInput'].value !== 'AI') {
+      logFail(`URLパラメータによるフィルタ復元に失敗しました (ministry=${urlEls['ministrySelect'].value}, q=${urlEls['searchInput'].value})`);
+      return false;
+    }
+    if (!urlEls['byDateView'] || urlEls['byDateView'].classList.contains('hidden')) {
+      logFail("URLパラメータ (?mode=BY_DATE) による会議別タイムライン表示への切り替えに失敗しました");
+      return false;
+    }
+
+    // replaceState 同期の疎通確認
+    urlEls['searchInput'].value = 'DX';
+    urlEls['searchInput'].dispatchEvent({ type: 'input', target: { value: 'DX' } });
+    if (!replacedUrl.includes('q=DX') || !replacedUrl.includes('ministry=FSA')) {
+      logFail(`状態変更時の history.replaceState 同期が期待通りではありません (${replacedUrl})`);
+      return false;
+    }
+    logPass(`URLパラメータ初期化復元 (?ministry=FSA&q=AI&mode=BY_DATE&council=${sampleCouncilId}) およびリアルタイム URL 同期を検証完了`);
+  } catch (err) {
+    logFail(`URLパラメータ復元検証中に例外発生: ${err.stack || err.message}`);
     return false;
   }
 

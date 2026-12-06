@@ -1,8 +1,8 @@
 # PMHub 改善・機能実装（Drop）マスタードキュメント (DROPS.md)
 
-> **最終更新**: 2026-12-03  
-> **最新 Drop**: **Drop 155**（2026-12-03 完了）  
-> **次期予定 Drop**: **Drop 156**（Track [Core-Policy-Filter]: 「重要政策会議のみ」クイック絞り込み機能、または Track [Search]）  
+> **最終更新**: 2026-12-06  
+> **最新 Drop**: **Drop 156**（2026-12-06 完了）  
+> **次期予定 Drop**: **Drop 157**（Track [Core-Policy-Filter]: 「重要政策会議のみ」クイック絞り込み機能、または Track [Search]）  
 > 
 > 本ドキュメントは、PMHub の継続的改善ロードマップおよび実装記録を一元管理するマスタードキュメントです。  `
 > 今後の構想テーマは **「Track（トラック）」** として管理し、着手・個別実装単位は最新連番を付与した **「Drop（ドロップ）」** として連番アーカイブします。  `
@@ -300,6 +300,7 @@ GitHub Actions で自動更新・push されたリモートの最新データ（
 | **Drop 153** | **フェーズ3: スクレイピングルール自動診断ツール（`diagnose_rules.py`）& `Track [LLM-Assist]` フェーズ2 バッチLLM構造補完** | **`Track [Crawl-Discovery-Accuracy]`（全3フェーズ）＆ `Track [LLM-Assist]`（フェーズ1・2）完遂**<br>1. **決定論的ルール自己診断ツール（`admin/tools/diagnose_rules.py`）新設**: `partial` / `failed` アクティブ会議体を走査し、`warp_archive`・`waf_legacy_skip`・`template_mismatch`・`zero_material_partial`・`date_missing_partial`・`zero_extraction_failed` へ自動分類。`--fetch` で実HTMLベースのDOM診断、`--apply` で推奨テンプレートのDB・JSON適用に対応。<br>2. **`Track [LLM-Assist]` フェーズ2（`admin/llm/crawl_fallback.py`）**: `compute_crawl_anomaly_score()`（0件+100 / 資料0件+60 / 日付欠落+50 / ページ新着日付未抽出+45 / 汎用タイトル過多+30）、`build_compact_dom_snippet()`（連番 `L01` リンクID化・UI除去）、`run_batched_llm_crawl_fallback()`（5件一括バッチ・`llm_cache` SHA-256キャッシュ・予算上限・ハルシネーション遮断）を実装し `crawler.py` に統合。<br>3. **単体テスト拡充（U12: `test_llm_discovery.py`） & 完了済2 Trackアーカイブ整理（`DROPS.md`）**。 | **ルール自動診断CLI配備、バッチLLM補完統合、`Track [Crawl-Discovery-Accuracy]` & `Track [LLM-Assist]` 完遂、統合10ケース＋単体14種完全合格** |
 | **Drop 154** | **国家サイバー統括室の会議体・開催回ワンストップ新規登録 & 品質ガード是正** | **国家サイバー統括室（`cyber.go.jp`）配下の未登録17会議体・195開催回・1,682資料を一括登録**<br>既存のサイバーセキュリティ戦略本部を除く現役7組織・終了10組織（`is_closed=1`）を内閣官房（`CAS`）配下に登録。全195開催回・末端PDF資料1,682件・スクレイピングルール（`tpl-parent-table-direct`）を連動反映し、`manual_lock=1` で保護。併せてリモート由来の2099ダミー日付（`mof-1135`）およびPPCグローバルナビ重複（`?ref=gnavi`）を是正。 | **新規17会議体・195開催回・1,682資料登録、統合10ケース＋単体14種完全合格** |
 | **Drop 155** | **デジタル庁会議体の網羅補完（ベース・レジストリ等7組織追加）& 廃止明記11会議体のクロール対象外化** | **デジタル庁（`digital.go.jp/councils`）全70会議体突合・完全整備**<br>未登録7組織（ベース・レジストリ推進有識者会合、AI・デジタル改革推進専門調査会、国・地方デジタル共通基盤推進連絡協議会・同WT、マルチステークホルダーモデル、デジタル臨時行政調査会、マイナンバー情報総点検本部）を全開催回・配付資料・スクレイピングルール含めワンストップ登録。廃止・終了明記11会議体（新規2＋既存9、`is_closed=1`）をクロール対象外化し、EBPM推進委員会（`digital-389`）を全2回へ補完是正。 | **新規7会議体・24開催回・180資料登録、廃止11組織クローズ、全10ケース+単体14種完全合格** |
+| **Drop 156** | **SNSシェア対応（URLパラメータ直リンク共有・静的OGP/Twitter Card・フッターポートフォリオ導線）** | **特定切り口URL共有・静的OGP画像自動生成・姉妹ツール相互送客の実装**<br>1. **URLパラメータ同期・復元（`docs/app.js`, `docs/index.html`, `docs/styles.css`）**: 検索語・省庁・種別・期間・並び替え・新着/ウォッチフィルタ・表示モード・統計軸・会議体展開（`council`）・開催回モーダル（`meeting`）を `URLSearchParams` + `history.replaceState` で同期・復元し、ヘッダー/モーダル/会議体/開催回の各所に直リンク「URLをコピー」ボタン＋トースト通知を配備。<br>2. **OGP / Twitter Card & 静的OGP画像生成（`scripts/generate_ogp.py`, `docs/ogp.png`）**: `summary_large_image` 等メタタグ一式を設定し、Pillowにより実統計入り1200×630px画像 `docs/ogp.png` を生成。<br>3. **フッター導線（`docs/index.html`, `docs/styles.css`）**: 制作者（`m03k0103`）と姉妹ツール（Giin、World Blocs）への外部リンクを既存デザイン準拠で追加。 | **`testing/app.test.js` 58件・`test_js_runtime.js` 全項目・統合スイート9/10ケース＋単体14種合格（ケース4は作業前`4552c44`由来既存データ2件でFAIL）** |
 
 ---
 
@@ -5260,3 +5261,34 @@ python testing/run_test_suite.py --all-layers : PASSED（統合10ケース＋全
 
 #### 4. 今後の課題・ネクストアクション
 - 現役 5 会議体における次回定時クロールでの新着開催回自動検知確認、および廃止 11 会議体の 404 巡回ゼロ化の継続監視。
+
+### Drop 156: SNSシェア対応（URLパラメータ直リンク共有・静的OGP/Twitter Card・フッターポートフォリオ導線） (2026-12-06 完了)
+
+#### 1. 背景と目的
+- **SNS（X や note）での共有性向上と姉妹ツールとの相互送客**:
+  特定の会議体・開催回・省庁や検索条件を指定した表示状態を URL 一つで共有できる直リンク機構、SNS 投稿時にタイトル・説明文・大判サムネイル（`summary_large_image`）が展開される OGP / Twitter Card メタタグおよび OGP 画像、さらに制作者ポートフォリオ・姉妹ツールへの導線整備を求められた。
+
+#### 2. 主要な施策・修正内容
+1. **URL パラメータ同期・復元およびコピー UI（`docs/app.js`, `docs/index.html`, `docs/styles.css`）**:
+   - `serializeStateToSearchParams()` / `parseSearchParamsToState()` を新設し、`tab`, `mode`, `council`, `meeting`, `q`, `ministry`, `category`, `docType`, `range`, `sort`, `new`, `watched`, `metric`, `fy` を双方向変換・バリデーション（初期値は省略し簡潔な URL を維持）。
+   - `history.replaceState` による状態変更時のリアルタイム URL 同期、`popstate` 追従、および対象に応じた `document.title` 動的更新を実装。
+   - `council` 指定時のアコーディオン展開・自動スクロールフォーカス・必要に応じた期間緩和、および `meeting` 指定時の `data_archive.json` 優先取得連動詳細モーダル復元を実装。
+   - ヘッダー（`#copyShareUrlBtn`）、詳細モーダル（`#copyModalShareUrlBtn`）、会議体カード、開催回行・タイムラインカードにイベント委譲ベースの直リンク「URLをコピー」ボタン＋トースト通知（`showToast`）を実装。
+2. **静的 OGP 画像生成と OGP / Twitter Card メタタグ配備（`scripts/generate_ogp.py`, `docs/ogp.png`, `docs/index.html`）**:
+   - `scripts/generate_ogp.py` を新設し、Pillow により `docs/data.json` の概算統計と可視化カードを含む 1200×630px PNG 画像 `docs/ogp.png` を生成。
+   - `docs/index.html` に `canonical`, `og:type`, `og:site_name`, `og:title`, `og:description`, `og:url`, `og:image`, `og:image:width`/`height`/`alt`, `og:locale`, `twitter:card` (`summary_large_image`), `twitter:title`, `twitter:description`, `twitter:image` を設定（CSP・インライン禁止準拠維持）。
+3. **フッターへの制作者ポートフォリオ・姉妹ツール導線追加（`docs/index.html`, `docs/styles.css`）**:
+   - `.site-footer` 内に制作者 `m03k0103`（`https://github.com/m03k0103`）および姉妹ツール **Giin**（`https://github.com/m03k0103/Giin`）・**World Blocs**（`https://github.com/m03k0103/world-blocs`）のリンクを既存 Light/Dark CSS トークン準拠で配置（`target="_blank" rel="noopener noreferrer"`）。
+4. **自動テスト拡充（`testing/app.test.js`, `testing/test_js_runtime.js`）**:
+   - URL パラメータ往復・フォールバック単体テスト（計58テスト）、OGP / Twitter Card タグ・`docs/ogp.png`（1200×630px）・フッター導線・URL 初期化復元ランタイム検証を追加。
+
+#### 3. 達成された指標・成果
+- **静的 OGP 画像**: `docs/ogp.png`（1200×630px PNG、101,583 bytes、実データ概算統計・可視化プレビュー付き）を生成・ローカル HTTP 配信（`200 OK`）および PNG ヘッダ検証済み。
+- **テスト結果**:
+  - `node --test testing/app.test.js`: 58/58 テスト合格。
+  - `node testing/test_js_runtime.js`: 全項目合格（OGP/Twitter Card タグ・`docs/ogp.png` 検証・フッター導線・URL パラメータ復元検証含む）。
+  - `python testing/run_test_suite.py --all-layers`: Drop 156 関連の全ケースを含む 9/10 ケースおよび単体 14/14 種（U1〜U14）合格（ケース 4 のみ作業開始前 `origin/main` `4552c44` 由来の既存データ 2 件で FAIL）。
+
+#### 4. 今後の課題・ネクストアクション
+- `main` マージおよび GitHub Pages 反映後、本番 URL（`https://m03k0103.github.io/PMHub/`）での OGP / `ogp.png` 取得確認および将来の Cloudflare Pages 併用時の拡張検討。
+- 作業開始前 `origin/main`（`4552c44`）でケース 4 が検出した既存データ 2 件（`smea-160921jigyousyoukei-20990101-005` の仮日付、および `https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou?ref=gnavi` の会議間重複）の別枠是正。
