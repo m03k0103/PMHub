@@ -11363,7 +11363,8 @@
       "category": "COMMITTEE",
       "name": "電力・ガス取引監視等委員会",
       "officialUrl": "https://www.egc.meti.go.jp/activity/index_emsc.html",
-      "pastYearCount": 21
+      "pastYearCount": 22,
+      "isNewlyDiscovered": true
     },
     {
       "id": "meti-kagaku_busshitsu",
@@ -20081,6 +20082,15 @@
           "url": "https://www.maff.go.jp/j/study/2028gyocen_/2/attach/pdf/index-9.pdf"
         }
       ]
+    },
+    {
+      "id": "meti-denryoku_gas_kanshi-20261202-626",
+      "councilId": "meti-denryoku_gas_kanshi",
+      "name": "第626回 電力・ガス取引監視等委員会",
+      "date": "2026/12/02",
+      "officialUrl": "https://www.egc.meti.go.jp/activity/emsc/626_haifu.html",
+      "isNewlyDiscovered": true,
+      "materials": []
     },
     {
       "id": "mhlw-1014-20261202-253",
@@ -227674,8 +227684,8 @@
     "cas-zensedai_hosyo",
     "mof-zaiseiseido_bunkakai"
   ],
-  "lastCrawlTime": "2026/12/05 22:48",
+  "lastCrawlTime": "2026/12/06 17:02",
   "hasArchive": true,
-  "totalMeetingsCount": 25827,
+  "totalMeetingsCount": 25828,
   "totalMaterialsCount": 164390
 }

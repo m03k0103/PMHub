@@ -1,5 +1,5 @@
 {
-  "lastCrawlTime": "2026/12/05 22:48",
+  "lastCrawlTime": "2026/12/06 17:02",
   "scrapingRuleTemplates": {
     "tpl-general-round-subpage": {
       "subpage_discovery_pattern": "(?:dai\\d+|\\d+kai|kaisai|gijisidai|gijiroku|haifu|session|meeting|\\b\\d{3,4}\\.html|\\d{2,3}/(?:index\\.html)?)",
@@ -8958,47 +8958,47 @@
       "manualLockActive": true
     },
     "anre-1746": {
-      "lastAttempt": "2026-12-05 00:46:29",
-      "result": "partial",
-      "resultReason": "開催日のみ検出（資料0件: 2026年8月5日）",
+      "lastAttempt": "2026-12-06 17:00:53",
+      "result": "success",
+      "resultReason": "開催回 1 件を検出（資料・日付完備）",
       "extractionMethod": "rule",
-      "materialsCount": 0,
-      "datesCount": 1,
+      "materialsCount": 5,
+      "datesCount": 2,
       "failureReason": "",
       "consecutiveFailures": 0,
       "manualLockActive": false
     },
     "anre-1747": {
-      "lastAttempt": "2026-12-05 00:47:18",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 1,
+      "lastAttempt": "2026-12-06 17:01:06",
+      "result": "success",
+      "resultReason": "開催回 1 件を検出（資料・日付完備）",
+      "extractionMethod": "rule",
+      "materialsCount": 2,
+      "datesCount": 4,
+      "failureReason": "",
+      "consecutiveFailures": 0,
       "manualLockActive": false
     },
     "anre-1748": {
-      "lastAttempt": "2026-12-05 00:48:22",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 1,
+      "lastAttempt": "2026-12-06 17:01:10",
+      "result": "success",
+      "resultReason": "開催回 1 件を検出（資料・日付完備）",
+      "extractionMethod": "rule",
+      "materialsCount": 3,
+      "datesCount": 5,
+      "failureReason": "",
+      "consecutiveFailures": 0,
       "manualLockActive": true
     },
     "anre-1749": {
-      "lastAttempt": "2026-12-05 00:49:17",
+      "lastAttempt": "2026-12-06 17:01:11",
       "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
+      "resultReason": "WAF 202 Challenge: https://www.meti.go.jp/shingikai/energy_environment/plastic_containers/index.html",
       "extractionMethod": "none",
       "materialsCount": 0,
       "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 1,
+      "failureReason": "WAF 202 Challenge: https://www.meti.go.jp/shingikai/energy_environment/plastic_containers/index.html",
+      "consecutiveFailures": 2,
       "manualLockActive": true
     },
     "anre-1750": {
@@ -9046,7 +9046,7 @@
       "manualLockActive": true
     },
     "anre-1754": {
-      "lastAttempt": "2026-12-05 00:49:50",
+      "lastAttempt": "2026-12-06 17:01:12",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9057,7 +9057,7 @@
       "manualLockActive": true
     },
     "anre-1755": {
-      "lastAttempt": "2026-12-05 00:50:17",
+      "lastAttempt": "2026-12-06 17:01:12",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9079,7 +9079,7 @@
       "manualLockActive": true
     },
     "anre-1757": {
-      "lastAttempt": "2026-12-05 00:50:44",
+      "lastAttempt": "2026-12-06 17:01:13",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9101,7 +9101,7 @@
       "manualLockActive": true
     },
     "anre-1759": {
-      "lastAttempt": "2026-12-05 00:51:08",
+      "lastAttempt": "2026-12-06 17:01:13",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9123,7 +9123,7 @@
       "manualLockActive": true
     },
     "anre-1761": {
-      "lastAttempt": "2026-12-05 00:51:25",
+      "lastAttempt": "2026-12-06 17:01:13",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9134,7 +9134,7 @@
       "manualLockActive": false
     },
     "anre-1762": {
-      "lastAttempt": "2026-12-05 00:51:44",
+      "lastAttempt": "2026-12-06 17:01:14",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9156,7 +9156,7 @@
       "manualLockActive": true
     },
     "anre-1764": {
-      "lastAttempt": "2026-12-05 00:52:01",
+      "lastAttempt": "2026-12-06 17:01:14",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9178,7 +9178,7 @@
       "manualLockActive": true
     },
     "anre-1766": {
-      "lastAttempt": "2026-12-05 00:52:20",
+      "lastAttempt": "2026-12-06 17:01:14",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9200,7 +9200,7 @@
       "manualLockActive": true
     },
     "anre-1768": {
-      "lastAttempt": "2026-12-05 00:52:40",
+      "lastAttempt": "2026-12-06 17:01:15",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9211,7 +9211,7 @@
       "manualLockActive": true
     },
     "anre-1769": {
-      "lastAttempt": "2026-12-05 00:53:02",
+      "lastAttempt": "2026-12-06 17:01:15",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9233,7 +9233,7 @@
       "manualLockActive": true
     },
     "anre-1772": {
-      "lastAttempt": "2026-12-05 00:53:22",
+      "lastAttempt": "2026-12-06 17:01:15",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9266,7 +9266,7 @@
       "manualLockActive": true
     },
     "anre-1775": {
-      "lastAttempt": "2026-12-05 00:53:54",
+      "lastAttempt": "2026-12-06 17:01:16",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9277,7 +9277,7 @@
       "manualLockActive": true
     },
     "anre-1776": {
-      "lastAttempt": "2026-12-05 00:54:25",
+      "lastAttempt": "2026-12-06 17:01:16",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9310,7 +9310,7 @@
       "manualLockActive": true
     },
     "anre-1780": {
-      "lastAttempt": "2026-12-05 00:54:41",
+      "lastAttempt": "2026-12-06 17:01:16",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9343,7 +9343,7 @@
       "manualLockActive": true
     },
     "anre-1785": {
-      "lastAttempt": "2026-12-05 00:55:04",
+      "lastAttempt": "2026-12-06 17:01:17",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9387,7 +9387,7 @@
       "manualLockActive": true
     },
     "anre-1791": {
-      "lastAttempt": "2026-12-05 00:55:14",
+      "lastAttempt": "2026-12-06 17:01:17",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9398,7 +9398,7 @@
       "manualLockActive": true
     },
     "anre-1792": {
-      "lastAttempt": "2026-12-05 00:55:23",
+      "lastAttempt": "2026-12-06 17:01:17",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9409,7 +9409,7 @@
       "manualLockActive": true
     },
     "anre-1793": {
-      "lastAttempt": "2026-12-05 00:55:35",
+      "lastAttempt": "2026-12-06 17:01:18",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9431,7 +9431,7 @@
       "manualLockActive": true
     },
     "anre-1795": {
-      "lastAttempt": "2026-12-05 00:55:46",
+      "lastAttempt": "2026-12-06 17:01:18",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9442,7 +9442,7 @@
       "manualLockActive": true
     },
     "anre-1796": {
-      "lastAttempt": "2026-12-05 00:55:55",
+      "lastAttempt": "2026-12-06 17:01:19",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9453,7 +9453,7 @@
       "manualLockActive": true
     },
     "anre-gx_promotion_act": {
-      "lastAttempt": "2026-12-05 00:56:22",
+      "lastAttempt": "2026-12-06 17:01:23",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -9464,11 +9464,11 @@
       "manualLockActive": false
     },
     "anre-souene_kihon_seisaku": {
-      "lastAttempt": "2026-12-05 00:47:04",
+      "lastAttempt": "2026-12-06 17:01:04",
       "result": "success",
-      "resultReason": "開催回 4 件を検出（資料・日付完備）",
+      "resultReason": "開催回 5 件を検出（資料・日付完備）",
       "extractionMethod": "rule",
-      "materialsCount": 221,
+      "materialsCount": 226,
       "datesCount": 5,
       "failureReason": "",
       "consecutiveFailures": 0,
@@ -18836,18 +18836,18 @@
       "manualLockActive": false
     },
     "meti-1664": {
-      "lastAttempt": "2026-12-05 00:56:36",
+      "lastAttempt": "2026-12-06 17:01:45",
       "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
+      "resultReason": "WAF 202 Challenge: https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/index.html",
       "extractionMethod": "none",
       "materialsCount": 0,
       "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 1,
+      "failureReason": "WAF 202 Challenge: https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/index.html",
+      "consecutiveFailures": 2,
       "manualLockActive": true
     },
     "meti-1666": {
-      "lastAttempt": "2026-12-05 00:56:52",
+      "lastAttempt": "2026-12-06 17:02:04",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -18858,7 +18858,7 @@
       "manualLockActive": true
     },
     "meti-1673": {
-      "lastAttempt": "2026-12-05 00:57:11",
+      "lastAttempt": "2026-12-06 17:02:03",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -18968,7 +18968,7 @@
       "manualLockActive": true
     },
     "meti-1692": {
-      "lastAttempt": "2026-12-05 00:57:21",
+      "lastAttempt": "2026-12-06 17:02:05",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -18979,7 +18979,7 @@
       "manualLockActive": true
     },
     "meti-1694": {
-      "lastAttempt": "2026-12-05 00:57:28",
+      "lastAttempt": "2026-12-06 17:02:05",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -18990,7 +18990,7 @@
       "manualLockActive": true
     },
     "meti-1698": {
-      "lastAttempt": "2026-12-05 00:57:35",
+      "lastAttempt": "2026-12-06 17:02:05",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19012,7 +19012,7 @@
       "manualLockActive": true
     },
     "meti-1703": {
-      "lastAttempt": "2026-12-05 00:57:42",
+      "lastAttempt": "2026-12-06 17:02:06",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19023,7 +19023,7 @@
       "manualLockActive": true
     },
     "meti-1705": {
-      "lastAttempt": "2026-12-05 00:57:48",
+      "lastAttempt": "2026-12-06 17:02:06",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19067,7 +19067,7 @@
       "manualLockActive": true
     },
     "meti-1716": {
-      "lastAttempt": "2026-12-05 00:57:51",
+      "lastAttempt": "2026-12-06 17:02:06",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19089,7 +19089,7 @@
       "manualLockActive": true
     },
     "meti-1725": {
-      "lastAttempt": "2026-12-05 00:58:00",
+      "lastAttempt": "2026-12-06 17:02:07",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19111,7 +19111,7 @@
       "manualLockActive": true
     },
     "meti-ax_skill_wg": {
-      "lastAttempt": "2026-12-05 00:58:02",
+      "lastAttempt": "2026-12-06 17:02:07",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19122,18 +19122,18 @@
       "manualLockActive": true
     },
     "meti-denryoku_gas_kanshi": {
-      "lastAttempt": "2026-12-05 00:47:21",
+      "lastAttempt": "2026-12-06 17:01:58",
       "result": "success",
-      "resultReason": "開催回 31 件を検出（資料・日付完備）",
+      "resultReason": "開催回 32 件を検出（資料・日付完備）",
       "extractionMethod": "rule",
-      "materialsCount": 623,
+      "materialsCount": 749,
       "datesCount": 5,
       "failureReason": "",
       "consecutiveFailures": 0,
       "manualLockActive": true
     },
     "meti-kagaku_busshitsu": {
-      "lastAttempt": "2026-12-05 00:58:08",
+      "lastAttempt": "2026-12-06 17:02:07",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19166,7 +19166,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_chiiki_keizai": {
-      "lastAttempt": "2026-12-05 00:58:15",
+      "lastAttempt": "2026-12-06 17:02:08",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19177,7 +19177,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_chiiki_keizai_kogyoyo_suido": {
-      "lastAttempt": "2026-12-05 00:58:33",
+      "lastAttempt": "2026-12-06 17:02:08",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19188,7 +19188,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_chiiki_keizai_kojo_ritchi": {
-      "lastAttempt": "2026-12-05 00:58:51",
+      "lastAttempt": "2026-12-06 17:02:08",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19199,7 +19199,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_chiiki_keizai_maintaining_local_life": {
-      "lastAttempt": "2026-12-05 00:59:06",
+      "lastAttempt": "2026-12-06 17:02:09",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19210,11 +19210,11 @@
       "manualLockActive": true
     },
     "meti-sankoshin_chiteki_zaisan": {
-      "lastAttempt": "2026-12-05 00:47:13",
+      "lastAttempt": "2026-12-06 17:02:04",
       "result": "success",
-      "resultReason": "開催回 42 件を検出（資料・日付完備）",
+      "resultReason": "開催回 40 件を検出（資料・日付完備）",
       "extractionMethod": "rule",
-      "materialsCount": 126,
+      "materialsCount": 113,
       "datesCount": 5,
       "failureReason": "",
       "consecutiveFailures": 0,
@@ -19232,7 +19232,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_chiteki_zaisan_fusei_kyoso": {
-      "lastAttempt": "2026-12-05 00:59:09",
+      "lastAttempt": "2026-12-06 17:02:09",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19243,7 +19243,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_green_innovation": {
-      "lastAttempt": "2026-12-05 00:59:19",
+      "lastAttempt": "2026-12-06 17:02:09",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19254,7 +19254,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_green_innovation_energy_structure": {
-      "lastAttempt": "2026-12-05 00:59:27",
+      "lastAttempt": "2026-12-06 17:02:10",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19265,7 +19265,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_green_innovation_green_power": {
-      "lastAttempt": "2026-12-05 00:59:36",
+      "lastAttempt": "2026-12-06 17:02:10",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19276,7 +19276,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_green_innovation_industrial_restructuring": {
-      "lastAttempt": "2026-12-05 00:59:43",
+      "lastAttempt": "2026-12-06 17:02:11",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19287,7 +19287,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi": {
-      "lastAttempt": "2026-12-05 00:59:46",
+      "lastAttempt": "2026-12-06 17:02:11",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19298,7 +19298,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_carbon_dioxide": {
-      "lastAttempt": "2026-12-05 00:59:55",
+      "lastAttempt": "2026-12-06 17:02:11",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19309,7 +19309,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_chemicals": {
-      "lastAttempt": "2026-12-05 01:00:12",
+      "lastAttempt": "2026-12-06 17:02:16",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19320,7 +19320,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_denryoku_anzen": {
-      "lastAttempt": "2026-12-05 01:00:21",
+      "lastAttempt": "2026-12-06 17:02:16",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19331,7 +19331,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_ekika_sekiyu": {
-      "lastAttempt": "2026-12-05 01:00:23",
+      "lastAttempt": "2026-12-06 17:02:17",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19342,7 +19342,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_gas_anzen": {
-      "lastAttempt": "2026-12-05 01:00:26",
+      "lastAttempt": "2026-12-06 17:02:17",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19353,7 +19353,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_hydrogen": {
-      "lastAttempt": "2026-12-05 01:00:32",
+      "lastAttempt": "2026-12-06 17:02:17",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19364,7 +19364,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_kayaku": {
-      "lastAttempt": "2026-12-05 01:00:34",
+      "lastAttempt": "2026-12-06 17:02:18",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19375,7 +19375,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_koatsu_gas": {
-      "lastAttempt": "2026-12-05 01:00:37",
+      "lastAttempt": "2026-12-06 17:02:18",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19397,7 +19397,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_seihin_anzen": {
-      "lastAttempt": "2026-12-05 01:01:03",
+      "lastAttempt": "2026-12-06 17:02:18",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19408,7 +19408,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_keieiryoku_kojo": {
-      "lastAttempt": "2026-12-05 01:01:03",
+      "lastAttempt": "2026-12-06 17:02:19",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19430,7 +19430,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu": {
-      "lastAttempt": "2026-12-05 01:01:05",
+      "lastAttempt": "2026-12-06 17:02:19",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19452,7 +19452,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu_chiteki_kiban": {
-      "lastAttempt": "2026-12-05 01:01:09",
+      "lastAttempt": "2026-12-06 17:02:19",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19463,7 +19463,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu_emissions_trading": {
-      "lastAttempt": "2026-12-05 01:01:12",
+      "lastAttempt": "2026-12-06 17:02:20",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19496,7 +19496,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu_innovation": {
-      "lastAttempt": "2026-12-05 01:01:14",
+      "lastAttempt": "2026-12-06 17:02:20",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19540,7 +19540,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu_resource_circulation": {
-      "lastAttempt": "2026-12-05 01:01:21",
+      "lastAttempt": "2026-12-06 17:02:20",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19551,7 +19551,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu_sangyo_kankyo": {
-      "lastAttempt": "2026-12-05 01:01:31",
+      "lastAttempt": "2026-12-06 17:02:21",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19573,7 +19573,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_seizo_sangyo": {
-      "lastAttempt": "2026-12-05 01:01:48",
+      "lastAttempt": "2026-12-06 17:02:21",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19628,7 +19628,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_seizo_sangyo_kokuki_uchu": {
-      "lastAttempt": "2026-12-05 01:01:50",
+      "lastAttempt": "2026-12-06 17:02:21",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19639,7 +19639,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_seizo_sangyo_mining": {
-      "lastAttempt": "2026-12-05 01:01:57",
+      "lastAttempt": "2026-12-06 17:02:22",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19650,7 +19650,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_seizo_sangyo_sharyo_kyogi": {
-      "lastAttempt": "2026-12-05 01:02:04",
+      "lastAttempt": "2026-12-06 17:02:22",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19661,7 +19661,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_seizo_sangyo_space_industry": {
-      "lastAttempt": "2026-12-05 01:02:09",
+      "lastAttempt": "2026-12-06 17:02:23",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19672,7 +19672,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_seizo_sangyo_textile_industry": {
-      "lastAttempt": "2026-12-05 01:02:30",
+      "lastAttempt": "2026-12-06 17:02:23",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19683,7 +19683,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_shin_kijiku": {
-      "lastAttempt": "2026-12-05 01:02:46",
+      "lastAttempt": "2026-12-06 17:02:23",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19694,7 +19694,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_shin_kijiku_business_restructuring": {
-      "lastAttempt": "2026-12-05 01:03:11",
+      "lastAttempt": "2026-12-06 17:02:24",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19705,7 +19705,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_shin_kijiku_value_creation": {
-      "lastAttempt": "2026-12-05 01:03:37",
+      "lastAttempt": "2026-12-06 17:02:24",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19716,7 +19716,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_shomu_ryutsu": {
-      "lastAttempt": "2026-12-05 01:04:05",
+      "lastAttempt": "2026-12-06 17:02:24",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19782,7 +19782,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_shomu_ryutsu_next_generation_semiconductor": {
-      "lastAttempt": "2026-12-05 01:04:23",
+      "lastAttempt": "2026-12-06 17:02:29",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19804,7 +19804,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_shomu_ryutsu_traditional_crafts": {
-      "lastAttempt": "2026-12-05 01:04:48",
+      "lastAttempt": "2026-12-06 17:02:29",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19815,7 +19815,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_tsusho_boeki": {
-      "lastAttempt": "2026-12-05 01:04:57",
+      "lastAttempt": "2026-12-06 17:02:30",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19826,7 +19826,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_tsusho_boeki_anzen_hosho": {
-      "lastAttempt": "2026-12-05 01:05:11",
+      "lastAttempt": "2026-12-06 17:02:30",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19837,7 +19837,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_tsusho_boeki_fukosei_boeki": {
-      "lastAttempt": "2026-12-05 01:05:39",
+      "lastAttempt": "2026-12-06 17:02:31",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19859,7 +19859,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_tsusho_boeki_tokushu_boeki": {
-      "lastAttempt": "2026-12-05 01:05:53",
+      "lastAttempt": "2026-12-06 17:02:31",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19870,7 +19870,7 @@
       "manualLockActive": true
     },
     "meti-sankoushin": {
-      "lastAttempt": "2026-12-05 01:06:01",
+      "lastAttempt": "2026-12-06 17:02:31",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19903,7 +19903,7 @@
       "manualLockActive": true
     },
     "meti-suiso_daidoumyaku": {
-      "lastAttempt": "2026-12-05 01:06:11",
+      "lastAttempt": "2026-12-06 17:02:32",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -28659,18 +28659,18 @@
       "manualLockActive": false
     },
     "smea-1306": {
-      "lastAttempt": "2026-12-05 00:47:43",
+      "lastAttempt": "2026-12-06 17:00:19",
       "result": "success",
-      "resultReason": "開催回 1 件を検出（資料・日付完備）",
+      "resultReason": "開催回 2 件を検出（資料・日付完備）",
       "extractionMethod": "rule",
-      "materialsCount": 66,
+      "materialsCount": 70,
       "datesCount": 5,
       "failureReason": "",
       "consecutiveFailures": 0,
       "manualLockActive": false
     },
     "smea-1307": {
-      "lastAttempt": "2026-12-05 00:48:36",
+      "lastAttempt": "2026-12-06 17:00:19",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
       "extractionMethod": "none",
@@ -28681,7 +28681,7 @@
       "manualLockActive": true
     },
     "smea-1308": {
-      "lastAttempt": "2026-12-05 00:49:29",
+      "lastAttempt": "2026-12-06 17:00:20",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
       "extractionMethod": "none",
@@ -28692,7 +28692,7 @@
       "manualLockActive": true
     },
     "smea-1310": {
-      "lastAttempt": "2026-12-05 00:50:07",
+      "lastAttempt": "2026-12-06 17:00:20",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
       "extractionMethod": "none",
@@ -28703,7 +28703,7 @@
       "manualLockActive": true
     },
     "smea-1311": {
-      "lastAttempt": "2026-12-05 00:50:26",
+      "lastAttempt": "2026-12-06 17:00:21",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
       "extractionMethod": "none",
@@ -28758,7 +28758,7 @@
       "manualLockActive": true
     },
     "smea-keiei_shien_bunkakai": {
-      "lastAttempt": "2026-12-05 00:52:08",
+      "lastAttempt": "2026-12-06 17:00:21",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
       "extractionMethod": "none",
@@ -28769,13 +28769,13 @@
       "manualLockActive": true
     },
     "smea-ma_shokei": {
-      "lastAttempt": "2026-11-30 02:24:07",
-      "result": "success",
-      "resultReason": "PDF配付資料 1 件・開催日 2 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 1,
-      "datesCount": 2,
-      "failureReason": "",
+      "lastAttempt": "2026-12-06 17:00:21",
+      "result": "failed",
+      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
+      "extractionMethod": "none",
+      "materialsCount": 0,
+      "datesCount": 0,
+      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
       "consecutiveFailures": 0,
       "manualLockActive": false
     }
@@ -28859,7 +28859,7 @@
       "MAFF": "2026/12/04 10:32",
       "RINYA": "2026/12/04 10:32",
       "JFA": "2026/12/04 10:32",
-      "METI": "2026/12/04 10:32",
+      "METI": "2026/12/06 17:01",
       "MLIT": "2026/12/04 10:32",
       "MOE": "2026/12/04 10:32",
       "NRA": "2026/12/04 10:32",
@@ -28869,8 +28869,8 @@
       "ISA": "2026/12/04 10:32",
       "JSA": "2026/12/04 10:32",
       "ACA": "2026/12/04 10:32",
-      "ANRE": "2026/12/04 10:32",
-      "SMEA": "2026/12/04 10:32",
+      "ANRE": "2026/12/06 17:00",
+      "SMEA": "2026/12/06 16:59",
       "NTA": "2026/12/04 10:32",
       "ATLA": "2026/12/04 10:32"
     },
@@ -125429,6 +125429,9 @@
     },
     "meti-denryoku_gas_kanshi-20261116-624": {
       "discoveredAt": "2026/11/13 22:54"
+    },
+    "meti-denryoku_gas_kanshi-20261202-626": {
+      "discoveredAt": "2026/12/06 17:01"
     },
     "mext-3017-20261130-078": {
       "discoveredAt": "2026/12/05 00:52"
