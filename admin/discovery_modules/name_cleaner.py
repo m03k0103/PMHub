@@ -102,11 +102,26 @@ def clean_council_name(name):
     n = re.sub(r'\s*(?:報告書について|報告書).*', '', n)
     n = re.sub(r'\s*(?:配布資料|配付資料|取りまとめ.*|について|開催概要|議事要旨|議事録|議事次第|議事概要)$', '', n)
 
-    # 4. 前後の孤立括弧・空白の補正
-    # ※末尾の閉じていない括弧（例: "恩給審査会（平成21年度廃止前"）も除去できるように配慮
+    # 4. 前後の孤立括弧・閉じていない括弧・片側鉤括弧の補正
     n = re.sub(r'^[「『【\[\(（\s]+', '', n)
     n = re.sub(r'[」』】\]\)）\s]+$', '', n)
-    
+    if n.count(')') > n.count('('):
+        n = re.sub(r'^[^()]{1,25}\)\s*', '', n)
+    if n.count('）') > n.count('（'):
+        n = re.sub(r'^[^（）]{1,25}）\s*', '', n)
+    if n.count('(') > n.count(')'):
+        trimmed = re.sub(r'\([^()]*$', '', n).strip()
+        if len(trimmed) >= 4:
+            n = trimmed
+    if n.count('（') > n.count('）'):
+        trimmed = re.sub(r'（[^（）]*$', '', n).strip()
+        if len(trimmed) >= 4:
+            n = trimmed
+    if '」' in n and '「' not in n:
+        n = ('「' + n) if n.find('」') >= 2 else n.replace('」', '')
+    if '』' in n and '『' not in n:
+        n = ('『' + n) if n.find('』') >= 2 else n.replace('』', '')
+
     return n.strip()
 
 

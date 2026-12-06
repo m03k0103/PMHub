@@ -27,7 +27,7 @@ on:
   schedule:
     - cron: '0 21 * * 0-4'   # Daily   平朝 06:00 JST (mode: daily)
     - cron: '0 18 * * 5'     # Weekly  土曜 03:00 JST (mode: weekly)
-    - cron: '0 16 1-7 * 0'   # Monthly 第1日曜 01:00 JST (mode: monthly)
+    - cron: '0 16 * * 6'     # Monthly 毎週日曜 01:00 JST 発火 -> schedule_guard にて第1日曜(JST 1〜7日)のみ実行 (mode: monthly)
 
 permissions:
   contents: write
@@ -42,36 +42,65 @@ jobs:
     timeout-minutes: 180
     env:
       PYTHONIOENCODING: utf-8
-      MODE: ${{ github.event.inputs.mode || (github.event.schedule == '0 18 * * 5' && 'weekly') || (github.event.schedule == '0 16 1-7 * 0' && 'monthly') || 'daily' }}
+      MODE: ${{ github.event.inputs.mode || (github.event.schedule == '0 18 * * 5' && 'weekly') || (github.event.schedule == '0 16 * * 6' && 'monthly') || 'daily' }}
       DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
       MINISTRY: ${{ github.event.inputs.ministry || '' }}
     steps:
-      - uses: actions/checkout@v4
+      - name: Guard Monthly schedule (first Sunday JST only)
+        id: schedule_guard
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "0 16 * * 6" ]; then
+            JST_DAY=$(TZ=Asia/Tokyo date +%d)
+            if [ "$((10#$JST_DAY))" -gt 7 ]; then
+              echo "Monthly schedule only runs on the first Sunday (JST 1-7). Today JST day=${JST_DAY}; skipping."
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+
+      - if: steps.schedule_guard.outputs.skip != 'true'
+        uses: actions/checkout@v4
         with:
           fetch-depth: 1
 
-      - uses: actions/setup-python@v5
+      - if: steps.schedule_guard.outputs.skip != 'true'
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
 
-      - uses: actions/setup-node@v4
+      - if: steps.schedule_guard.outputs.skip != 'true'
+        uses: actions/setup-node@v4
         with:
           node-version: "22"
           cache: npm
 
       - name: Install dependencies
+        if: steps.schedule_guard.outputs.skip != 'true'
         run: |
           pip install -r requirements.txt
           npm ci
 
+      - name: Restore/Save HTTP conditional GET cache
+        if: steps.schedule_guard.outputs.skip != 'true'
+        uses: actions/cache@v4
+        with:
+          path: admin/.http_cache.json
+          key: http-cond-cache-${{ github.run_id }}
+          restore-keys: |
+            http-cond-cache-
+
       - name: Restore SQLite master DB from JSON (Zero-Storage)
+        if: steps.schedule_guard.outputs.skip != 'true'
         run: python admin/db/seed_db.py
 
       - name: Snapshot before crawl
+        if: steps.schedule_guard.outputs.skip != 'true'
         run: python admin/tools/automation_report.py snapshot --out before.json
 
       - name: Run crawler (${{ env.MODE }})
+        if: steps.schedule_guard.outputs.skip != 'true'
         run: |
           mkdir -p admin/logs
           ARGS="--workers 4 --skip-download --no-llm"
@@ -92,10 +121,12 @@ jobs:
           $CMD 2>&1 | tee crawl.log
 
       - name: Export JSON (DB -> docs/data.json, admin/admin_data.json)
+        if: steps.schedule_guard.outputs.skip != 'true'
         run: python admin/db/export_data.py
 
       - name: Build diff report
         id: report
+        if: steps.schedule_guard.outputs.skip != 'true'
         run: |
           MODE_LABEL="${{ env.MODE }}"
           if [ "${{ env.DRY_RUN }}" = "true" ]; then MODE_LABEL="${MODE_LABEL}-dryrun"; fi
@@ -107,11 +138,12 @@ jobs:
 
       - name: Run integration tests
         id: tests
+        if: steps.schedule_guard.outputs.skip != 'true'
         continue-on-error: true
         run: python testing/run_test_suite.py --all-layers --skip-network 2>&1 | tee test.log
 
       - name: Record test result in summary
-        if: always()
+        if: always() && steps.schedule_guard.outputs.skip != 'true'
         run: |
           {
             echo ""
@@ -124,7 +156,7 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Check circuit breaker status
-        if: steps.report.outputs.breaker_tripped == 'true' || steps.tests.outcome != 'success'
+        if: steps.schedule_guard.outputs.skip != 'true' && (steps.report.outputs.breaker_tripped == 'true' || steps.tests.outcome != 'success')
         run: |
           echo "::error::[サーキットブレーカー発動] 異常判定またはテスト失敗を検知したため、リポジトリへの自動コミットを中止（Abort）しました。"
           {
@@ -136,6 +168,7 @@ jobs:
       - name: Commit and push changes
         if: |
           success() &&
+          steps.schedule_guard.outputs.skip != 'true' &&
           env.DRY_RUN != 'true' &&
           steps.report.outputs.breaker_tripped != 'true' &&
           steps.tests.outcome == 'success'
@@ -153,7 +186,7 @@ jobs:
           fi
 
       - name: Upload logs and reports
-        if: always()
+        if: always() && steps.schedule_guard.outputs.skip != 'true'
         uses: actions/upload-artifact@v4
         with:
           name: crawl-${{ env.MODE }}-${{ github.run_id }}

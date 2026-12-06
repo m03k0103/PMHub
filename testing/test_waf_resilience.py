@@ -465,6 +465,23 @@ class TestWafResilience(unittest.TestCase):
         req3_hdrs = {k.lower(): v for k, v in req3.header_items()}
         self.assertEqual(req3_hdrs.get('sec-fetch-site'), 'cross-site')
 
+    def test_update_crawl_status_waf_skip_preserves_consecutive_failures(self):
+        """WAF Blocked Skip による事前スキップ時は consecutiveFailures を増加させないこと"""
+        data = {
+            "councils": [{
+                "id": "meti-sample",
+                "name": "経産省テスト審議会",
+                "ministry": "METI",
+                "crawlStatus": {"consecutiveFailures": 2}
+            }]
+        }
+        crawler.update_crawl_status(data, "meti-sample", None, "WAF Blocked Skip (Host www.meti.go.jp)")
+        self.assertEqual(data["councils"][0]["crawlStatus"]["consecutiveFailures"], 2)
+
+        # 通常の取得失敗はインクリメントされること
+        crawler.update_crawl_status(data, "meti-sample", None, "WAF 202 Challenge: https://www.meti.go.jp/test.html")
+        self.assertEqual(data["councils"][0]["crawlStatus"]["consecutiveFailures"], 3)
+
 
 if __name__ == '__main__':
     unittest.main()

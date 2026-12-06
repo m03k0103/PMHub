@@ -419,6 +419,61 @@ class TestDiscoverCouncils(unittest.TestCase):
         self.assertEqual(cid_parent, "cfa-cdr_seidonoarikata")
         self.assertEqual(seq_p, 502)
 
+    def test_crawl_review_noise_subpage_and_bracket_guards(self):
+        """10日間クロールレビュー改善: 追加プレスURL・WARP/アーカイブノイズ・個別回URL・片側括弧正規化の検証"""
+        # 1. 追加報道発表URLパターン
+        for u in [
+            "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94441901.html",
+            "https://www.cfa.go.jp/press/506dc71d-9673-4ec6-bbeb-a219fd24396a",
+            "https://www.npa.go.jp/news/release/2026/20260901001.html",
+            "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/press_release/261102.html",
+            "https://www.nta.go.jp/information/release/kokuzeicho/2019/0019007-062/index.htm",
+        ]:
+            self.assertTrue(discover_councils.is_single_press_or_notice_url(u), f"Expected press URL: {u}")
+
+        # 2. WARPアーカイブ・ポータル一覧・開催文・国際会議・文書回答ノイズ
+        self.assertTrue(discover_councils.is_non_council_noise(
+            "宇宙開発委員会（2012年（平成24年）7月12日廃止）の一覧を見る",
+            url="http://warp.ndl.go.jp/info:ndljp/pid/11293659/www.mext.go.jp/b_menu/shingi/uchuu/index.htm"
+        ))
+        self.assertTrue(discover_councils.is_non_council_noise(
+            "内閣官房の各種本部・会議等の活動情報はこちら",
+            url="https://www.cas.go.jp/jp/seisakukaigi/index.html"
+        ))
+        self.assertTrue(discover_councils.is_non_council_noise("AI・デジタル改革推進専門調査会を開催しました 会議"))
+        self.assertTrue(discover_councils.is_non_council_noise("委員会・部会の開催実績（アーカイブ）"))
+        self.assertTrue(discover_councils.is_non_council_noise("OECD租税委員会"))
+        self.assertTrue(discover_councils.is_non_council_noise("拡大ASEAN国防相会議"))
+
+        # 3. 個別開催回サブページURLの誤登録防止
+        for sub_u in [
+            "https://www.digital.go.jp/councils/ai-digital-expert/593ce00b-e109-4394-b879-79f42bc8e8c3",
+            "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/205/kaisai/mext_00014.html",
+            "https://www.cao.go.jp/consumer/iinkai/2026/502/shiryou/index.html",
+            "https://www.nta.go.jp/about/council/seibi/20220324/shiryo.htm",
+            "https://www.chusho.meti.go.jp/koukai/kenkyukai/jinzai_platform_guideline/001.html",
+            "https://www.chusho.meti.go.jp/koukai/shingikai/shienbunkakai/043/043haifu.html",
+            "https://www.chusho.meti.go.jp/koukai/kenkyukai/kigyo_torihiki/r8_005/005.html",
+        ]:
+            self.assertTrue(discover_councils.is_individual_meeting_subpage_url(sub_u), f"Expected subpage URL: {sub_u}")
+
+        # 正規親ページは誤遮断しないこと
+        for ok_u in [
+            "https://www.digital.go.jp/councils/local-governments-standardization-issues",
+            "https://www.cfa.go.jp/councils/internet-kaigi/80d281fc",
+            "https://www.chusho.meti.go.jp/koukai/shingikai/ma_shokei/index.html",
+            "https://www.mext.go.jp/b_menu/shingi/tosho/index.htm",
+        ]:
+            self.assertFalse(discover_councils.is_individual_meeting_subpage_url(ok_u), f"Should allow council URL: {ok_u}")
+
+        # 4. 片側括弧・閉じていない括弧のクレンジング
+        self.assertEqual(discover_councils.clean_council_name("消費者委員会本会議(2026年11月10日"), "消費者委員会本会議")
+        self.assertEqual(discover_councils.clean_council_name("企業取引研究会(令和8年度"), "企業取引研究会")
+        self.assertEqual(
+            discover_councils.clean_council_name("学校給食衛生管理基準」の在り方に関する有識者会議"),
+            "「学校給食衛生管理基準」の在り方に関する有識者会議"
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

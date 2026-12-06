@@ -2422,6 +2422,29 @@ def _passes_rule_url_filters(candidate_url, materials, parent_url, rule, custom_
     return True
 
 
+def _is_other_digital_council_url(candidate_url, target_url):
+    """デジタル庁の会議体配下探索時、他会議体トップや自会議体トップ(/councils/<slug>)を開催回として誤抽出しないための除外判定"""
+    if not candidate_url or not target_url:
+        return False
+    try:
+        pc = urllib.parse.urlparse(candidate_url)
+        pt = urllib.parse.urlparse(target_url)
+    except Exception:
+        return False
+    if "digital.go.jp" not in pc.netloc.lower() or "digital.go.jp" not in pt.netloc.lower():
+        return False
+    t_parts = [s for s in (pt.path or "").split("/") if s]
+    c_parts = [s for s in (pc.path or "").split("/") if s]
+    if len(t_parts) >= 2 and t_parts[0].lower() == "councils" and len(c_parts) >= 2 and c_parts[0].lower() == "councils":
+        # /councils/<slug>（2階層）は会議体トップページであり個別開催回ではない
+        if len(c_parts) == 2:
+            return True
+        # 自会議体スラグ以外の他会議体配下も除外
+        if c_parts[1].lower() != t_parts[1].lower():
+            return True
+    return False
+
+
 def extract_actual_subpage_links(html, target_url, rule=None, return_meta=False):
     """
     親会議体URLまたはarchiveUrlのHTML内に実在するリンク（<a>タグ）から、
@@ -2486,8 +2509,8 @@ def extract_actual_subpage_links(html, target_url, rule=None, return_meta=False)
         t_clean = re.sub(r'\s+', ' ', text).strip()
         t_stripped = re.sub(r'^[0-9０-９一二三四五六七八九十]+[．.、\s]+', '', t_clean).strip()
 
-        # 汎用インデックスURLや親ナビURLの除外（省庁・会議体ルール連動）
-        if is_generic_index_url(abs_url, t_clean, rule=rule) or _is_parent_or_nav_url(abs_url, target_url):
+        # 汎用インデックスURLや親ナビURL・デジタル庁他会議体トップURLの除外（省庁・会議体ルール連動）
+        if is_generic_index_url(abs_url, t_clean, rule=rule) or _is_parent_or_nav_url(abs_url, target_url) or _is_other_digital_council_url(abs_url, target_url):
             continue
 
         # 固有開催回URL（日付8桁やdai\d+など）である場合は、アンカーテキストが「配付資料」「配布資料」「議事要旨」等の一般的名称であっても除外せず探索対象とする
@@ -4145,6 +4168,9 @@ def sync_new_meetings_from_crawl(data, target, scraped_item):
             if sub_url.rstrip('/').lower() == council_parent_url.rstrip('/').lower():
                 continue
 
+        if _is_other_digital_council_url(sub_url, council_parent_url):
+            continue
+
         if not _passes_rule_url_filters(sub_url, sub_mats, council_parent_url, target_rule, custom_re=custom_re):
             continue
 
@@ -4319,6 +4345,10 @@ def sync_new_meetings_from_crawl(data, target, scraped_item):
 
         # --- B. 新規開催回の追加 ---
 
+        # 親URLと同一かつ配付資料0件の新規開催回（開催予告のみ・抽出失敗）を登録しない
+        if is_parent_url and not clean_materials_list:
+            continue
+
         # 開催日未確認（2099/01/01）の場合の厳格ガード（資料0件・回次なしまたはジェネリックタイトルは登録禁止）
         if is_date_unconfirmed:
             if not clean_materials_list or not sess_nums:
@@ -4456,7 +4486,8 @@ def update_crawl_status(data, council_id, scraped_item, failure_reason=None):
             prev_failures = prev_status.get("consecutiveFailures", 0)
 
             if scraped_item is None:
-                # fetch自体が失敗
+                # fetch自体が失敗（ホスト単位WAFサーキットブレーカーによる事前スキップ時は連続失敗回数を水増ししない）
+                is_waf_skip = str(failure_reason or "").startswith("WAF Blocked Skip")
                 council["crawlStatus"] = {
                     "lastAttempt": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
                     "result": "failed",
@@ -4465,7 +4496,7 @@ def update_crawl_status(data, council_id, scraped_item, failure_reason=None):
                     "materialsCount": 0,
                     "datesCount": 0,
                     "failureReason": failure_reason or "Fetch failed",
-                    "consecutiveFailures": prev_failures + 1,
+                    "consecutiveFailures": prev_failures if is_waf_skip else (prev_failures + 1),
                     "manualLockActive": is_locked
                 }
             else:
@@ -5507,6 +5538,7 @@ def _process_unmatched_news_items(
             generate_council_slug_id,
             is_non_council_noise,
             is_single_press_or_notice_url,
+            is_individual_meeting_subpage_url,
             normalize_url,
             get_url_clean_key,
             get_max_seq,
@@ -5522,6 +5554,7 @@ def _process_unmatched_news_items(
             generate_council_slug_id,
             is_non_council_noise,
             is_single_press_or_notice_url,
+            is_individual_meeting_subpage_url,
             normalize_url,
             get_url_clean_key,
             get_max_seq,
@@ -5592,7 +5625,7 @@ def _process_unmatched_news_items(
             continue
 
         resolved_url = resolve_parent_url_from_press_release(item_url, cand_name, min_code)
-        if is_single_press_or_notice_url(resolved_url) or (is_single_press_or_notice_url(item_url) and resolved_url == item_url):
+        if is_single_press_or_notice_url(resolved_url) or is_individual_meeting_subpage_url(resolved_url) or (is_single_press_or_notice_url(item_url) and resolved_url == item_url):
             continue
         if is_non_council_noise(cand_name, raw_title, resolved_url) or (
             resolved_url == item_url and is_preliminary_notice_page(resolved_url, raw_title, check_generic=False)
