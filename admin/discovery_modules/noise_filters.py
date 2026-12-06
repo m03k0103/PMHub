@@ -35,6 +35,7 @@ NOISE_INTERNATIONAL_AND_ORGS = [
     "国際かんがい排水", "日米合同委員会", "日米政府の戦略的投資", "日米サイバー", "日米加", "日・ベトナム",
     "日ロ漁業", "北太平洋漁業", "アジア・アフリカ法律", "アジア矯正", "海運先進国", "ウクライナ汚職",
     "世界保護司", "欧州委員会", "大韓民国", "フィンランド", "豪州政府", "プレCOP", "ASEAN+3",
+    "OECD租税委員会", "拡大ASEAN国防相会議",
     # 国会・政党・一般法人
     "参議院", "衆議院", "自由民主党", "一般社団法人", "公益社団法人", "公益財団法人", "独立行政法人", "株式会社"
 ]
@@ -45,25 +46,50 @@ NOISE_INTERNATIONAL_REGEX = re.compile(
 NOISE_PORTAL_EXACT = {
     "政策・審議会", "省議・審議会", "審議会・委員会", "審議会等", "政策・審議会等", "省議・審議会等",
     "政策・審議会等トップへ", "各種本部・会議等の活動情報", "本審議会 トップページ", "公害等調整委員会",
-    "中央環境審議会", "法制審議会会議", "審議会情報", "度"
+    "中央環境審議会", "法制審議会会議", "審議会情報", "公正取引委員会", "度"
 }
 
 
 
 PRESS_RELEASE_EXCLUSIVE_PATTERNS = [
-    r'/report/press/',                # MLIT 報道発表
-    r'/j/press/',                    # MOD, MAFF, Rinya, JFA 等 報道発表
-    r'/menu_news/s-news/',           # MIC 報道資料
-    r'/press/press_',                # MOE 報道発表
-    r'/press/20\d{2}/',              # METI / その他 ニュースリリース
-    r'/news/20\d{2}/',               # 各省庁 ニュースリリース
-    r'/b_menu/houdou/',              # MEXT 報道発表
-    r'/houdou/20\d{2}/',             # 報道発表アーカイブ
-    r'/hisho/kouhou/',               # MOJ 記者会見・報道
-    r'/kaiken/',                     # 記者会見
-    r'/pressrelease/',               # プレスリリース
+    r'/report/press/',                  # MLIT 報道発表
+    r'/j/press/',                      # MOD, MAFF, Rinya, JFA 等 報道発表
+    r'/menu_news/s-news/',             # MIC 報道資料
+    r'/press/press_',                  # MOE 報道発表
+    r'/press/20\d{2}/',                # METI / その他 ニュースリリース
+    r'/press/[0-9a-f]{8}-[0-9a-f]{4}-',# CFA 報道発表UUIDページ
+    r'/news/20\d{2}/',                 # 各省庁 ニュースリリース
+    r'/news/release/',                 # NPA 等 ニュースリリース
+    r'/b_menu/houdou/',                # MEXT 報道発表
+    r'/koho_hodo_oshirase/hodohappyo/',# ACA 文化庁報道発表
+    r'/houdou/20\d{2}/',               # 報道発表アーカイブ
+    r'/hisho/kouhou/',                 # MOJ 記者会見・報道
+    r'/kaiken/',                       # 記者会見
+    r'/pressrelease/',                 # プレスリリース
+    r'/press_release/',                # MOF 報道発表
+    r'/information/release/',          # NTA 国税庁報道発表
 ]
 PRESS_RELEASE_EXCLUSIVE_REGEX = re.compile('|'.join(PRESS_RELEASE_EXCLUSIVE_PATTERNS), re.IGNORECASE)
+
+INDIVIDUAL_MEETING_SUBPAGE_REGEX = re.compile(
+    r'(?:'
+    r'digital\.go\.jp/councils/[^/]+/[0-9a-f]{8}-[0-9a-f]{4}-'
+    r'|/kaisai/[^/]+\.html?$'
+    r'|/shiryou/index\.html?$'
+    r'|/shiryo\.htm$'
+    r'|/koukai/(?:shingikai|kenkyukai)/[^/]+/(?:[^/]+/)?(?:\d{3}(?:haifu)?|\d{6})\.html?$'
+    r'|/(?:dai\d+|kai\d+)/index\.html?$'
+    r')',
+    re.IGNORECASE,
+)
+
+
+def is_individual_meeting_subpage_url(url: str) -> bool:
+    """個別開催回・配付資料サブページ専用URLが会議体トップURLとして誤登録されるのを防止する"""
+    if not url:
+        return False
+    clean_u = url.split('#', 1)[0].split('?', 1)[0]
+    return bool(INDIVIDUAL_MEETING_SUBPAGE_REGEX.search(clean_u))
 
 
 
@@ -93,8 +119,10 @@ def is_non_council_noise(name: str, raw_text: str = "", url: str = "") -> bool:
     if clean_name in NOISE_PORTAL_EXACT or name.strip() in NOISE_PORTAL_EXACT:
         return True
 
-    # 3. ナビゲーション・個別ヒアリング末尾・パターン
-    if re.search(r"(?:トップページ|トップへ|活動情報|主査ヒアリング|公聴会|意見募集)$", clean_name):
+    # 3. ナビゲーション・個別ヒアリング・アーカイブ・開催案内文末尾パターン
+    if re.search(r"(?:トップページ|トップへ|活動情報|主査ヒアリング|公聴会|意見募集|一覧を見る|アーカイブ|開催実績|委員会報告)$", clean_name):
+        return True
+    if re.search(r"(?:の一覧を見る|活動情報はこちら|開催実績[（(]アーカイブ[）)]|を開催しました)", text_check):
         return True
     if re.search(r"^(?:政策・審議会|省議・審議会|審議会・委員会|審議会等)", clean_name):
         return True
@@ -108,9 +136,15 @@ def is_non_council_noise(name: str, raw_text: str = "", url: str = "") -> bool:
     if NOISE_INTERNATIONAL_REGEX.search(text_check):
         return True
 
-    # 6. PDF/ドキュメント直リンクURLの除外
-    if url and re.search(r"\.(pdf|docx?|xlsx?|pptx?|jpe?g|png|gif|zip)$", url, re.I):
-        return True
+    # 6. WARP アーカイブ・非会議コンテンツURL・PDF/ドキュメント直リンクURLの除外
+    if url:
+        u_low = url.lower()
+        if 'warp.ndl.go.jp' in u_low or 'warp.da.ndl.go.jp' in u_low:
+            return True
+        if any(p in u_low for p in ('/bunshokaito/', '/tenka_kyohi/', '/johoteikyo/', '/oldindex')):
+            return True
+        if re.search(r"\.(pdf|docx?|xlsx?|pptx?|jpe?g|png|gif|zip)$", url, re.I):
+            return True
 
     return False
 

@@ -32,7 +32,8 @@ from crawler import (
     build_url_rule_index,
     get_rule_for_target,
     _prioritize_meeting_date,
-    sync_new_meetings_from_crawl
+    sync_new_meetings_from_crawl,
+    _is_other_digital_council_url
 )
 
 
@@ -462,6 +463,50 @@ class TestCrawlerQuality(unittest.TestCase):
             "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20261124fsc"
         )
         self.assertEqual(len(data["meetings"][0]["materials"]), 1)
+
+    def test_digital_sibling_council_url_and_parent_zero_mat_guards(self):
+        """デジタル庁の兄弟・親会議体URL除外および親URL+資料0件の新規開催回抑制ガードを検証"""
+        own_url = "https://www.digital.go.jp/councils/data-platform-sub-wg"
+        # 兄弟会議体トップ・自会議体トップ・他スラグ配下は除外されること
+        self.assertTrue(_is_other_digital_council_url("https://www.digital.go.jp/councils/administrative-research", own_url))
+        self.assertTrue(_is_other_digital_council_url("https://www.digital.go.jp/councils/data-platform-sub-wg", own_url))
+        self.assertTrue(_is_other_digital_council_url("https://www.digital.go.jp/councils/data-strategy-wg/593ce00b-e109-4394-b879-79f42bc8e8c3", own_url))
+        # 自会議体配下の個別開催回UUIDページは許容されること
+        self.assertFalse(_is_other_digital_council_url("https://www.digital.go.jp/councils/data-platform-sub-wg/593ce00b-e109-4394-b879-79f42bc8e8c3", own_url))
+
+        # 親ページ抽出でも他会議体リンクが除外され自会議体UUIDのみ残ること
+        html = """
+        <html><body>
+          <a href="/councils/administrative-research">第9回 デジタル臨時行政調査会(廃止)</a>
+          <a href="/councils/data-platform-sub-wg/593ce00b-e109-4394-b879-79f42bc8e8c3">第1回 会合</a>
+        </body></html>
+        """
+        links = extract_actual_subpage_links(html, own_url)
+        self.assertNotIn("https://www.digital.go.jp/councils/administrative-research", links)
+        self.assertIn("https://www.digital.go.jp/councils/data-platform-sub-wg/593ce00b-e109-4394-b879-79f42bc8e8c3", links)
+
+        # sync_new_meetings_from_crawl は親URL同一+資料0件の新規開催回を登録しないこと
+        data = {
+            "councils": [{
+                "id": "mhlw-test_c",
+                "name": "テスト検討会",
+                "ministry": "MHLW",
+                "officialUrl": "https://www.mhlw.go.jp/stf/shingi/test.html"
+            }],
+            "meetings": [],
+            "scrapingRules": {}
+        }
+        scraped_empty_parent = {
+            "subpageMeetings": [{
+                "name": "第5回 テスト検討会",
+                "subpageUrl": "https://www.mhlw.go.jp/stf/shingi/test.html",
+                "extractedDates": ["2026/12/02"],
+                "materials": []
+            }]
+        }
+        added = sync_new_meetings_from_crawl(data, data["councils"][0], scraped_empty_parent)
+        self.assertEqual(added, 0)
+        self.assertEqual(len(data["meetings"]), 0)
 
 
 if __name__ == '__main__':

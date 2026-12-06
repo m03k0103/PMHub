@@ -98,42 +98,6 @@
       "template": "tpl-general-round-subpage",
       "manualLock": true
     },
-    "aca-3018": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "aca-3019": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "aca-3020": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "aca-3021": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "aca-3022": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "aca-3023": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "aca-3024": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "aca-3025": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "aca-3026": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "aca-bunka_shingikai_sokai": {
       "template": "tpl-general-round-subpage",
       "manualLock": true,
@@ -233,10 +197,6 @@
       "template": "tpl-general-round-subpage",
       "manualLock": true,
       "subpage_discovery_pattern": "[^\"\\']*(?:dai\\d+|\\d+kai|kaisai|gijisidai|gijiroku|\\d{6}\\.htm)[^\"\\']*"
-    },
-    "aca-hodohappyo": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
     },
     "aca-hosei_mondai_shoiinkai": {
       "template": "tpl-general-round-subpage",
@@ -572,10 +532,6 @@
       "template": "tpl-general-shingikai-report",
       "manualLock": true
     },
-    "anre-suisokakuryokaigi_2026": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "atla-boueisangyou_kentoukai": {
       "template": "tpl-parent-table-direct",
       "pdf_selector": "a[href*='.pdf']",
@@ -808,10 +764,6 @@
       "template": "tpl-parent-table-direct",
       "manualLock": true
     },
-    "cao-3034": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "cao-ai_hq": {
       "template": "tpl-general-round-subpage",
       "manualLock": true,
@@ -876,22 +828,6 @@
       "template": "tpl-general-round-subpage",
       "manualLock": true,
       "subpage_discovery_pattern": "https://www5\\.cao\\.go\\.jp/keizai3/getsurei/.*\\.html"
-    },
-    "cao-houkoku": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "cao-iinkai": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "cao-iinkai_index_archive": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "cao-iinkai_list": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
     },
     "cao-kaigi": {
       "template": "tpl-parent-table-direct",
@@ -966,10 +902,6 @@
     },
     "cao-kyoujo_shakai": {
       "template": "tpl-parent-table-direct",
-      "manualLock": true
-    },
-    "cao-meeting": {
-      "template": "tpl-ministry-hybrid-kaisai",
       "manualLock": true
     },
     "cao-paradigm_shift_senmon": {
@@ -2365,14 +2297,6 @@
       "manualLock": true,
       "subpage_discovery_pattern": "https://www\\.cas\\.go\\.jp/jp/seisaku/zensedai_shakaihosho_kochiku/dai\\d+/gijisidai\\.html"
     },
-    "cfa-3013": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "cfa-3036": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "cfa-azukari_service": {
       "template": "tpl-councils-uuid-subpage",
       "manualLock": true,
@@ -2514,10 +2438,6 @@
       "template": "tpl-councils-uuid-subpage",
       "manualLock": true,
       "subpage_discovery_pattern": "https://www\\.cfa\\.go\\.jp/councils/shingikai/shakai_katei/tokubetsu\\-yoshi/[a-zA-Z0-9_-]+"
-    },
-    "digital-3035": {
-      "template": "tpl-councils-uuid-subpage",
-      "manualLock": true
     },
     "digital-385": {
       "template": "tpl-councils-uuid-subpage",
@@ -4826,23 +4746,7 @@
       "template": "tpl-general-shingikai-report",
       "manualLock": true
     },
-    "mext-3015": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "mext-3016": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "mext-3017": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "mext-3037": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "mext-3038": {
       "template": "tpl-ministry-hybrid-kaisai",
       "manualLock": true
     },
@@ -4865,10 +4769,6 @@
       "template": "tpl-ministry-hybrid-kaisai",
       "manualLock": true
     },
-    "mext-chukyo4": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "mext-chuo_kyoiku": {
       "template": "tpl-parent-table-direct",
       "manualLock": true
@@ -4878,15 +4778,7 @@
       "subpage_discovery_pattern": "shiryo/\\w+\\.html?",
       "manualLock": true
     },
-    "mext-gijyutu1": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "mext-gijyutu2": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "mext-gijyutu31": {
       "template": "tpl-ministry-hybrid-kaisai",
       "manualLock": true
     },
@@ -4907,23 +4799,7 @@
       "template": "tpl-parent-table-direct",
       "manualLock": true
     },
-    "mext-shinkou": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "mext-shotou": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "mext-shougai": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "mext-tosho": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "mext-uchuu": {
       "template": "tpl-ministry-hybrid-kaisai",
       "manualLock": true
     },
@@ -7379,10 +7255,6 @@
       "template": "tpl-parent-table-direct",
       "manualLock": true
     },
-    "mod-admm_plus_13": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "mod-bousan_gijutsu": {
       "template": "tpl-parent-table-direct",
       "manualLock": true
@@ -7685,10 +7557,6 @@
       "manualLock": true,
       "subpage_discovery_pattern": ".*proceedings/(?:outline/)?\\d{6}(?:toushika)?\\.(?:html|pdf)$"
     },
-    "mof-meeting_of_jgbi": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "mof-seisaku_hyouka": {
       "template": "tpl-parent-table-direct",
       "manualLock": true
@@ -7981,14 +7849,6 @@
       "template": "tpl-parent-table-direct",
       "manualLock": true
     },
-    "npa-3014": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "npa-release": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "npa-seisaku_hyoka_kenkyukai": {
       "template": "tpl-parent-table-direct",
       "manualLock": true,
@@ -8103,14 +7963,6 @@
       "date_regex": "(?:令和|平成)(?:\\d+|元)年\\d{1,2}月\\d{1,2}日|\\d{4}年\\d{1,2}月\\d{1,2}日|\\d{4}[/-]\\d{1,2}[/-]\\d{1,2}",
       "manualLock": true
     },
-    "nta-kansensho": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "nta-kokuzeicho": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "nta-kyodokenkyu": {
       "template": "tpl-ministry-hybrid-kaisai",
       "subpage_discovery_pattern": "/about/council/kyodokenkyu/",
@@ -8130,10 +7982,6 @@
       "subpage_discovery_pattern": "/about/council/nai-hyoka/",
       "pdf_selector": "a[href*='.pdf']",
       "date_regex": "(?:令和|平成)(?:\\d+|元)年\\d{1,2}月\\d{1,2}日|\\d{4}年\\d{1,2}月\\d{1,2}日|\\d{4}[/-]\\d{1,2}[/-]\\d{1,2}",
-      "manualLock": true
-    },
-    "nta-oecd": {
-      "template": "tpl-ministry-hybrid-kaisai",
       "manualLock": true
     },
     "nta-sake_brand": {
@@ -8185,14 +8033,6 @@
       "date_regex": "(?:令和|平成)(?:\\d+|元)年\\d{1,2}月\\d{1,2}日|\\d{4}年\\d{1,2}月\\d{1,2}日|\\d{4}[/-]\\d{1,2}[/-]\\d{1,2}",
       "manualLock": true
     },
-    "nta-shiryo": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "nta-shohi": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "nta-sinsabunkakai": {
       "template": "tpl-ministry-hybrid-kaisai",
       "subpage_discovery_pattern": "/about/council/sinsabunkakai/",
@@ -8205,14 +8045,6 @@
       "subpage_discovery_pattern": "/about/council/(?:statistics|working)/",
       "pdf_selector": "a[href*='.pdf']",
       "date_regex": "(?:令和|平成)(?:\\d+|元)年\\d{1,2}月\\d{1,2}日|\\d{4}年\\d{1,2}月\\d{1,2}日|\\d{4}[/-]\\d{1,2}[/-]\\d{1,2}",
-      "manualLock": true
-    },
-    "nta-takokuseki": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "nta-tenka_kyohi": {
-      "template": "tpl-ministry-hybrid-kaisai",
       "manualLock": true
     },
     "nta-tochihyoka_fukuoka": {
@@ -8346,10 +8178,6 @@
       "template": "tpl-parent-table-direct",
       "manualLock": true
     },
-    "smea-043haifu": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "smea-1306": {
       "template": "tpl-general-shingikai-report",
       "manualLock": true
@@ -8392,68 +8220,12 @@
       "manualLock": true,
       "pdf_selector": "ul.lnkLst a, ul.linkD a, ul.p-list__link--horizon a, a[href$='.pdf']"
     },
-    "smea-180111syokoutyukinarikata": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "smea-jinzai_platform_guideline": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "smea-keiei_bansou": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "smea-keiei_shien_bunkakai": {
       "template": "tpl-parent-table-direct",
       "manualLock": true,
       "pdf_selector": "ul.lnkLst a, ul.linkD a, ul.p-list__link--horizon a, a[href$='.pdf']"
     },
-    "smea-local_zebra": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "smea-ma_shijou": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "smea-ma_shokei": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "smea-oldindex2": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "smea-r7_001": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "smea-r8_004": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "smea-saisei_ma": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "smea-shikin_junkan": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "smea-shinzoku": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "smea-shokibo_jinzai_management": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "smea-sougyou_dojou": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "smea-syokoutyukin_kaikaku": {
       "template": "tpl-ministry-hybrid-kaisai",
       "manualLock": true
     }
@@ -8546,105 +8318,6 @@
       "failureReason": "",
       "consecutiveFailures": 0,
       "manualLockActive": true
-    },
-    "aca-3018": {
-      "lastAttempt": "2026-12-05 00:50:25",
-      "result": "success",
-      "resultReason": "PDF配付資料 1 件・開催日 2 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 1,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "aca-3019": {
-      "lastAttempt": "2026-12-05 00:50:52",
-      "result": "success",
-      "resultReason": "PDF配付資料 3 件・開催日 1 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 3,
-      "datesCount": 1,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "aca-3020": {
-      "lastAttempt": "2026-12-03 20:51:39",
-      "result": "success",
-      "resultReason": "PDF配付資料 1 件・開催日 2 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 1,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "aca-3021": {
-      "lastAttempt": "2026-12-05 00:51:11",
-      "result": "partial",
-      "resultReason": "資料 6 件・開催日 1 件を検出したがタイトルが汎用見出し（「飛鳥・藤原の宮都」に係る世界遺産委員会決議についてお知らせします（概要）| 文化庁）",
-      "extractionMethod": "rule",
-      "materialsCount": 6,
-      "datesCount": 1,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "aca-3022": {
-      "lastAttempt": "2026-12-05 00:51:29",
-      "result": "success",
-      "resultReason": "PDF配付資料 1 件・開催日 2 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 1,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "aca-3023": {
-      "lastAttempt": "2026-12-05 00:51:49",
-      "result": "success",
-      "resultReason": "PDF配付資料 1 件・開催日 2 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 1,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "aca-3024": {
-      "lastAttempt": "2026-12-05 00:52:05",
-      "result": "success",
-      "resultReason": "PDF配付資料 1 件・開催日 2 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 1,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "aca-3025": {
-      "lastAttempt": "2026-12-05 00:52:25",
-      "result": "success",
-      "resultReason": "PDF配付資料 1 件・開催日 2 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 1,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "aca-3026": {
-      "lastAttempt": "2026-12-05 00:52:47",
-      "result": "success",
-      "resultReason": "PDF配付資料 1 件・開催日 2 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 1,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
     },
     "aca-bunka_shingikai_sokai": {
       "lastAttempt": "2026-12-05 00:53:38",
@@ -8898,17 +8571,6 @@
       "failureReason": "",
       "consecutiveFailures": 0,
       "manualLockActive": true
-    },
-    "aca-hodohappyo": {
-      "lastAttempt": "2026-12-05 00:55:50",
-      "result": "success",
-      "resultReason": "PDF配付資料 1 件・開催日 2 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 1,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
     },
     "aca-hosei_mondai_shoiinkai": {
       "lastAttempt": "2026-12-05 22:40:09",
@@ -9314,7 +8976,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 1,
       "manualLockActive": false
     },
     "anre-1748": {
@@ -9325,7 +8987,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1749": {
@@ -9336,7 +8998,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1750": {
@@ -9358,7 +9020,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1752": {
@@ -9369,7 +9031,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1753": {
@@ -9380,7 +9042,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1754": {
@@ -9391,7 +9053,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1755": {
@@ -9402,7 +9064,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1756": {
@@ -9413,7 +9075,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1757": {
@@ -9424,7 +9086,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1758": {
@@ -9435,7 +9097,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1759": {
@@ -9446,7 +9108,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 8,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1760": {
@@ -9457,7 +9119,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1761": {
@@ -9468,7 +9130,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": false
     },
     "anre-1762": {
@@ -9479,7 +9141,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1763": {
@@ -9490,7 +9152,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1764": {
@@ -9501,7 +9163,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1765": {
@@ -9512,7 +9174,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1766": {
@@ -9523,7 +9185,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 12,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1767": {
@@ -9534,7 +9196,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 15,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1768": {
@@ -9545,7 +9207,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1769": {
@@ -9556,7 +9218,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 5,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1771": {
@@ -9567,7 +9229,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1772": {
@@ -9578,7 +9240,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1773": {
@@ -9589,7 +9251,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1774": {
@@ -9600,7 +9262,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1775": {
@@ -9611,7 +9273,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 15,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1776": {
@@ -9622,7 +9284,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1777": {
@@ -9633,7 +9295,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1779": {
@@ -9644,7 +9306,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1780": {
@@ -9655,7 +9317,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1781": {
@@ -9666,7 +9328,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1783": {
@@ -9677,7 +9339,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1785": {
@@ -9688,7 +9350,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1787": {
@@ -9699,7 +9361,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1789": {
@@ -9710,7 +9372,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1790": {
@@ -9721,7 +9383,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1791": {
@@ -9732,7 +9394,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 5,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1792": {
@@ -9743,7 +9405,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1793": {
@@ -9754,7 +9416,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 12,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1794": {
@@ -9765,7 +9427,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1795": {
@@ -9776,7 +9438,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-1796": {
@@ -9787,7 +9449,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 17,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "anre-gx_promotion_act": {
@@ -9798,7 +9460,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 1,
       "manualLockActive": false
     },
     "anre-souene_kihon_seisaku": {
@@ -9810,17 +9472,6 @@
       "datesCount": 5,
       "failureReason": "",
       "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "anre-suisokakuryokaigi_2026": {
-      "lastAttempt": "2026-12-05 00:48:17",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.enecho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.enecho.meti.go.jp)",
-      "consecutiveFailures": 1,
       "manualLockActive": false
     },
     "atla-boueisangyou_kentoukai": {
@@ -10428,17 +10079,6 @@
       "consecutiveFailures": 0,
       "manualLockActive": false
     },
-    "cao-3034": {
-      "lastAttempt": "2026-12-05 00:46:28",
-      "result": "success",
-      "resultReason": "PDF配付資料 3 件・開催日 2 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 3,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
     "cao-ai_hq": {
       "lastAttempt": "2026-12-05 00:50:56",
       "result": "success",
@@ -10570,50 +10210,6 @@
       "failureReason": "",
       "consecutiveFailures": 0,
       "manualLockActive": true
-    },
-    "cao-houkoku": {
-      "lastAttempt": "2026-12-05 00:51:33",
-      "result": "success",
-      "resultReason": "PDF配付資料 11 件・開催日 6 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 11,
-      "datesCount": 5,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "cao-iinkai": {
-      "lastAttempt": "2026-12-05 00:48:47",
-      "result": "success",
-      "resultReason": "PDF配付資料 11 件・開催日 1 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 11,
-      "datesCount": 1,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "cao-iinkai_index_archive": {
-      "lastAttempt": "2026-12-05 00:52:49",
-      "result": "success",
-      "resultReason": "開催回 10 件を検出（資料・日付完備）",
-      "extractionMethod": "rule",
-      "materialsCount": 602,
-      "datesCount": 5,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "cao-iinkai_list": {
-      "lastAttempt": "2026-12-05 00:53:03",
-      "result": "partial",
-      "resultReason": "開催日のみ検出（資料0件: 令和8年5月26日）",
-      "extractionMethod": "rule",
-      "materialsCount": 0,
-      "datesCount": 5,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
     },
     "cao-kaigi": {
       "lastAttempt": "2026-12-05 00:52:32",
@@ -10775,17 +10371,6 @@
       "resultReason": "開催回 6 件を検出（資料・日付完備）",
       "extractionMethod": "rule",
       "materialsCount": 126,
-      "datesCount": 5,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "cao-meeting": {
-      "lastAttempt": "2026-12-05 00:55:19",
-      "result": "partial",
-      "resultReason": "開催日のみ検出（資料0件: 平成28年9月7日）",
-      "extractionMethod": "rule",
-      "materialsCount": 0,
       "datesCount": 5,
       "failureReason": "",
       "consecutiveFailures": 0,
@@ -14168,28 +13753,6 @@
       "consecutiveFailures": 0,
       "manualLockActive": true
     },
-    "cfa-3013": {
-      "lastAttempt": "2026-12-05 00:46:34",
-      "result": "success",
-      "resultReason": "PDF配付資料 1 件・開催日 1 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 1,
-      "datesCount": 1,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "cfa-3036": {
-      "lastAttempt": "2026-12-05 22:32:44",
-      "result": "success",
-      "resultReason": "PDF配付資料 1 件・開催日 1 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 1,
-      "datesCount": 1,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
     "cfa-azukari_service": {
       "lastAttempt": "2026-12-05 00:48:38",
       "result": "success",
@@ -14508,17 +14071,6 @@
       "failureReason": "",
       "consecutiveFailures": 0,
       "manualLockActive": true
-    },
-    "digital-3035": {
-      "lastAttempt": "2026-12-05 22:32:52",
-      "result": "partial",
-      "resultReason": "開催回 1 件を検出したが資料が0件",
-      "extractionMethod": "rule",
-      "materialsCount": 5,
-      "datesCount": 4,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
     },
     "digital-385": {
       "lastAttempt": "2026-12-05 00:47:22",
@@ -19291,7 +18843,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 17,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1666": {
@@ -19302,7 +18854,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 17,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1673": {
@@ -19313,7 +18865,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1675": {
@@ -19324,7 +18876,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1676": {
@@ -19335,7 +18887,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1677": {
@@ -19346,7 +18898,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1678": {
@@ -19357,7 +18909,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1679": {
@@ -19368,7 +18920,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1680": {
@@ -19379,7 +18931,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1681": {
@@ -19390,7 +18942,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1682": {
@@ -19401,7 +18953,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1684": {
@@ -19412,7 +18964,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1692": {
@@ -19423,7 +18975,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1694": {
@@ -19434,7 +18986,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 8,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1698": {
@@ -19445,7 +18997,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 16,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1702": {
@@ -19456,7 +19008,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 8,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1703": {
@@ -19467,7 +19019,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1705": {
@@ -19478,7 +19030,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1708": {
@@ -19489,7 +19041,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1710": {
@@ -19500,7 +19052,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1714": {
@@ -19511,7 +19063,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1716": {
@@ -19522,7 +19074,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1718": {
@@ -19533,7 +19085,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1725": {
@@ -19544,7 +19096,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 16,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-1728": {
@@ -19555,7 +19107,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-ax_skill_wg": {
@@ -19566,7 +19118,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-denryoku_gas_kanshi": {
@@ -19588,7 +19140,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 17,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-keiryou_gyousei": {
@@ -19599,7 +19151,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_2050_keizai": {
@@ -19610,7 +19162,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_chiiki_keizai": {
@@ -19621,7 +19173,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_chiiki_keizai_kogyoyo_suido": {
@@ -19632,7 +19184,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_chiiki_keizai_kojo_ritchi": {
@@ -19643,7 +19195,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_chiiki_keizai_maintaining_local_life": {
@@ -19654,7 +19206,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_chiteki_zaisan": {
@@ -19676,7 +19228,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_chiteki_zaisan_fusei_kyoso": {
@@ -19687,7 +19239,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_green_innovation": {
@@ -19698,7 +19250,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_green_innovation_energy_structure": {
@@ -19709,7 +19261,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_green_innovation_green_power": {
@@ -19720,7 +19272,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_green_innovation_industrial_restructuring": {
@@ -19731,7 +19283,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi": {
@@ -19742,7 +19294,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 5,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_carbon_dioxide": {
@@ -19753,7 +19305,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_chemicals": {
@@ -19764,7 +19316,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_denryoku_anzen": {
@@ -19775,7 +19327,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_ekika_sekiyu": {
@@ -19786,7 +19338,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 12,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_gas_anzen": {
@@ -19797,7 +19349,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 13,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_hydrogen": {
@@ -19808,7 +19360,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_kayaku": {
@@ -19819,7 +19371,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_koatsu_gas": {
@@ -19830,7 +19382,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_sangyo_hoan_kihon": {
@@ -19841,7 +19393,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_hoan_shohi_seihin_anzen": {
@@ -19852,7 +19404,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_keieiryoku_kojo": {
@@ -19863,7 +19415,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 5,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_mirai_kaitaku": {
@@ -19874,7 +19426,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu": {
@@ -19885,7 +19437,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu_chikyu_kankyo": {
@@ -19896,7 +19448,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu_chiteki_kiban": {
@@ -19907,7 +19459,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 10,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu_emissions_trading": {
@@ -19918,7 +19470,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu_green_transformation": {
@@ -19929,7 +19481,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 9,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu_haikibutsu_recycle": {
@@ -19940,7 +19492,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu_innovation": {
@@ -19951,7 +19503,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu_kenkyu_hyoka": {
@@ -19962,7 +19514,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 10,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu_kenkyu_innovation": {
@@ -19973,7 +19525,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu_kijun_ninsho": {
@@ -19984,7 +19536,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu_resource_circulation": {
@@ -19995,7 +19547,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_sangyo_gijutsu_sangyo_kankyo": {
@@ -20006,7 +19558,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_seicho_senryaku": {
@@ -20017,7 +19569,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_seizo_sangyo": {
@@ -20028,7 +19580,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_seizo_sangyo_bio": {
@@ -20039,7 +19591,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_seizo_sangyo_dentoteki_kogeihin": {
@@ -20050,7 +19602,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_seizo_sangyo_kagaku_busshitsu": {
@@ -20061,7 +19613,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_seizo_sangyo_koku_kojo": {
@@ -20072,7 +19624,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_seizo_sangyo_kokuki_uchu": {
@@ -20083,7 +19635,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_seizo_sangyo_mining": {
@@ -20094,7 +19646,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_seizo_sangyo_sharyo_kyogi": {
@@ -20105,7 +19657,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_seizo_sangyo_space_industry": {
@@ -20116,7 +19668,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_seizo_sangyo_textile_industry": {
@@ -20127,7 +19679,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 5,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_shin_kijiku": {
@@ -20138,7 +19690,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_shin_kijiku_business_restructuring": {
@@ -20149,7 +19701,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_shin_kijiku_value_creation": {
@@ -20160,7 +19712,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_shomu_ryutsu": {
@@ -20171,7 +19723,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_shomu_ryutsu_bio": {
@@ -20182,7 +19734,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_shomu_ryutsu_distribution": {
@@ -20193,7 +19745,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 13,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_shomu_ryutsu_joho_keizai": {
@@ -20204,7 +19756,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 10,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_shomu_ryutsu_kappu_hambai": {
@@ -20215,7 +19767,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_shomu_ryutsu_kyoiku_innovation": {
@@ -20226,7 +19778,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_shomu_ryutsu_next_generation_semiconductor": {
@@ -20237,7 +19789,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_shomu_ryutsu_smartcommerce": {
@@ -20248,7 +19800,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_shomu_ryutsu_traditional_crafts": {
@@ -20259,7 +19811,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 13,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_tsusho_boeki": {
@@ -20270,7 +19822,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_tsusho_boeki_anzen_hosho": {
@@ -20281,7 +19833,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_tsusho_boeki_fukosei_boeki": {
@@ -20292,7 +19844,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_tsusho_boeki_keizai_kyoryoku": {
@@ -20303,7 +19855,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoshin_tsusho_boeki_tokushu_boeki": {
@@ -20314,7 +19866,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-sankoushin": {
@@ -20325,7 +19877,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-shinsangyo_kozo": {
@@ -20347,7 +19899,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-suiso_daidoumyaku": {
@@ -20358,7 +19910,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.meti.go.jp)",
-      "consecutiveFailures": 14,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "meti-yushutsunyu_torihiki": {
@@ -20372,28 +19924,6 @@
       "consecutiveFailures": 6,
       "manualLockActive": true
     },
-    "mext-3015": {
-      "lastAttempt": "2026-12-05 00:52:05",
-      "result": "partial",
-      "resultReason": "開催日のみ検出（資料0件: 令和8年12月2日）",
-      "extractionMethod": "rule",
-      "materialsCount": 0,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "mext-3016": {
-      "lastAttempt": "2026-12-05 00:52:26",
-      "result": "partial",
-      "resultReason": "開催日のみ検出（資料0件: 令和8年11月20日）",
-      "extractionMethod": "rule",
-      "materialsCount": 0,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
     "mext-3017": {
       "lastAttempt": "2026-12-05 22:32:28",
       "result": "success",
@@ -20401,28 +19931,6 @@
       "extractionMethod": "rule",
       "materialsCount": 6,
       "datesCount": 3,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "mext-3037": {
-      "lastAttempt": "2026-12-05 22:33:04",
-      "result": "partial",
-      "resultReason": "開催日のみ検出（資料0件: 令和8年12月10日）",
-      "extractionMethod": "rule",
-      "materialsCount": 0,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "mext-3038": {
-      "lastAttempt": "2026-12-05 22:33:44",
-      "result": "partial",
-      "resultReason": "開催日のみ検出（資料0件: 令和8年12月9日）",
-      "extractionMethod": "rule",
-      "materialsCount": 0,
-      "datesCount": 2,
       "failureReason": "",
       "consecutiveFailures": 0,
       "manualLockActive": false
@@ -20471,17 +19979,6 @@
       "consecutiveFailures": 0,
       "manualLockActive": false
     },
-    "mext-chukyo4": {
-      "lastAttempt": "2026-12-05 00:55:08",
-      "result": "partial",
-      "resultReason": "開催日のみ検出（資料0件: 令和8年11月24日）",
-      "extractionMethod": "rule",
-      "materialsCount": 0,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
     "mext-chuo_kyoiku": {
       "lastAttempt": "2026-11-30 02:23:28",
       "result": "success",
@@ -20504,17 +20001,6 @@
       "consecutiveFailures": 0,
       "manualLockActive": true
     },
-    "mext-gijyutu1": {
-      "lastAttempt": "2026-12-05 00:55:30",
-      "result": "partial",
-      "resultReason": "開催日のみ検出（資料0件: 令和8年11月25日）",
-      "extractionMethod": "rule",
-      "materialsCount": 0,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
     "mext-gijyutu2": {
       "lastAttempt": "2026-12-05 00:55:41",
       "result": "success",
@@ -20522,17 +20008,6 @@
       "extractionMethod": "rule",
       "materialsCount": 9,
       "datesCount": 3,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "mext-gijyutu31": {
-      "lastAttempt": "2026-12-05 22:35:50",
-      "result": "partial",
-      "resultReason": "開催日のみ検出（資料0件: 令和8年12月2日）",
-      "extractionMethod": "rule",
-      "materialsCount": 0,
-      "datesCount": 2,
       "failureReason": "",
       "consecutiveFailures": 0,
       "manualLockActive": false
@@ -20577,39 +20052,6 @@
       "extractionMethod": "rule",
       "materialsCount": 68,
       "datesCount": 5,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "mext-shinkou": {
-      "lastAttempt": "2026-11-30 02:23:24",
-      "result": "partial",
-      "resultReason": "開催日のみ検出（資料0件: 令和8年11月26日）",
-      "extractionMethod": "rule",
-      "materialsCount": 0,
-      "datesCount": 3,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "mext-shotou": {
-      "lastAttempt": "2026-12-05 00:56:55",
-      "result": "partial",
-      "resultReason": "開催日のみ検出（資料0件: 令和8年11月26日）",
-      "extractionMethod": "rule",
-      "materialsCount": 0,
-      "datesCount": 1,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "mext-shougai": {
-      "lastAttempt": "2026-11-30 02:23:23",
-      "result": "partial",
-      "resultReason": "開催日のみ検出（資料0件: 令和8年12月4日）",
-      "extractionMethod": "rule",
-      "materialsCount": 0,
-      "datesCount": 2,
       "failureReason": "",
       "consecutiveFailures": 0,
       "manualLockActive": false
@@ -27115,17 +26557,6 @@
       "consecutiveFailures": 0,
       "manualLockActive": false
     },
-    "mod-admm_plus_13": {
-      "lastAttempt": "2026-12-05 00:52:35",
-      "result": "success",
-      "resultReason": "PDF配付資料 2 件・開催日 2 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 2,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
     "mod-bousan_gijutsu": {
       "lastAttempt": "2026-12-05 22:41:31",
       "result": "success",
@@ -27885,17 +27316,6 @@
       "consecutiveFailures": 0,
       "manualLockActive": true
     },
-    "mof-meeting_of_jgbi": {
-      "lastAttempt": "2026-12-04 10:31:29",
-      "result": "partial",
-      "resultReason": "開催日のみ検出（資料0件: 令和8年11月2日）",
-      "extractionMethod": "rule",
-      "materialsCount": 0,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
     "mof-seisaku_hyouka": {
       "lastAttempt": "2026-12-05 00:57:42",
       "result": "success",
@@ -28534,28 +27954,6 @@
       "consecutiveFailures": 0,
       "manualLockActive": false
     },
-    "npa-3014": {
-      "lastAttempt": "2026-12-05 00:48:59",
-      "result": "partial",
-      "resultReason": "開催日未取得（資料のみ検出）",
-      "extractionMethod": "rule",
-      "materialsCount": 3,
-      "datesCount": 0,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "npa-release": {
-      "lastAttempt": "2026-12-05 00:49:37",
-      "result": "partial",
-      "resultReason": "開催日未取得（資料のみ検出）",
-      "extractionMethod": "rule",
-      "materialsCount": 1,
-      "datesCount": 0,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
     "npa-seisaku_hyoka_kenkyukai": {
       "lastAttempt": "2026-12-05 00:50:15",
       "result": "success",
@@ -28842,28 +28240,6 @@
       "consecutiveFailures": 0,
       "manualLockActive": true
     },
-    "nta-kansensho": {
-      "lastAttempt": "2026-12-05 00:46:34",
-      "result": "failed",
-      "resultReason": "配付資料・開催日・個別開催回のいずれも検出できませんでした",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "配付資料・開催日・個別開催回のいずれも検出できませんでした",
-      "consecutiveFailures": 3,
-      "manualLockActive": false
-    },
-    "nta-kokuzeicho": {
-      "lastAttempt": "2026-12-05 00:47:39",
-      "result": "partial",
-      "resultReason": "開催日未取得（資料のみ検出）",
-      "extractionMethod": "rule",
-      "materialsCount": 2,
-      "datesCount": 0,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
     "nta-kyodokenkyu": {
       "lastAttempt": "2026-12-05 00:49:06",
       "result": "success",
@@ -28896,17 +28272,6 @@
       "failureReason": "",
       "consecutiveFailures": 0,
       "manualLockActive": true
-    },
-    "nta-oecd": {
-      "lastAttempt": "2026-12-05 00:50:06",
-      "result": "partial",
-      "resultReason": "開催日未取得（資料のみ検出）",
-      "extractionMethod": "rule",
-      "materialsCount": 2,
-      "datesCount": 0,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
     },
     "nta-sake_brand": {
       "lastAttempt": "2026-12-05 22:37:59",
@@ -28985,28 +28350,6 @@
       "consecutiveFailures": 0,
       "manualLockActive": true
     },
-    "nta-shiryo": {
-      "lastAttempt": "2026-12-05 00:51:33",
-      "result": "partial",
-      "resultReason": "開催日未取得（資料のみ検出）",
-      "extractionMethod": "rule",
-      "materialsCount": 3,
-      "datesCount": 0,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "nta-shohi": {
-      "lastAttempt": "2026-12-05 00:51:51",
-      "result": "partial",
-      "resultReason": "開催日のみ検出（資料0件: 令和4年3月4日）",
-      "extractionMethod": "rule",
-      "materialsCount": 0,
-      "datesCount": 1,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
     "nta-sinsabunkakai": {
       "lastAttempt": "2026-12-05 00:52:07",
       "result": "success",
@@ -29028,28 +28371,6 @@
       "failureReason": "",
       "consecutiveFailures": 0,
       "manualLockActive": true
-    },
-    "nta-takokuseki": {
-      "lastAttempt": "2026-12-05 00:52:51",
-      "result": "success",
-      "resultReason": "PDF配付資料 3 件・開催日 1 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 3,
-      "datesCount": 1,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "nta-tenka_kyohi": {
-      "lastAttempt": "2026-12-05 00:53:16",
-      "result": "failed",
-      "resultReason": "配付資料・開催日・個別開催回のいずれも検出できませんでした",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "配付資料・開催日・個別開催回のいずれも検出できませんでした",
-      "consecutiveFailures": 3,
-      "manualLockActive": false
     },
     "nta-tochihyoka_fukuoka": {
       "lastAttempt": "2026-12-05 00:53:45",
@@ -29337,17 +28658,6 @@
       "consecutiveFailures": 0,
       "manualLockActive": false
     },
-    "smea-043haifu": {
-      "lastAttempt": "2026-12-05 00:46:34",
-      "result": "success",
-      "resultReason": "PDF配付資料 4 件・開催日 2 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 4,
-      "datesCount": 2,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
     "smea-1306": {
       "lastAttempt": "2026-12-05 00:47:43",
       "result": "success",
@@ -29367,7 +28677,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "smea-1308": {
@@ -29378,7 +28688,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "smea-1310": {
@@ -29389,7 +28699,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "smea-1311": {
@@ -29400,7 +28710,7 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
     },
     "smea-1393": {
@@ -29444,41 +28754,8 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 11,
-      "manualLockActive": true
-    },
-    "smea-180111syokoutyukinarikata": {
-      "lastAttempt": "2026-12-05 00:50:56",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 2,
-      "manualLockActive": false
-    },
-    "smea-jinzai_platform_guideline": {
-      "lastAttempt": "2026-12-05 00:51:33",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
       "consecutiveFailures": 1,
-      "manualLockActive": false
-    },
-    "smea-keiei_bansou": {
-      "lastAttempt": "2026-12-05 00:51:54",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 3,
-      "manualLockActive": false
+      "manualLockActive": true
     },
     "smea-keiei_shien_bunkakai": {
       "lastAttempt": "2026-12-05 00:52:08",
@@ -29488,30 +28765,8 @@
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 18,
+      "consecutiveFailures": 1,
       "manualLockActive": true
-    },
-    "smea-local_zebra": {
-      "lastAttempt": "2026-12-05 00:52:32",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 3,
-      "manualLockActive": false
-    },
-    "smea-ma_shijou": {
-      "lastAttempt": "2026-12-05 00:52:52",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 3,
-      "manualLockActive": false
     },
     "smea-ma_shokei": {
       "lastAttempt": "2026-11-30 02:24:07",
@@ -29522,105 +28777,6 @@
       "datesCount": 2,
       "failureReason": "",
       "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "smea-oldindex2": {
-      "lastAttempt": "2026-12-05 00:53:20",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 3,
-      "manualLockActive": false
-    },
-    "smea-r7_001": {
-      "lastAttempt": "2026-12-05 00:53:49",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 3,
-      "manualLockActive": false
-    },
-    "smea-r8_004": {
-      "lastAttempt": "2026-12-04 10:32:32",
-      "result": "success",
-      "resultReason": "PDF配付資料 6 件・開催日 1 件を正常取得",
-      "extractionMethod": "rule",
-      "materialsCount": 6,
-      "datesCount": 1,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
-    "smea-saisei_ma": {
-      "lastAttempt": "2026-12-05 00:54:07",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 3,
-      "manualLockActive": false
-    },
-    "smea-shikin_junkan": {
-      "lastAttempt": "2026-12-05 00:54:54",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 3,
-      "manualLockActive": false
-    },
-    "smea-shinzoku": {
-      "lastAttempt": "2026-12-05 00:55:10",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 3,
-      "manualLockActive": false
-    },
-    "smea-shokibo_jinzai_management": {
-      "lastAttempt": "2026-12-05 00:55:21",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 2,
-      "manualLockActive": false
-    },
-    "smea-sougyou_dojou": {
-      "lastAttempt": "2026-12-05 00:55:33",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 3,
-      "manualLockActive": false
-    },
-    "smea-syokoutyukin_kaikaku": {
-      "lastAttempt": "2026-12-05 00:55:43",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 3,
       "manualLockActive": false
     }
   },
@@ -29816,6 +28972,87 @@
       "reason": "親組織一覧ポータルのため除外（個別部会等へ分離・整理）"
     },
     {
+      "id": "aca-3018",
+      "name": "障害者文化芸術活動推進有識者会議",
+      "ministry": "ACA",
+      "category": "PANEL",
+      "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94441901.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "aca-3019",
+      "name": "における世界文化遺産の推薦候補に係る文化審議会",
+      "ministry": "ACA",
+      "category": "COUNCIL",
+      "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94432601.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "aca-3020",
+      "name": "文化審議会 第3期文化施設部会 劇場・音楽堂等ワーキンググループ",
+      "ministry": "ACA",
+      "category": "SECTION",
+      "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94425001.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "aca-3021",
+      "name": "飛鳥・藤原の宮都」に係る世界遺産委員会",
+      "ministry": "ACA",
+      "category": "COMMITTEE",
+      "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94413401.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "aca-3022",
+      "name": "文化審議会第6期文化経済部会建築文化ワーキンググループ",
+      "ministry": "ACA",
+      "category": "SECTION",
+      "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94410601.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "aca-3023",
+      "name": "活字文化グローバル展開協議会",
+      "ministry": "ACA",
+      "category": "STUDY",
+      "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94396601.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "aca-3024",
+      "name": "古墳壁画の保存活用に関する検討会",
+      "ministry": "ACA",
+      "category": "STUDY",
+      "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94394301.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "aca-3025",
+      "name": "文化遺産国際協力コンソーシアム研究会",
+      "ministry": "ACA",
+      "category": "STUDY",
+      "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94384801.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "aca-3026",
+      "name": "文化審議会 第2期文化施設部会 劇場・音楽堂等ワーキンググループ",
+      "ministry": "ACA",
+      "category": "SECTION",
+      "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94328801.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
       "id": "aca-chosakuken_bunkakai_dup",
       "name": "著作権分科会",
       "ministry": "ACA",
@@ -29823,6 +29060,15 @@
       "officialUrl": "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/",
       "rejectedAt": "2026-09-12",
       "reason": "既存会議体（著作権分科会）と重複のため却下"
+    },
+    {
+      "id": "aca-hodohappyo",
+      "name": "博物館ワーキンググループ",
+      "ministry": "ACA",
+      "category": "WORKING_GROUP",
+      "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94455801.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
     },
     {
       "id": "aca-kokugo_bunkakai_dup",
@@ -29985,6 +29231,15 @@
       "officialUrl": "https://www.meti.go.jp/shingikai/energy_environment/",
       "rejectedAt": "2026-10-11",
       "reason": "共通インデックス・ポータル（各種研究会・検討会一覧）のため却下"
+    },
+    {
+      "id": "anre-suisokakuryokaigi_2026",
+      "name": "水素の国際会議",
+      "ministry": "ANRE",
+      "category": "COUNCIL",
+      "officialUrl": "https://www.enecho.meti.go.jp/about/special/johoteikyo/suisokakuryokaigi_2026.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
     },
     {
       "id": "caa-1797",
@@ -30419,6 +29674,15 @@
       "reason": "規制改革推進会議デジタル・AI WGの単一アジェンダURLのため本体組織（cao-kisei_digital_ai_wg）へ統合"
     },
     {
+      "id": "cao-3034",
+      "name": "内閣官房の各種本部・会議等の活動情報はこちら",
+      "ministry": "CAO",
+      "category": "HQ",
+      "officialUrl": "https://www.cas.go.jp/jp/seisakukaigi/index.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
       "id": "cao-cstp_bridge_wg",
       "name": "総合科学技術・イノベーション会議 BRIDGEワーキンググループ",
       "ministry": "CAO",
@@ -30426,6 +29690,51 @@
       "officialUrl": "https://www8.cao.go.jp/cstp/bridge/index.html",
       "rejectedAt": "2026-09-18",
       "reason": "AI判定: 配付資料ページが存在せず、開催案内ページのみのため却下"
+    },
+    {
+      "id": "cao-houkoku",
+      "name": "PFI推進委員会報告",
+      "ministry": "CAO",
+      "category": "COMMITTEE",
+      "officialUrl": "https://www8.cao.go.jp/pfi/iinkai/houkoku/houkoku.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "cao-iinkai",
+      "name": "消費者委員会本会議(2026年11月10日",
+      "ministry": "CAO",
+      "category": "COMMITTEE",
+      "officialUrl": "https://www.cao.go.jp/consumer/iinkai/2026/502/shiryou/index.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "cao-iinkai_index_archive",
+      "name": "委員会・部会の開催実績（アーカイブ）",
+      "ministry": "CAO",
+      "category": "SECTION",
+      "officialUrl": "https://www8.cao.go.jp/pfi/iinkai/iinkai_index_archive.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "cao-iinkai_list",
+      "name": "PFI推進委員会",
+      "ministry": "CAO",
+      "category": "COMMITTEE",
+      "officialUrl": "https://www8.cao.go.jp/pfi/iinkai/kaisai/iinkai/iinkai_list.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "cao-meeting",
+      "name": "令和元年10月以前の規制改革に関する会議等",
+      "ministry": "CAO",
+      "category": "COUNCIL",
+      "officialUrl": "https://www8.cao.go.jp/kisei-kaikaku/kisei/archive/meeting.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
     },
     {
       "id": "cas-1888",
@@ -30581,6 +29890,24 @@
       "reason": "Admin rejected council"
     },
     {
+      "id": "cfa-3013",
+      "name": "乳幼児の健康診査等のあり方に関する検討会",
+      "ministry": "CFA",
+      "category": "STUDY",
+      "officialUrl": "https://www.cfa.go.jp/press/b39826d5-5a3d-40da-bb6a-ff1d6bcbd021",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "cfa-3036",
+      "name": "青少年インターネット環境の整備等に関する検討会及び青少年インターネット環境整備法の在り方等に関する検討ワーキンググループ",
+      "ministry": "CFA",
+      "category": "WORKING_GROUP",
+      "officialUrl": "https://www.cfa.go.jp/press/506dc71d-9673-4ec6-bbeb-a219fd24396a",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
       "id": "cfa-380",
       "name": "会議等",
       "ministry": "CFA",
@@ -30597,6 +29924,15 @@
       "officialUrl": "https://www.cfa.go.jp/councils/meetings",
       "rejectedAt": "2026-10-25",
       "reason": "こども家庭庁 審議会・検討会・研究会等一覧ポータル（個別会議体ではないため除外）"
+    },
+    {
+      "id": "digital-3035",
+      "name": "AI・デジタル改革推進専門調査会を開催しました 会議",
+      "ministry": "DIGITAL",
+      "category": "EXPERT_COMMITTEE",
+      "officialUrl": "https://www.digital.go.jp/councils/ai-digital-expert/593ce00b-e109-4394-b879-79f42bc8e8c3",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
     },
     {
       "id": "digital-383",
@@ -31643,6 +30979,42 @@
       "reason": "科学技術・学術審議会先端研究開発基盤強化委員会（第6回）の開催案内URLのため非審議会として除外"
     },
     {
+      "id": "mext-3015",
+      "name": "統計業務の質の向上に向けた専門家会議",
+      "ministry": "MEXT",
+      "category": "COUNCIL",
+      "officialUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/kaisai/mext_00003.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "mext-3016",
+      "name": "航空科学技術委員会",
+      "ministry": "MEXT",
+      "category": "COMMITTEE",
+      "officialUrl": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu2/kaisai/1421984_00002.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "mext-3037",
+      "name": "学校給食衛生管理基準」の在り方に関する有識者会議",
+      "ministry": "MEXT",
+      "category": "PANEL",
+      "officialUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/205/kaisai/mext_00014.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "mext-3038",
+      "name": "通信教育の適正な実施・運営の確保のための基本的な指針等に関する検討会",
+      "ministry": "MEXT",
+      "category": "STUDY",
+      "officialUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/211/kaisai/mext_00003.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
       "id": "mext-718",
       "name": "スポーツ審議会(スポーツ庁HPへ)",
       "ministry": "MEXT",
@@ -31695,6 +31067,69 @@
       "officialUrl": "https://warp.ndl.go.jp/web/20190611000000/www.mext.go.jp/b_menu/shingi/chousa/bunka/index.htm",
       "rejectedAt": "2026-08-25",
       "reason": "AI判定: 国立国会図書館WARPアーカイブ（過去保管データ）のため却下"
+    },
+    {
+      "id": "mext-chukyo4",
+      "name": "大学院部会",
+      "ministry": "MEXT",
+      "category": "SECTION",
+      "officialUrl": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo4/kaisai/1421019_00035.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "mext-gijyutu1",
+      "name": "生命科学・医学系研究等における個人情報の取扱い等に関する合同会議第2タスクフォース",
+      "ministry": "MEXT",
+      "category": "TASKFORCE",
+      "officialUrl": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu1/028/kaisai/1411424_00002.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "mext-gijyutu31",
+      "name": "産業競争力・研究力中核大学群に関するワーキンググループ",
+      "ministry": "MEXT",
+      "category": "WORKING_GROUP",
+      "officialUrl": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu31/001/kaisai/230125_00004.htm",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "mext-shinkou",
+      "name": "HPCI計画推進委員会",
+      "ministry": "MEXT",
+      "category": "COMMITTEE",
+      "officialUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shinkou/kaisai/1420803_00037.htm",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "mext-shotou",
+      "name": "全国的な学力調査に関する専門家会議",
+      "ministry": "MEXT",
+      "category": "COUNCIL",
+      "officialUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/200/kaisai/mext_00007.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "mext-shougai",
+      "name": "コミュニティ・スクールの今後の在り方等に関する検討会",
+      "ministry": "MEXT",
+      "category": "STUDY",
+      "officialUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/054/kaisai/mext_00001.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "mext-uchuu",
+      "name": "宇宙開発委員会（2012年（平成24年）7月12日廃止）の一覧を見る",
+      "ministry": "MEXT",
+      "category": "COMMITTEE",
+      "officialUrl": "http://warp.ndl.go.jp/info:ndljp/pid/11293659/www.mext.go.jp/b_menu/shingi/uchuu/index.htm",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
     },
     {
       "id": "mhlw-2625",
@@ -32597,6 +32032,15 @@
       "reason": "単発報道発表・開催案内URLのため会議体マスターとして不適当 (Drop 107)"
     },
     {
+      "id": "mod-admm_plus_13",
+      "name": "拡大ASEAN国防相会議",
+      "ministry": "MOD",
+      "category": "COUNCIL",
+      "officialUrl": "https://www.mod.go.jp/j/approach/exchange/dialogue/j-asean/admm_plus_13.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
       "id": "moe-2962",
       "name": "水道における微生物問題検討会",
       "ministry": "MOE",
@@ -32748,6 +32192,15 @@
       "officialUrl": "",
       "rejectedAt": "",
       "reason": "Dead link 404 and duplicate of mof-customs_disatisfaction_review"
+    },
+    {
+      "id": "mof-meeting_of_jgbi",
+      "name": "国債 国債投資家懇談会",
+      "ministry": "MOF",
+      "category": "ROUNDTABLE",
+      "officialUrl": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/press_release/261102.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
     },
     {
       "id": "mofa-shingikai_index",
@@ -32910,6 +32363,24 @@
       "officialUrl": "https://www.moj.go.jp/sonota_index.html",
       "rejectedAt": "2026-10-11",
       "reason": "共通インデックス・ポータル（その他会議）のため却下"
+    },
+    {
+      "id": "npa-3014",
+      "name": "令和8年熊本地震の被害者の権利利益の満了日の延長措置を指定する国家公安委員会",
+      "ministry": "NPA",
+      "category": "COMMITTEE",
+      "officialUrl": "https://www.npa.go.jp/news/release/2026/20260807001.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "npa-release",
+      "name": "運転技能検査の見直しに関する有識者検討会",
+      "ministry": "NPA",
+      "category": "STUDY",
+      "officialUrl": "https://www.npa.go.jp/news/release/2026/20260901001.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
     },
     {
       "id": "nta-1219",
@@ -33506,6 +32977,69 @@
       "reason": "ディスカバリー精査: ポータル一覧・特定開催回・報告書・アンカー重複のため却下"
     },
     {
+      "id": "nta-kansensho",
+      "name": "OECD租税委員会のプレスリリース",
+      "ministry": "NTA",
+      "category": "COMMITTEE",
+      "officialUrl": "https://www.nta.go.jp/taxes/shiraberu/kokusai/oecd/kansensho/index.htm",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "nta-kokuzeicho",
+      "name": "飲料配送研究会",
+      "ministry": "NTA",
+      "category": "STUDY",
+      "officialUrl": "https://www.nta.go.jp/information/release/kokuzeicho/2019/0019007-062/index.htm",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "nta-oecd",
+      "name": "OECD租税委員会",
+      "ministry": "NTA",
+      "category": "COMMITTEE",
+      "officialUrl": "https://www.nta.go.jp/taxes/shiraberu/kokusai/oecd/tp/2022.htm",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "nta-shiryo",
+      "name": "国税庁保有行政記録情報の整備に関する技術検証ワーキンググループ",
+      "ministry": "NTA",
+      "category": "WORKING_GROUP",
+      "officialUrl": "https://www.nta.go.jp/about/council/seibi/20220324/shiryo.htm",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "nta-shohi",
+      "name": "道路交通法の規定に基づき都道府県公安委員会",
+      "ministry": "NTA",
+      "category": "COMMITTEE",
+      "officialUrl": "https://www.nta.go.jp/law/bunshokaito/shohi/220309/index.htm",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "nta-takokuseki",
+      "name": "OECD租税委員会による『Country-by-Country Reporting XML Schema",
+      "ministry": "NTA",
+      "category": "COMMITTEE",
+      "officialUrl": "https://www.nta.go.jp/taxes/shiraberu/kokusai/takokuseki/002.htm",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "nta-tenka_kyohi",
+      "name": "公正取引委員会",
+      "ministry": "NTA",
+      "category": "COMMITTEE",
+      "officialUrl": "https://www.nta.go.jp/information/other/data/h30/tenka_kyohi/index.htm",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
       "id": "ppc-1267",
       "name": "個人情報保護政策懇談会",
       "ministry": "PPC",
@@ -33812,6 +33346,15 @@
       "reason": "第1回検討会の開催案内報道発表URLのため非審議会として除外"
     },
     {
+      "id": "smea-043haifu",
+      "name": "中小企業政策審議会中小企業経営支援分科会(書面審議",
+      "ministry": "SMEA",
+      "category": "SUBCOMMITTEE",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/shingikai/shienbunkakai/043/043haifu.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
       "id": "smea-160921jigyousyoukei",
       "name": "平成28年",
       "ministry": "SMEA",
@@ -33837,6 +33380,15 @@
       "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/smartsme/170606smartsme.html",
       "rejectedAt": "2026/12/06",
       "reason": "元号年単体の非会議体見出し誤抽出 (Drop 157)"
+    },
+    {
+      "id": "smea-180111syokoutyukinarikata",
+      "name": "商工中金の在り方検討会",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/syokoutyukinarikata/180111syokoutyukinarikata.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
     },
     {
       "id": "smea-180620smartsme",
@@ -34433,6 +33985,78 @@
       "reason": "単発開催回URLまたは案内ポータルのため除外"
     },
     {
+      "id": "smea-jinzai_platform_guideline",
+      "name": "中小企業・小規模事業者における人材活躍の好循環創出プラットフォーム(仮称)構築及び人材活用ガイドライン改訂支援事業実務検討会",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/jinzai_platform_guideline/001.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "smea-keiei_bansou",
+      "name": "経営力再構築伴走支援推進協議会",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/keiei_bansou/004.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "smea-local_zebra",
+      "name": "ローカル・ゼブラ・エコシステムの構築に向けた社会的インパクト評価の活用実践に関する研究会",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/local_zebra/002/002.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "smea-ma_shijou",
+      "name": "中小M&A市場の改革に向けた検討会",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/ma_shijou/004.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "smea-oldindex2",
+      "name": "2021年8月31日開催分)中小企業政策審議会",
+      "ministry": "SMEA",
+      "category": "COUNCIL",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/shingikai/oldindex2.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "smea-r7_001",
+      "name": "中小企業の成長経営の実現に向けた研究会",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/seichoken/r7_001/001.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "smea-r8_004",
+      "name": "企業取引研究会(令和8年度",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/kigyo_torihiki/r8_005/005.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "smea-saisei_ma",
+      "name": "中小企業における再生M&A促進に向けた検討会",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/saisei_ma/003.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
       "id": "smea-seichoken",
       "name": "令和5年",
       "ministry": "SMEA",
@@ -34440,6 +34064,51 @@
       "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/seichoken/005.html",
       "rejectedAt": "2026/12/06",
       "reason": "元号年単体の非会議体見出し誤抽出 (Drop 157)"
+    },
+    {
+      "id": "smea-shikin_junkan",
+      "name": "地域の資金循環検討会",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/shikin_junkan/001.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "smea-shinzoku",
+      "name": "中小企業の親族内承継に関する検討会",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/shinzoku/006.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "smea-shokibo_jinzai_management",
+      "name": "令和8年3月19日開催 中小企業・小規模事業者の人材マネジメントに関する研究会 配布資料",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/shokibo_jinzai_management/260319/260319.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "smea-sougyou_dojou",
+      "name": "創業の良質な「土壌」づくりに関する検討会",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/sougyou_dojou/001.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
+    },
+    {
+      "id": "smea-syokoutyukin_kaikaku",
+      "name": "商工中金改革の状況検討会",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/syokoutyukin_kaikaku/004.html",
+      "rejectedAt": "2026/12/06 11:32",
+      "reason": "10-day crawl review noise/press/subpage cleanup"
     }
   ],
   "initialAlertKeywords": [
@@ -114325,52 +113994,8 @@
     ]
   },
   "councilCrawlMeta": {
-    "aca-3018": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "aca-3019": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "aca-3020": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "aca-3021": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "aca-3022": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "aca-3023": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "aca-3024": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "aca-3025": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "aca-3026": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "aca-hodohappyo": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
     "anre-gx_promotion_act": {
       "discoveredAt": "2026/11/29 22:21",
-      "discoverySource": "rule"
-    },
-    "anre-suisokakuryokaigi_2026": {
-      "discoveredAt": "2026/11/28 01:15",
       "discoverySource": "rule"
     },
     "atla-boueisangyou_kentoukai": {
@@ -114389,30 +114014,6 @@
       "discoveredAt": "2026/10/24 17:12",
       "discoverySource": "rule"
     },
-    "cao-3034": {
-      "discoveredAt": "2026/11/29 22:21",
-      "discoverySource": "rule"
-    },
-    "cao-houkoku": {
-      "discoveredAt": "2026/11/29 22:21",
-      "discoverySource": "rule"
-    },
-    "cao-iinkai": {
-      "discoveredAt": "2026/11/29 22:21",
-      "discoverySource": "rule"
-    },
-    "cao-iinkai_index_archive": {
-      "discoveredAt": "2026/11/29 22:21",
-      "discoverySource": "rule"
-    },
-    "cao-iinkai_list": {
-      "discoveredAt": "2026/11/29 22:21",
-      "discoverySource": "rule"
-    },
-    "cao-meeting": {
-      "discoveredAt": "2026/11/29 22:21",
-      "discoverySource": "rule"
-    },
     "cao-sanyokai": {
       "discoveredAt": "2026/11/29 22:21",
       "discoverySource": "rule"
@@ -114429,23 +114030,11 @@
       "discoveredAt": "2026/11/29 22:21",
       "discoverySource": "rule"
     },
-    "cfa-3013": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "cfa-3036": {
-      "discoveredAt": "2026/12/05 00:45",
-      "discoverySource": "rule"
-    },
     "cfa-cdr_seidonoarikata": {
       "discoveredAt": "2026/11/28 01:15",
       "discoverySource": "rule"
     },
     "cfa-internet_kaigi": {
-      "discoveredAt": "2026/12/05 00:45",
-      "discoverySource": "rule"
-    },
-    "digital-3035": {
       "discoveredAt": "2026/12/05 00:45",
       "discoverySource": "rule"
     },
@@ -114477,44 +114066,16 @@
       "discoveredAt": "2026/11/28 01:15",
       "discoverySource": "rule"
     },
-    "mext-3015": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "mext-3016": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
     "mext-3017": {
       "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "mext-3037": {
-      "discoveredAt": "2026/12/05 00:45",
-      "discoverySource": "rule"
-    },
-    "mext-3038": {
-      "discoveredAt": "2026/12/05 00:45",
       "discoverySource": "rule"
     },
     "mext-chukyo3": {
       "discoveredAt": "2026/12/05 00:45",
       "discoverySource": "rule"
     },
-    "mext-chukyo4": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "mext-gijyutu1": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
     "mext-gijyutu2": {
       "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "mext-gijyutu31": {
-      "discoveredAt": "2026/12/05 00:45",
       "discoverySource": "rule"
     },
     "mext-jishin": {
@@ -114525,24 +114086,8 @@
       "discoveredAt": "2026/11/29 22:21",
       "discoverySource": "rule"
     },
-    "mext-shinkou": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "mext-shotou": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "mext-shougai": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
     "mext-tosho": {
       "discoveredAt": "2026/11/29 22:21",
-      "discoverySource": "rule"
-    },
-    "mext-uchuu": {
-      "discoveredAt": "2026/12/02 13:23",
       "discoverySource": "rule"
     },
     "mhlw-2854": {
@@ -114729,10 +114274,6 @@
       "discoveredAt": "2026/11/29 22:21",
       "discoverySource": "rule"
     },
-    "mod-admm_plus_13": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
     "moe-2961": {
       "discoveredAt": "2026/10/24 17:12",
       "discoverySource": "rule"
@@ -114747,10 +114288,6 @@
     },
     "mof-2907": {
       "discoveredAt": "2026/10/24 17:12",
-      "discoverySource": "rule"
-    },
-    "mof-meeting_of_jgbi": {
-      "discoveredAt": "2026/11/28 01:15",
       "discoverySource": "rule"
     },
     "moj-2978": {
@@ -114781,14 +114318,6 @@
       "discoveredAt": "2026/11/29 22:21",
       "discoverySource": "rule"
     },
-    "npa-3014": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "npa-release": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
     "nra-tyousa_kaisai": {
       "discoveredAt": "2026/11/28 01:15",
       "discoverySource": "rule"
@@ -114809,14 +114338,6 @@
       "discoveredAt": "2026/11/27 08:25",
       "discoverySource": "manual"
     },
-    "nta-kansensho": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "nta-kokuzeicho": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
     "nta-kyodokenkyu": {
       "discoveredAt": "2026/11/27 08:25",
       "discoverySource": "manual"
@@ -114828,10 +114349,6 @@
     "nta-nai_hyoka": {
       "discoveredAt": "2026/11/27 08:25",
       "discoverySource": "manual"
-    },
-    "nta-oecd": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
     },
     "nta-sake_brand": {
       "discoveredAt": "2026/11/27 08:25",
@@ -114861,14 +114378,6 @@
       "discoveredAt": "2026/11/27 08:25",
       "discoverySource": "manual"
     },
-    "nta-shiryo": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "nta-shohi": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
     "nta-sinsabunkakai": {
       "discoveredAt": "2026/11/27 08:25",
       "discoverySource": "manual"
@@ -114876,14 +114385,6 @@
     "nta-statistics": {
       "discoveredAt": "2026/11/27 08:25",
       "discoverySource": "manual"
-    },
-    "nta-takokuseki": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "nta-tenka_kyohi": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
     },
     "nta-tochihyoka_fukuoka": {
       "discoveredAt": "2026/11/27 08:25",
@@ -114941,67 +114442,7 @@
       "discoveredAt": "2026/11/28 01:15",
       "discoverySource": "rule"
     },
-    "smea-043haifu": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "smea-180111syokoutyukinarikata": {
-      "discoveredAt": "2026/11/29 22:21",
-      "discoverySource": "rule"
-    },
-    "smea-jinzai_platform_guideline": {
-      "discoveredAt": "2026/12/04 22:53",
-      "discoverySource": "rule"
-    },
-    "smea-keiei_bansou": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "smea-local_zebra": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "smea-ma_shijou": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
     "smea-ma_shokei": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "smea-oldindex2": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "smea-r7_001": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "smea-r8_004": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "smea-saisei_ma": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "smea-shikin_junkan": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "smea-shinzoku": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "smea-shokibo_jinzai_management": {
-      "discoveredAt": "2026/11/29 22:21",
-      "discoverySource": "rule"
-    },
-    "smea-sougyou_dojou": {
-      "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "smea-syokoutyukin_kaikaku": {
       "discoveredAt": "2026/11/28 01:15",
       "discoverySource": "rule"
     }
@@ -118863,9 +118304,6 @@
       "discoveredAt": "2026/11/18 20:49",
       "lastUpdatedFromCrawl": "2026/11/28 01:52"
     },
-    "cas-titeki_contentindustry_tf-20261202-003": {
-      "discoveredAt": "2026/12/05 01:20"
-    },
     "cas-titeki_digitalarchive_renkei-20150904-001": {
       "lastUpdatedFromCrawl": "2026/11/07 08:12"
     },
@@ -118996,29 +118434,8 @@
     "digital-387-20220629-011": {
       "discoveredAt": "2026/11/29 22:28"
     },
-    "digital-387-20230606-s15": {
-      "discoveredAt": "2026/11/29 22:28"
-    },
     "digital-388-20220419-s03": {
       "discoveredAt": "2026/09/19 11:49"
-    },
-    "digital-388-20230606-s04": {
-      "discoveredAt": "2026/11/29 22:28"
-    },
-    "digital-392-20260324-s07": {
-      "discoveredAt": "2026/11/29 22:29"
-    },
-    "digital-392-20260618-s05": {
-      "discoveredAt": "2026/11/29 22:29"
-    },
-    "digital-393-20240619-s07": {
-      "discoveredAt": "2026/11/28 01:18"
-    },
-    "digital-393-20241018-s09": {
-      "discoveredAt": "2026/11/28 01:18"
-    },
-    "digital-393-20260618-s05": {
-      "discoveredAt": "2026/11/28 01:18"
     },
     "digital-394-20220420-008": {
       "discoveredAt": "2026/11/29 22:30"
@@ -119068,27 +118485,6 @@
     "digital-394-20230823-023": {
       "discoveredAt": "2026/11/29 22:30"
     },
-    "digital-394-20240619-s41": {
-      "discoveredAt": "2026/11/29 22:30",
-      "lastUpdatedFromCrawl": "2026/11/29 22:30"
-    },
-    "digital-394-20241018-s43": {
-      "discoveredAt": "2026/11/29 22:30"
-    },
-    "digital-395-20240619-s09": {
-      "discoveredAt": "2026/11/29 22:30",
-      "lastUpdatedFromCrawl": "2026/11/29 22:30"
-    },
-    "digital-395-20241018-s11": {
-      "discoveredAt": "2026/11/29 22:30"
-    },
-    "digital-396-20240619-s09": {
-      "discoveredAt": "2026/11/29 22:30",
-      "lastUpdatedFromCrawl": "2026/11/29 22:30"
-    },
-    "digital-396-20260324-s07": {
-      "discoveredAt": "2026/11/29 22:30"
-    },
     "digital-397-20230720-008": {
       "discoveredAt": "2026/09/19 18:19"
     },
@@ -119103,27 +118499,6 @@
     },
     "digital-400-20251002-010": {
       "discoveredAt": "2026/09/19 18:20"
-    },
-    "digital-403-20230808-s08": {
-      "discoveredAt": "2026/11/29 22:30"
-    },
-    "digital-404-20230206-s09": {
-      "discoveredAt": "2026/11/28 01:21"
-    },
-    "digital-405-20260501-s06": {
-      "discoveredAt": "2026/11/28 01:22"
-    },
-    "digital-406-20260501-s03": {
-      "discoveredAt": "2026/11/28 01:22"
-    },
-    "digital-415-20250114-s13": {
-      "discoveredAt": "2026/11/29 22:31"
-    },
-    "digital-415-20250205-s11": {
-      "discoveredAt": "2026/11/29 22:31"
-    },
-    "digital-415-20251224-s09": {
-      "discoveredAt": "2026/11/29 22:31"
     },
     "digital-417-20250227-s03": {
       "discoveredAt": "2026/09/30 07:41"
@@ -119200,25 +118575,13 @@
     "digital-436-20260311-s06": {
       "discoveredAt": "2026/09/30 07:45"
     },
-    "digital-440-20260224-s03": {
-      "discoveredAt": "2026/11/28 01:27"
-    },
-    "digital-441-20260925-s03": {
-      "discoveredAt": "2026/11/28 01:27"
-    },
     "digital-atena_kanri_wt-20230112-003": {
       "discoveredAt": "2026/09/23 20:12"
-    },
-    "digital-atena_kanri_wt-20260323-s04": {
-      "discoveredAt": "2026/11/29 22:32"
     },
     "digital-datalinkage_wt-20221213-002": {
       "discoveredAt": "2026/09/23 20:12"
     },
     "digital-datalinkage_wt-20221220-003": {
-      "discoveredAt": "2026/11/29 22:32"
-    },
-    "digital-datalinkage_wt-20260323-s05": {
       "discoveredAt": "2026/11/29 22:32"
     },
     "digital-honnin_kakunin_guideline-20231222-001": {
@@ -119252,15 +118615,6 @@
     "digital-jinzai_ikusei-20261117-003": {
       "discoveredAt": "2026/11/17 03:20"
     },
-    "digital-kikan_system_touitsu-20260323-s07": {
-      "discoveredAt": "2026/11/28 01:29"
-    },
-    "digital-kyoutsuu_kinou_gijutsu-20260323-s04": {
-      "discoveredAt": "2026/11/29 22:32"
-    },
-    "digital-kyoutsuu_kinou_kadai-20260323-s05": {
-      "discoveredAt": "2026/11/28 01:29"
-    },
     "digital-local_governments_standardization_issues-20261111-001": {
       "discoveredAt": "2026/11/29 22:26",
       "lastUpdatedFromCrawl": "2026/12/05 00:58"
@@ -119279,9 +118633,6 @@
     },
     "digital-seido_kaikaku-20240322-004": {
       "discoveredAt": "2026/09/05 08:19"
-    },
-    "digital-shinsei_kanri_wt-20260323-s04": {
-      "discoveredAt": "2026/11/29 22:32"
     },
     "fdma-bousai_app_renkei-20200330-s04": {
       "discoveredAt": "2026/09/19 11:49"
@@ -126079,9 +125430,6 @@
     "meti-denryoku_gas_kanshi-20261116-624": {
       "discoveredAt": "2026/11/13 22:54"
     },
-    "meti-denryoku_gas_kanshi-20261202-626": {
-      "discoveredAt": "2026/11/28 01:18"
-    },
     "mext-3017-20261130-078": {
       "discoveredAt": "2026/12/05 00:52"
     },
@@ -126151,15 +125499,6 @@
       "discoveredAt": "2026/11/28 01:26"
     },
     "mext-kaihatu-20240912-067": {
-      "discoveredAt": "2026/11/29 22:25"
-    },
-    "mext-kaihatu-20250127-068": {
-      "discoveredAt": "2026/11/29 22:25"
-    },
-    "mext-kaihatu-20250523-069": {
-      "discoveredAt": "2026/11/29 22:25"
-    },
-    "mext-kaihatu-20260218-070": {
       "discoveredAt": "2026/11/29 22:25"
     },
     "mext-kaihatu-20260703-s01": {
@@ -128827,9 +128166,6 @@
       "discoveredAt": "2026/11/25 03:56",
       "lastUpdatedFromCrawl": "2026/12/01 09:43"
     },
-    "mhlw-2867-20261204-153": {
-      "discoveredAt": "2026/12/01 09:43"
-    },
     "mhlw-2868-20260410-001": {
       "discoveredAt": "2026/10/24 17:55"
     },
@@ -129092,9 +128428,6 @@
     "mhlw-2883-20260929-029": {
       "discoveredAt": "2026/11/03 09:51",
       "lastUpdatedFromCrawl": "2026/11/28 01:30"
-    },
-    "mhlw-2883-20261211-030": {
-      "discoveredAt": "2026/12/04 10:31"
     },
     "mhlw-2884-20240410-131": {
       "discoveredAt": "2026/10/24 17:56"
@@ -129462,9 +128795,6 @@
     },
     "mhlw-2899-20260904-069": {
       "discoveredAt": "2026/10/24 17:54"
-    },
-    "mhlw-2899-20261210-070": {
-      "discoveredAt": "2026/11/26 20:30"
     },
     "mhlw-2900-20120528-001": {
       "discoveredAt": "2026/10/24 17:54"
@@ -129895,9 +129225,6 @@
     },
     "mhlw-3029-20261113-013": {
       "discoveredAt": "2026/11/28 01:32"
-    },
-    "mhlw-3029-20261207-014": {
-      "discoveredAt": "2026/12/02 16:34"
     },
     "mhlw-3030-20260731-001": {
       "discoveredAt": "2026/11/28 01:32"
@@ -135081,9 +134408,6 @@
     "mhlw-928-20261118-010": {
       "discoveredAt": "2026/11/13 23:25"
     },
-    "mhlw-928-20261208-011": {
-      "discoveredAt": "2026/12/02 16:35"
-    },
     "mhlw-929-20140114-002": {
       "discoveredAt": "2026/11/07 08:10"
     },
@@ -135558,9 +134882,6 @@
     "mhlw-936-20261001-094": {
       "discoveredAt": "2026/09/30 08:34"
     },
-    "mhlw-936-20261209-095": {
-      "discoveredAt": "2026/12/02 16:34"
-    },
     "mhlw-937-20230317-192": {
       "discoveredAt": "2026/10/12 09:32"
     },
@@ -135659,9 +134980,6 @@
     },
     "mhlw-937-20260925-227": {
       "discoveredAt": "2026/09/19 18:33"
-    },
-    "mhlw-937-20261204-229": {
-      "discoveredAt": "2026/11/28 01:45"
     },
     "mhlw-938-20260929-212": {
       "discoveredAt": "2026/09/30 08:36"
@@ -138738,9 +138056,6 @@
     "mhlw-ishiwata_higai_shinsa-20261112-039": {
       "discoveredAt": "2026/11/07 07:49"
     },
-    "mhlw-ishiwata_higai_shinsa-20261209-040": {
-      "discoveredAt": "2026/12/02 16:34"
-    },
     "mhlw-iyaku_36865-20231225-001": {
       "discoveredAt": "2026/11/27 03:26"
     },
@@ -138796,9 +138111,6 @@
       "discoveredAt": "2026/11/27 03:26"
     },
     "mhlw-iyaku_36865-20260415-019": {
-      "discoveredAt": "2026/11/27 03:26"
-    },
-    "mhlw-iyaku_36865-20261202-020": {
       "discoveredAt": "2026/11/27 03:26"
     },
     "mhlw-iyakuhin_gyousei_monitoring-20100428-s28": {
@@ -139766,9 +139078,6 @@
       "discoveredAt": "2026/11/21 00:08",
       "lastUpdatedFromCrawl": "2026/12/01 09:42"
     },
-    "mhlw-rousei_roudoujouken-20261209-217": {
-      "discoveredAt": "2026/12/02 16:34"
-    },
     "mhlw-ryouyou_byoushou_bukai-20160601-001": {
       "discoveredAt": "2026/11/07 07:44"
     },
@@ -139940,9 +139249,6 @@
     "mhlw-shakai_hosho_kaigo_hoken-20261126-139": {
       "discoveredAt": "2026/11/21 00:07",
       "lastUpdatedFromCrawl": "2026/11/26 03:20"
-    },
-    "mhlw-shakai_hosho_kaigo_hoken-20261207-140": {
-      "discoveredAt": "2026/12/02 16:34"
     },
     "mhlw-shakai_hosho_kaigo_kyuufu-20220803-s72": {
       "discoveredAt": "2026/09/30 07:54"
@@ -140201,9 +139507,6 @@
     "mhlw-shakai_hosho_seikatsu_hogo-20261117-064": {
       "discoveredAt": "2026/11/13 23:14",
       "lastUpdatedFromCrawl": "2026/11/18 20:30"
-    },
-    "mhlw-shakai_hosho_seikatsu_hogo-20261208-065": {
-      "discoveredAt": "2026/12/02 16:35"
     },
     "mhlw-shakai_hosho_seikatsu_konkyuu-20231227-s32": {
       "discoveredAt": "2026/09/19 18:28"
@@ -140566,9 +139869,6 @@
     },
     "mhlw-tokumei_iryou-20261109-049": {
       "discoveredAt": "2026/11/07 07:42"
-    },
-    "mhlw-tokumei_iryou-20261202-050": {
-      "discoveredAt": "2026/11/26 03:21"
     },
     "mhlw-tokumei_iryou-20261207-051": {
       "discoveredAt": "2026/12/05 01:01"

@@ -9,6 +9,87 @@
     "reason": "親組織一覧ポータルのため除外（個別部会等へ分離・整理）"
   },
   {
+    "id": "aca-3018",
+    "name": "障害者文化芸術活動推進有識者会議",
+    "ministry": "ACA",
+    "category": "PANEL",
+    "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94441901.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "aca-3019",
+    "name": "における世界文化遺産の推薦候補に係る文化審議会",
+    "ministry": "ACA",
+    "category": "COUNCIL",
+    "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94432601.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "aca-3020",
+    "name": "文化審議会 第3期文化施設部会 劇場・音楽堂等ワーキンググループ",
+    "ministry": "ACA",
+    "category": "SECTION",
+    "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94425001.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "aca-3021",
+    "name": "飛鳥・藤原の宮都」に係る世界遺産委員会",
+    "ministry": "ACA",
+    "category": "COMMITTEE",
+    "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94413401.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "aca-3022",
+    "name": "文化審議会第6期文化経済部会建築文化ワーキンググループ",
+    "ministry": "ACA",
+    "category": "SECTION",
+    "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94410601.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "aca-3023",
+    "name": "活字文化グローバル展開協議会",
+    "ministry": "ACA",
+    "category": "STUDY",
+    "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94396601.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "aca-3024",
+    "name": "古墳壁画の保存活用に関する検討会",
+    "ministry": "ACA",
+    "category": "STUDY",
+    "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94394301.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "aca-3025",
+    "name": "文化遺産国際協力コンソーシアム研究会",
+    "ministry": "ACA",
+    "category": "STUDY",
+    "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94384801.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "aca-3026",
+    "name": "文化審議会 第2期文化施設部会 劇場・音楽堂等ワーキンググループ",
+    "ministry": "ACA",
+    "category": "SECTION",
+    "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94328801.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
     "id": "aca-chosakuken_bunkakai_dup",
     "name": "著作権分科会",
     "ministry": "ACA",
@@ -16,6 +97,15 @@
     "officialUrl": "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/",
     "rejectedAt": "2026-09-12",
     "reason": "既存会議体（著作権分科会）と重複のため却下"
+  },
+  {
+    "id": "aca-hodohappyo",
+    "name": "博物館ワーキンググループ",
+    "ministry": "ACA",
+    "category": "WORKING_GROUP",
+    "officialUrl": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94455801.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
   },
   {
     "id": "aca-kokugo_bunkakai_dup",
@@ -178,6 +268,15 @@
     "officialUrl": "https://www.meti.go.jp/shingikai/energy_environment/",
     "rejectedAt": "2026-10-11",
     "reason": "共通インデックス・ポータル（各種研究会・検討会一覧）のため却下"
+  },
+  {
+    "id": "anre-suisokakuryokaigi_2026",
+    "name": "水素の国際会議",
+    "ministry": "ANRE",
+    "category": "COUNCIL",
+    "officialUrl": "https://www.enecho.meti.go.jp/about/special/johoteikyo/suisokakuryokaigi_2026.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
   },
   {
     "id": "caa-1797",
@@ -612,6 +711,15 @@
     "reason": "規制改革推進会議デジタル・AI WGの単一アジェンダURLのため本体組織（cao-kisei_digital_ai_wg）へ統合"
   },
   {
+    "id": "cao-3034",
+    "name": "内閣官房の各種本部・会議等の活動情報はこちら",
+    "ministry": "CAO",
+    "category": "HQ",
+    "officialUrl": "https://www.cas.go.jp/jp/seisakukaigi/index.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
     "id": "cao-cstp_bridge_wg",
     "name": "総合科学技術・イノベーション会議 BRIDGEワーキンググループ",
     "ministry": "CAO",
@@ -619,6 +727,51 @@
     "officialUrl": "https://www8.cao.go.jp/cstp/bridge/index.html",
     "rejectedAt": "2026-09-18",
     "reason": "AI判定: 配付資料ページが存在せず、開催案内ページのみのため却下"
+  },
+  {
+    "id": "cao-houkoku",
+    "name": "PFI推進委員会報告",
+    "ministry": "CAO",
+    "category": "COMMITTEE",
+    "officialUrl": "https://www8.cao.go.jp/pfi/iinkai/houkoku/houkoku.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "cao-iinkai",
+    "name": "消費者委員会本会議(2026年11月10日",
+    "ministry": "CAO",
+    "category": "COMMITTEE",
+    "officialUrl": "https://www.cao.go.jp/consumer/iinkai/2026/502/shiryou/index.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "cao-iinkai_index_archive",
+    "name": "委員会・部会の開催実績（アーカイブ）",
+    "ministry": "CAO",
+    "category": "SECTION",
+    "officialUrl": "https://www8.cao.go.jp/pfi/iinkai/iinkai_index_archive.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "cao-iinkai_list",
+    "name": "PFI推進委員会",
+    "ministry": "CAO",
+    "category": "COMMITTEE",
+    "officialUrl": "https://www8.cao.go.jp/pfi/iinkai/kaisai/iinkai/iinkai_list.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "cao-meeting",
+    "name": "令和元年10月以前の規制改革に関する会議等",
+    "ministry": "CAO",
+    "category": "COUNCIL",
+    "officialUrl": "https://www8.cao.go.jp/kisei-kaikaku/kisei/archive/meeting.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
   },
   {
     "id": "cas-1888",
@@ -774,6 +927,24 @@
     "reason": "Admin rejected council"
   },
   {
+    "id": "cfa-3013",
+    "name": "乳幼児の健康診査等のあり方に関する検討会",
+    "ministry": "CFA",
+    "category": "STUDY",
+    "officialUrl": "https://www.cfa.go.jp/press/b39826d5-5a3d-40da-bb6a-ff1d6bcbd021",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "cfa-3036",
+    "name": "青少年インターネット環境の整備等に関する検討会及び青少年インターネット環境整備法の在り方等に関する検討ワーキンググループ",
+    "ministry": "CFA",
+    "category": "WORKING_GROUP",
+    "officialUrl": "https://www.cfa.go.jp/press/506dc71d-9673-4ec6-bbeb-a219fd24396a",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
     "id": "cfa-380",
     "name": "会議等",
     "ministry": "CFA",
@@ -790,6 +961,15 @@
     "officialUrl": "https://www.cfa.go.jp/councils/meetings",
     "rejectedAt": "2026-10-25",
     "reason": "こども家庭庁 審議会・検討会・研究会等一覧ポータル（個別会議体ではないため除外）"
+  },
+  {
+    "id": "digital-3035",
+    "name": "AI・デジタル改革推進専門調査会を開催しました 会議",
+    "ministry": "DIGITAL",
+    "category": "EXPERT_COMMITTEE",
+    "officialUrl": "https://www.digital.go.jp/councils/ai-digital-expert/593ce00b-e109-4394-b879-79f42bc8e8c3",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
   },
   {
     "id": "digital-383",
@@ -1836,6 +2016,42 @@
     "reason": "科学技術・学術審議会先端研究開発基盤強化委員会（第6回）の開催案内URLのため非審議会として除外"
   },
   {
+    "id": "mext-3015",
+    "name": "統計業務の質の向上に向けた専門家会議",
+    "ministry": "MEXT",
+    "category": "COUNCIL",
+    "officialUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/kaisai/mext_00003.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "mext-3016",
+    "name": "航空科学技術委員会",
+    "ministry": "MEXT",
+    "category": "COMMITTEE",
+    "officialUrl": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu2/kaisai/1421984_00002.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "mext-3037",
+    "name": "学校給食衛生管理基準」の在り方に関する有識者会議",
+    "ministry": "MEXT",
+    "category": "PANEL",
+    "officialUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/205/kaisai/mext_00014.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "mext-3038",
+    "name": "通信教育の適正な実施・運営の確保のための基本的な指針等に関する検討会",
+    "ministry": "MEXT",
+    "category": "STUDY",
+    "officialUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/211/kaisai/mext_00003.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
     "id": "mext-718",
     "name": "スポーツ審議会(スポーツ庁HPへ)",
     "ministry": "MEXT",
@@ -1888,6 +2104,69 @@
     "officialUrl": "https://warp.ndl.go.jp/web/20190611000000/www.mext.go.jp/b_menu/shingi/chousa/bunka/index.htm",
     "rejectedAt": "2026-08-25",
     "reason": "AI判定: 国立国会図書館WARPアーカイブ（過去保管データ）のため却下"
+  },
+  {
+    "id": "mext-chukyo4",
+    "name": "大学院部会",
+    "ministry": "MEXT",
+    "category": "SECTION",
+    "officialUrl": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo4/kaisai/1421019_00035.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "mext-gijyutu1",
+    "name": "生命科学・医学系研究等における個人情報の取扱い等に関する合同会議第2タスクフォース",
+    "ministry": "MEXT",
+    "category": "TASKFORCE",
+    "officialUrl": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu1/028/kaisai/1411424_00002.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "mext-gijyutu31",
+    "name": "産業競争力・研究力中核大学群に関するワーキンググループ",
+    "ministry": "MEXT",
+    "category": "WORKING_GROUP",
+    "officialUrl": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu31/001/kaisai/230125_00004.htm",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "mext-shinkou",
+    "name": "HPCI計画推進委員会",
+    "ministry": "MEXT",
+    "category": "COMMITTEE",
+    "officialUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shinkou/kaisai/1420803_00037.htm",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "mext-shotou",
+    "name": "全国的な学力調査に関する専門家会議",
+    "ministry": "MEXT",
+    "category": "COUNCIL",
+    "officialUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/200/kaisai/mext_00007.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "mext-shougai",
+    "name": "コミュニティ・スクールの今後の在り方等に関する検討会",
+    "ministry": "MEXT",
+    "category": "STUDY",
+    "officialUrl": "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/054/kaisai/mext_00001.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "mext-uchuu",
+    "name": "宇宙開発委員会（2012年（平成24年）7月12日廃止）の一覧を見る",
+    "ministry": "MEXT",
+    "category": "COMMITTEE",
+    "officialUrl": "http://warp.ndl.go.jp/info:ndljp/pid/11293659/www.mext.go.jp/b_menu/shingi/uchuu/index.htm",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
   },
   {
     "id": "mhlw-2625",
@@ -2790,6 +3069,15 @@
     "reason": "単発報道発表・開催案内URLのため会議体マスターとして不適当 (Drop 107)"
   },
   {
+    "id": "mod-admm_plus_13",
+    "name": "拡大ASEAN国防相会議",
+    "ministry": "MOD",
+    "category": "COUNCIL",
+    "officialUrl": "https://www.mod.go.jp/j/approach/exchange/dialogue/j-asean/admm_plus_13.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
     "id": "moe-2962",
     "name": "水道における微生物問題検討会",
     "ministry": "MOE",
@@ -2941,6 +3229,15 @@
     "officialUrl": "",
     "rejectedAt": "",
     "reason": "Dead link 404 and duplicate of mof-customs_disatisfaction_review"
+  },
+  {
+    "id": "mof-meeting_of_jgbi",
+    "name": "国債 国債投資家懇談会",
+    "ministry": "MOF",
+    "category": "ROUNDTABLE",
+    "officialUrl": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/press_release/261102.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
   },
   {
     "id": "mofa-shingikai_index",
@@ -3103,6 +3400,24 @@
     "officialUrl": "https://www.moj.go.jp/sonota_index.html",
     "rejectedAt": "2026-10-11",
     "reason": "共通インデックス・ポータル（その他会議）のため却下"
+  },
+  {
+    "id": "npa-3014",
+    "name": "令和8年熊本地震の被害者の権利利益の満了日の延長措置を指定する国家公安委員会",
+    "ministry": "NPA",
+    "category": "COMMITTEE",
+    "officialUrl": "https://www.npa.go.jp/news/release/2026/20260807001.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "npa-release",
+    "name": "運転技能検査の見直しに関する有識者検討会",
+    "ministry": "NPA",
+    "category": "STUDY",
+    "officialUrl": "https://www.npa.go.jp/news/release/2026/20260901001.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
   },
   {
     "id": "nta-1219",
@@ -3699,6 +4014,69 @@
     "reason": "ディスカバリー精査: ポータル一覧・特定開催回・報告書・アンカー重複のため却下"
   },
   {
+    "id": "nta-kansensho",
+    "name": "OECD租税委員会のプレスリリース",
+    "ministry": "NTA",
+    "category": "COMMITTEE",
+    "officialUrl": "https://www.nta.go.jp/taxes/shiraberu/kokusai/oecd/kansensho/index.htm",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "nta-kokuzeicho",
+    "name": "飲料配送研究会",
+    "ministry": "NTA",
+    "category": "STUDY",
+    "officialUrl": "https://www.nta.go.jp/information/release/kokuzeicho/2019/0019007-062/index.htm",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "nta-oecd",
+    "name": "OECD租税委員会",
+    "ministry": "NTA",
+    "category": "COMMITTEE",
+    "officialUrl": "https://www.nta.go.jp/taxes/shiraberu/kokusai/oecd/tp/2022.htm",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "nta-shiryo",
+    "name": "国税庁保有行政記録情報の整備に関する技術検証ワーキンググループ",
+    "ministry": "NTA",
+    "category": "WORKING_GROUP",
+    "officialUrl": "https://www.nta.go.jp/about/council/seibi/20220324/shiryo.htm",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "nta-shohi",
+    "name": "道路交通法の規定に基づき都道府県公安委員会",
+    "ministry": "NTA",
+    "category": "COMMITTEE",
+    "officialUrl": "https://www.nta.go.jp/law/bunshokaito/shohi/220309/index.htm",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "nta-takokuseki",
+    "name": "OECD租税委員会による『Country-by-Country Reporting XML Schema",
+    "ministry": "NTA",
+    "category": "COMMITTEE",
+    "officialUrl": "https://www.nta.go.jp/taxes/shiraberu/kokusai/takokuseki/002.htm",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "nta-tenka_kyohi",
+    "name": "公正取引委員会",
+    "ministry": "NTA",
+    "category": "COMMITTEE",
+    "officialUrl": "https://www.nta.go.jp/information/other/data/h30/tenka_kyohi/index.htm",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
     "id": "ppc-1267",
     "name": "個人情報保護政策懇談会",
     "ministry": "PPC",
@@ -4005,6 +4383,15 @@
     "reason": "第1回検討会の開催案内報道発表URLのため非審議会として除外"
   },
   {
+    "id": "smea-043haifu",
+    "name": "中小企業政策審議会中小企業経営支援分科会(書面審議",
+    "ministry": "SMEA",
+    "category": "SUBCOMMITTEE",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/shingikai/shienbunkakai/043/043haifu.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
     "id": "smea-160921jigyousyoukei",
     "name": "平成28年",
     "ministry": "SMEA",
@@ -4030,6 +4417,15 @@
     "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/smartsme/170606smartsme.html",
     "rejectedAt": "2026/12/06",
     "reason": "元号年単体の非会議体見出し誤抽出 (Drop 157)"
+  },
+  {
+    "id": "smea-180111syokoutyukinarikata",
+    "name": "商工中金の在り方検討会",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/syokoutyukinarikata/180111syokoutyukinarikata.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
   },
   {
     "id": "smea-180620smartsme",
@@ -4626,6 +5022,78 @@
     "reason": "単発開催回URLまたは案内ポータルのため除外"
   },
   {
+    "id": "smea-jinzai_platform_guideline",
+    "name": "中小企業・小規模事業者における人材活躍の好循環創出プラットフォーム(仮称)構築及び人材活用ガイドライン改訂支援事業実務検討会",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/jinzai_platform_guideline/001.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "smea-keiei_bansou",
+    "name": "経営力再構築伴走支援推進協議会",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/keiei_bansou/004.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "smea-local_zebra",
+    "name": "ローカル・ゼブラ・エコシステムの構築に向けた社会的インパクト評価の活用実践に関する研究会",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/local_zebra/002/002.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "smea-ma_shijou",
+    "name": "中小M&A市場の改革に向けた検討会",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/ma_shijou/004.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "smea-oldindex2",
+    "name": "2021年8月31日開催分)中小企業政策審議会",
+    "ministry": "SMEA",
+    "category": "COUNCIL",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/shingikai/oldindex2.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "smea-r7_001",
+    "name": "中小企業の成長経営の実現に向けた研究会",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/seichoken/r7_001/001.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "smea-r8_004",
+    "name": "企業取引研究会(令和8年度",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/kigyo_torihiki/r8_005/005.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "smea-saisei_ma",
+    "name": "中小企業における再生M&A促進に向けた検討会",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/saisei_ma/003.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
     "id": "smea-seichoken",
     "name": "令和5年",
     "ministry": "SMEA",
@@ -4633,5 +5101,50 @@
     "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/seichoken/005.html",
     "rejectedAt": "2026/12/06",
     "reason": "元号年単体の非会議体見出し誤抽出 (Drop 157)"
+  },
+  {
+    "id": "smea-shikin_junkan",
+    "name": "地域の資金循環検討会",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/shikin_junkan/001.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "smea-shinzoku",
+    "name": "中小企業の親族内承継に関する検討会",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/shinzoku/006.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "smea-shokibo_jinzai_management",
+    "name": "令和8年3月19日開催 中小企業・小規模事業者の人材マネジメントに関する研究会 配布資料",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/shokibo_jinzai_management/260319/260319.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "smea-sougyou_dojou",
+    "name": "創業の良質な「土壌」づくりに関する検討会",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/sougyou_dojou/001.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
+  },
+  {
+    "id": "smea-syokoutyukin_kaikaku",
+    "name": "商工中金改革の状況検討会",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/syokoutyukin_kaikaku/004.html",
+    "rejectedAt": "2026/12/06 11:32",
+    "reason": "10-day crawl review noise/press/subpage cleanup"
   }
 ]

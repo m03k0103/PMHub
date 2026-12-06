@@ -47,6 +47,7 @@ try:
         PRESS_RELEASE_EXCLUSIVE_PATTERNS,
         PRESS_RELEASE_EXCLUSIVE_REGEX,
         is_single_press_or_notice_url,
+        is_individual_meeting_subpage_url,
         is_non_council_noise,
         normalize_url,
         get_url_clean_key,
@@ -72,6 +73,7 @@ except ImportError:
         PRESS_RELEASE_EXCLUSIVE_PATTERNS,
         PRESS_RELEASE_EXCLUSIVE_REGEX,
         is_single_press_or_notice_url,
+        is_individual_meeting_subpage_url,
         is_non_council_noise,
         normalize_url,
         get_url_clean_key,
@@ -328,8 +330,8 @@ def _discover_from_ministry_news(
                     norm_orig = normalize_url(orig_item_url)
                     clean_res = get_url_clean_key(resolved_url)
 
-                    # 逆引きURLが単発報道発表URLのまま（親ポータル未解決）の場合は登録を遮断 (Drop 107)
-                    if is_single_press_or_notice_url(resolved_url) or (is_single_press_or_notice_url(orig_item_url) and resolved_url == orig_item_url):
+                    # 逆引きURLが単発報道発表URLまたは個別開催回サブページのままの場合は登録を遮断 (Drop 107)
+                    if is_single_press_or_notice_url(resolved_url) or is_individual_meeting_subpage_url(resolved_url) or (is_single_press_or_notice_url(orig_item_url) and resolved_url == orig_item_url):
                         continue
 
                     # 逆引きURLが一覧ポータルまたは既に登録/検出済みなら元の単発URLにフォールバックせずスキップ (Drop 107)
@@ -491,8 +493,8 @@ def _discover_from_ministry_news(
                 norm_resolved = normalize_url(resolved_url)
                 clean_res = get_url_clean_key(resolved_url)
 
-                # 逆引きURLが単発報道発表URLのまま（親ポータル未解決）の場合は登録を遮断 (Drop 107)
-                if is_single_press_or_notice_url(resolved_url) or (is_single_press_or_notice_url(orig_item_url) and resolved_url == orig_item_url):
+                # 逆引きURLが単発報道発表URLまたは個別開催回サブページのままの場合は登録を遮断 (Drop 107)
+                if is_single_press_or_notice_url(resolved_url) or is_individual_meeting_subpage_url(resolved_url) or (is_single_press_or_notice_url(orig_item_url) and resolved_url == orig_item_url):
                     continue
 
                 # 逆引きURLが一覧ポータルまたは既に登録/検出済みなら元の単発URLにフォールバックせずスキップ (Drop 107)
@@ -668,7 +670,9 @@ def _discover_normal_for_single_ministry(
                     final_council_url = abs_url
                 resolved_url_cache[abs_url] = final_council_url
 
-            # 最終URLでの既存・却下判定
+            # 最終URLでの単発報道発表・個別回URL・既存・却下判定
+            if is_single_press_or_notice_url(final_council_url) or is_individual_meeting_subpage_url(final_council_url):
+                continue
             if is_already_registered_or_rejected(
                 cand_name, final_council_url, min_code,
                 existing_names, existing_urls, existing_core_names, councils_by_min,
@@ -876,8 +880,8 @@ def run_discovery(progress_callback=None, target_ministry=None, dry_run=False, m
                 is_default = item["is_default"]
 
                 norm_cand_url = normalize_url(target_url_cand)
-                # 単発報道発表URL除外 & URL重複防止 (Drop 107, Check 12)
-                if is_single_press_or_notice_url(target_url_cand) or norm_cand_url in existing_urls or norm_cand_url in seen_urls_in_normal or norm_cand_url in all_portal_urls:
+                # 単発報道発表URL・個別回サブページ除外 & URL重複防止 (Drop 107, Check 12)
+                if is_single_press_or_notice_url(target_url_cand) or is_individual_meeting_subpage_url(target_url_cand) or norm_cand_url in existing_urls or norm_cand_url in seen_urls_in_normal or norm_cand_url in all_portal_urls:
                     continue
 
                 # 同一省庁内での新規候補間サフィックス重複防止 (Check 14)
