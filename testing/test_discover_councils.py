@@ -292,7 +292,7 @@ class TestDiscoverCouncils(unittest.TestCase):
         self.assertEqual(discovered[0]["name"], "テスト金融審議会")
 
     def test_parent_resolver_breadcrumb_and_ministry_paths(self):
-        """Drop 152: パンくずリスト・省庁審議会パス拡充・上位ディレクトリ200OKフォールバックを検証"""
+        """パンくずリスト等の実在リンクからの親URL逆引きと、URL推測アクセス禁止（AGENTS.md §5-4）を検証"""
         from unittest.mock import patch
         import crawler as crawler_mod
 
@@ -314,14 +314,13 @@ class TestDiscoverCouncils(unittest.TestCase):
             )
         self.assertEqual(resolved, "https://www.meti.go.jp/shingikai/ai_kentoukai/index.html")
 
-        # 2. 個別回URLから1階層上の上位ディレクトリ index.html への200OKフォールバック
+        # 2. 実在リンクが無い場合、上位ディレクトリ index.html を推測生成・アクセスしないことを検証
         sub_html = "<html><body><h1>第1回</h1><p>資料</p></body></html>"
-        parent_html = "<html><head><title>次世代エネルギー検討会｜経済産業省</title></head><body><h1>次世代エネルギー検討会</h1></body></html>"
+        called_urls = []
         def fake_fetch(u, timeout=10):
+            called_urls.append(u)
             if u == "https://www.meti.go.jp/shingikai/next_energy/dai1/index.html":
                 return sub_html
-            if u == "https://www.meti.go.jp/shingikai/next_energy/index.html":
-                return parent_html
             return None
 
         with patch.object(crawler_mod, "fetch_url", side_effect=fake_fetch):
@@ -330,7 +329,8 @@ class TestDiscoverCouncils(unittest.TestCase):
                 "次世代エネルギー検討会",
                 "METI"
             )
-        self.assertEqual(resolved_up, "https://www.meti.go.jp/shingikai/next_energy/index.html")
+        self.assertEqual(resolved_up, "https://www.meti.go.jp/shingikai/next_energy/dai1/index.html")
+        self.assertEqual(called_urls, ["https://www.meti.go.jp/shingikai/next_energy/dai1/index.html"])
 
     def test_generate_council_slug_id(self):
         """Drop 152: URLパス由来スラグID生成とフォールバック・重複回避の検証"""

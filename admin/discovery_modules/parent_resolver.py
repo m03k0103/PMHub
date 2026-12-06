@@ -64,10 +64,6 @@ _MINISTRY_COUNCIL_PATH_MARKERS = (
     "/kaigi/", "/seisaku/", "/stf/shingi", "/shingi2/", "/singi_kento/",
     "/bunkashingikai/", "/iinkai/", "/kentoukai/", "/kondankai/"
 )
-_PRESS_ONLY_PATH_RE = re.compile(
-    r'(?:/report/press/|/press/|/menu_news/s-news/|/news/|/hisho/kouhou/|/houdou/|/koho_hodo_oshirase/|/pressrelease/|/topics/)',
-    re.IGNORECASE
-)
 
 
 def _score_candidate_link(abs_u: str, link_text: str, clean_cand: str, cand_kws: tuple, in_breadcrumb: bool = False) -> int:
@@ -89,8 +85,8 @@ def _score_candidate_link(abs_u: str, link_text: str, clean_cand: str, cand_kws:
 
 def resolve_parent_url_from_press_release(press_url: str, cand_name: str, min_code: str) -> str:
     """
-    単発プレスリリースHTML内の関連リンク・パンくずリスト・上位ディレクトリから、
-    常設親ページURLを多段自動逆引き探索する (CR-189 / Drop 152)
+    単発プレスリリースHTML内に実在する関連リンク・パンくずリストの <a href> から、
+    常設親ページURLを逆引き探索する（AGENTS.md §5-4 準拠: 上位ディレクトリ index.html 等の URL 推測アクセスは行わない）。
     親ページが見つかった場合はそのURL、見つからない場合は元の press_url を返す。
     """
     # 単発プレスリリースURL・個別回URLパターンの判定 (Drop 107 / Drop 152)
@@ -157,26 +153,5 @@ def resolve_parent_url_from_press_release(press_url: str, cand_name: str, min_co
 
     if best_url:
         return best_url
-
-    # フォールバック (Drop 152): 報道発表専用パス以外の個別ページなら1階層上のディレクトリ index.html を実在確認
-    if not _PRESS_ONLY_PATH_RE.search(parsed_base.path or ""):
-        path_parts = [p for p in (parsed_base.path or "").split("/") if p]
-        if len(path_parts) >= 2:
-            parent_dir = "/" + "/".join(path_parts[:-1]) + "/"
-            if len(path_parts) >= 3 and re.match(r'^(?:dai\d+|kai\d+|\d+|r\d+_\d+)$', path_parts[-2], re.I) and path_parts[-1].endswith((".html", ".htm")):
-                parent_dir = "/" + "/".join(path_parts[:-2]) + "/"
-            parent_cand_url = f"{parsed_base.scheme}://{parsed_base.netloc}{parent_dir}index.html"
-            if parent_cand_url.rstrip("/") != press_url.rstrip("/") and not is_single_press_or_notice_url(parent_cand_url):
-                p_html = fetch_url(parent_cand_url, timeout=8)
-                if p_html:
-                    p_soup = BeautifulSoup(p_html, "html.parser")
-                    title_parts = []
-                    if p_soup.title and p_soup.title.string:
-                        title_parts.append(p_soup.title.string)
-                    for h in p_soup.find_all(["h1", "h2"], limit=3):
-                        title_parts.append(h.get_text(" ", strip=True))
-                    combined_h = " ".join(title_parts)
-                    if (clean_cand and clean_cand in combined_h) or any(kw in combined_h for kw in cand_kws):
-                        return parent_cand_url
 
     return press_url
