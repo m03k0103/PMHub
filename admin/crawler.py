@@ -601,6 +601,7 @@ _GENERIC_INDEX_URL_PATTERNS = re.compile(
     r'260915\.html|'
     r'/proceedings(?:_[a-z0-9_]+)?/(?:index\.html?)?$|'
     r'/proceedings/?$|'
+    r'[?&]ref=(?:gnavi|fnavi|snavi|navi)\b|'
     r'singi_kento/kento/\d{4}/(?:index\.html)?$',
     re.IGNORECASE
 )
@@ -717,7 +718,8 @@ _FALLBACK_MINISTRY_EXCLUSIONS = {
         "exclude_title_keywords": ["原子力規制委員会"]
     },
     "PPC": {
-        "exclude_title_keywords": ["令和３年改正個人情報保護法について"]
+        "exclude_url_patterns": [r"personalinfo/legal/r\d+kaiseihogohou", r"kaiseihou_feature"],
+        "exclude_title_keywords": ["令和３年改正個人情報保護法について", "改正個人情報保護法について"]
     },
     "BUNKA": {
         "exclude_title_keywords": ["文化庁の紹介"]

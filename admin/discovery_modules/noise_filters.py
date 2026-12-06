@@ -85,6 +85,10 @@ def is_non_council_noise(name: str, raw_text: str = "", url: str = "") -> bool:
     if len(clean_name) < 4:
         return True
 
+    # 1b. 元号・西暦年単体見出しの除外（例: '平成28年', '令和5年', '2026年度'）
+    if re.match(r"^(?:令和|平成|昭和)(?:[0-9０-９一二三四五六七八九十]+|元)年度?$|^(?:19|20)\d{2}年度?$", clean_name):
+        return True
+
     # 2. 完全一致ポータル・ナビ名称
     if clean_name in NOISE_PORTAL_EXACT or name.strip() in NOISE_PORTAL_EXACT:
         return True

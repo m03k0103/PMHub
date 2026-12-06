@@ -266,6 +266,26 @@ class TestCrawlerFoundation(unittest.TestCase):
         self.assertTrue(is_generic_index_url("https://www.fsa.go.jp/singi/singi_kinyu/dai2/dai2_index.htm"))
         self.assertFalse(is_generic_index_url("https://www.fsa.go.jp/singi/singi_kinyu/disclosure_wg/shiryou/20261118.html"))
 
+    def test_gnavi_ref_and_ppc_revision_exclusion(self):
+        """Drop 157: グローバルナビ ?ref=gnavi URL および PPC 改正個人情報保護法特集ページの除外検証"""
+        self.assertTrue(is_generic_index_url("https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou?ref=gnavi"))
+        self.assertTrue(is_generic_index_url("https://www.ppc.go.jp/news/r3kaiseihou_feature?ref=gnavi"))
+        self.assertTrue(is_generic_index_url(
+            "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou/",
+            title="令和8年 改正個人情報保護法について",
+            ministry="PPC"
+        ))
+        self.assertTrue(is_generic_index_url(
+            "https://www.ppc.go.jp/news/r3kaiseihou_feature/",
+            title="改正個人情報保護法について",
+            ministry="PPC"
+        ))
+        self.assertFalse(is_generic_index_url(
+            "https://www.ppc.go.jp/files/pdf/260916_gijishidai.html",
+            title="第5回 生成AIと個人情報保護に関する専門委員会",
+            ministry="PPC"
+        ))
+
 
 if __name__ == "__main__":
     unittest.main()
