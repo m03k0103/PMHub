@@ -205,6 +205,7 @@ _GENERIC_INDEX_URL_PATTERNS = re.compile(
     r'meibo(?:\.html|/)?$|'
     r'_backno(?:\.html|/)?$|'
     r'index_backno(?:\.html|/)?$|'
+    r'index_log\d*\.html?$|'
     r'backnumber(?:\.html|/)?$|'
     r'b_menu/b004\.htm|'
     r'kaisai_yotei(?:/index\.html)?$|'

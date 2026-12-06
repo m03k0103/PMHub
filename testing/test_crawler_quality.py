@@ -508,6 +508,22 @@ class TestCrawlerQuality(unittest.TestCase):
         self.assertEqual(added, 0)
         self.assertEqual(len(data["meetings"]), 0)
 
+        # index_log1.html は汎用インデックスURLとして除外されること
+        self.assertTrue(is_generic_index_url("https://www.egc.meti.go.jp/activity/index_log1.html"))
+
+        # 開催日未確認 (2099/01/01) の新規開催回は自動登録されないこと
+        scraped_unconfirmed = {
+            "subpageMeetings": [{
+                "name": "第1回 テスト検討会 (開催日不明)",
+                "subpageUrl": "https://www.mhlw.go.jp/stf/newpage_99999.html",
+                "extractedDates": [],
+                "materials": [{"name": "議事録", "url": "https://www.mhlw.go.jp/01.pdf", "type": "PDF"}]
+            }]
+        }
+        added_u = sync_new_meetings_from_crawl(data, data["councils"][0], scraped_unconfirmed)
+        self.assertEqual(added_u, 0)
+        self.assertEqual(len(data["meetings"]), 0)
+
 
 if __name__ == '__main__':
     unittest.main()

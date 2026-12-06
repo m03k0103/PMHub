@@ -469,21 +469,23 @@ class TestWafResilience(unittest.TestCase):
         self.assertEqual(req3_hdrs.get('sec-fetch-site'), 'cross-site')
 
     def test_update_crawl_status_waf_skip_preserves_consecutive_failures(self):
-        """WAF Blocked Skip による事前スキップ時は consecutiveFailures を増加させないこと"""
+        """WAF Blocked Skip による事前スキップ時は consecutiveFailures と lastAttempt を維持し、次回ローテーション優先度を保つこと"""
         data = {
             "councils": [{
                 "id": "meti-sample",
                 "name": "経産省テスト審議会",
                 "ministry": "METI",
-                "crawlStatus": {"consecutiveFailures": 2}
+                "crawlStatus": {"consecutiveFailures": 2, "lastAttempt": "2026-11-20 10:00:00"}
             }]
         }
         crawler.update_crawl_status(data, "meti-sample", None, "WAF Blocked Skip (Host www.meti.go.jp)")
         self.assertEqual(data["councils"][0]["crawlStatus"]["consecutiveFailures"], 2)
+        self.assertEqual(data["councils"][0]["crawlStatus"]["lastAttempt"], "2026-11-20 10:00:00")
 
-        # 通常の取得失敗はインクリメントされること
+        # 通常の取得失敗はインクリメントおよび時刻更新されること
         crawler.update_crawl_status(data, "meti-sample", None, "WAF 202 Challenge: https://www.meti.go.jp/test.html")
         self.assertEqual(data["councils"][0]["crawlStatus"]["consecutiveFailures"], 3)
+        self.assertNotEqual(data["councils"][0]["crawlStatus"]["lastAttempt"], "2026-11-20 10:00:00")
 
     def test_apply_host_rotation_budget_selects_oldest_first(self):
         """WAF厳格ホストの分割ローテーション選出で前回巡回が古い/未巡回の会議体が優先選出され、他ホストは無傷であること"""
