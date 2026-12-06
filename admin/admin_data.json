@@ -8378,10 +8378,6 @@
       "template": "tpl-parent-table-direct",
       "manualLock": true
     },
-    "smea-160921jigyousyoukei": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "smea-1616": {
       "template": "tpl-parent-table-direct",
       "manualLock": true
@@ -8396,19 +8392,7 @@
       "manualLock": true,
       "pdf_selector": "ul.lnkLst a, ul.linkD a, ul.p-list__link--horizon a, a[href$='.pdf']"
     },
-    "smea-170606smartsme": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
     "smea-180111syokoutyukinarikata": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "smea-180620smartsme": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "smea-190424smartsme": {
       "template": "tpl-ministry-hybrid-kaisai",
       "manualLock": true
     },
@@ -8450,10 +8434,6 @@
       "manualLock": true
     },
     "smea-saisei_ma": {
-      "template": "tpl-ministry-hybrid-kaisai",
-      "manualLock": true
-    },
-    "smea-seichoken": {
       "template": "tpl-ministry-hybrid-kaisai",
       "manualLock": true
     },
@@ -29434,17 +29414,6 @@
       "consecutiveFailures": 0,
       "manualLockActive": false
     },
-    "smea-160921jigyousyoukei": {
-      "lastAttempt": "2026-12-05 22:32:57",
-      "result": "success",
-      "resultReason": "開催回 1 件を検出（資料・日付完備）",
-      "extractionMethod": "rule",
-      "materialsCount": 3,
-      "datesCount": 1,
-      "failureReason": "",
-      "consecutiveFailures": 0,
-      "manualLockActive": false
-    },
     "smea-1616": {
       "lastAttempt": "2026-12-05 22:36:57",
       "result": "success",
@@ -29478,17 +29447,6 @@
       "consecutiveFailures": 11,
       "manualLockActive": true
     },
-    "smea-170606smartsme": {
-      "lastAttempt": "2026-12-05 22:37:58",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 2,
-      "manualLockActive": false
-    },
     "smea-180111syokoutyukinarikata": {
       "lastAttempt": "2026-12-05 00:50:56",
       "result": "failed",
@@ -29498,28 +29456,6 @@
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
       "consecutiveFailures": 2,
-      "manualLockActive": false
-    },
-    "smea-180620smartsme": {
-      "lastAttempt": "2026-12-05 00:51:16",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 1,
-      "manualLockActive": false
-    },
-    "smea-190424smartsme": {
-      "lastAttempt": "2026-12-05 22:38:10",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 4,
       "manualLockActive": false
     },
     "smea-jinzai_platform_guideline": {
@@ -29630,17 +29566,6 @@
       "datesCount": 0,
       "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
       "consecutiveFailures": 3,
-      "manualLockActive": false
-    },
-    "smea-seichoken": {
-      "lastAttempt": "2026-12-05 00:54:36",
-      "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "extractionMethod": "none",
-      "materialsCount": 0,
-      "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 2,
       "manualLockActive": false
     },
     "smea-shikin_junkan": {
@@ -33887,6 +33812,15 @@
       "reason": "第1回検討会の開催案内報道発表URLのため非審議会として除外"
     },
     {
+      "id": "smea-160921jigyousyoukei",
+      "name": "平成28年",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/jigyousyoukei/160921jigyousyoukei.html",
+      "rejectedAt": "2026/12/06",
+      "reason": "元号年単体の非会議体見出し誤抽出 (Drop 157)"
+    },
+    {
       "id": "smea-1659",
       "name": "中小企業基盤技術研究会 全文",
       "ministry": "SMEA",
@@ -33894,6 +33828,33 @@
       "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/kenkyu/h12_06mono.html",
       "rejectedAt": "2026-08-28",
       "reason": "個別開催回・資料ページのため会議データ(meetings)側で管理（1会議体1レコード原則）"
+    },
+    {
+      "id": "smea-170606smartsme",
+      "name": "平成29年",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/smartsme/170606smartsme.html",
+      "rejectedAt": "2026/12/06",
+      "reason": "元号年単体の非会議体見出し誤抽出 (Drop 157)"
+    },
+    {
+      "id": "smea-180620smartsme",
+      "name": "平成30年",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/smartsme/180620smartsme.html",
+      "rejectedAt": "2026/12/06",
+      "reason": "元号年単体の非会議体見出し誤抽出 (Drop 157)"
+    },
+    {
+      "id": "smea-190424smartsme",
+      "name": "平成31年",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/smartsme/190424smartsme.html",
+      "rejectedAt": "2026/12/06",
+      "reason": "元号年単体の非会議体見出し誤抽出 (Drop 157)"
     },
     {
       "id": "smea-2804",
@@ -34470,6 +34431,15 @@
       "officialUrl": "",
       "rejectedAt": "",
       "reason": "単発開催回URLまたは案内ポータルのため除外"
+    },
+    {
+      "id": "smea-seichoken",
+      "name": "令和5年",
+      "ministry": "SMEA",
+      "category": "STUDY",
+      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/seichoken/005.html",
+      "rejectedAt": "2026/12/06",
+      "reason": "元号年単体の非会議体見出し誤抽出 (Drop 157)"
     }
   ],
   "initialAlertKeywords": [
@@ -114975,24 +114945,8 @@
       "discoveredAt": "2026/11/28 01:15",
       "discoverySource": "rule"
     },
-    "smea-160921jigyousyoukei": {
-      "discoveredAt": "2026/12/05 22:32",
-      "discoverySource": "rule"
-    },
-    "smea-170606smartsme": {
-      "discoveredAt": "2026/12/04 22:53",
-      "discoverySource": "rule"
-    },
     "smea-180111syokoutyukinarikata": {
       "discoveredAt": "2026/11/29 22:21",
-      "discoverySource": "rule"
-    },
-    "smea-180620smartsme": {
-      "discoveredAt": "2026/12/03 17:39",
-      "discoverySource": "rule"
-    },
-    "smea-190424smartsme": {
-      "discoveredAt": "2026/12/02 13:23",
       "discoverySource": "rule"
     },
     "smea-jinzai_platform_guideline": {
@@ -115029,10 +114983,6 @@
     },
     "smea-saisei_ma": {
       "discoveredAt": "2026/11/28 01:15",
-      "discoverySource": "rule"
-    },
-    "smea-seichoken": {
-      "discoveredAt": "2026/11/29 22:21",
       "discoverySource": "rule"
     },
     "smea-shikin_junkan": {
@@ -116920,8 +116870,7 @@
       "discoveredAt": "2026/09/05 08:25"
     },
     "cao-zeicho_digital_noukan_senmonka-20261020-005": {
-      "discoveredAt": "2026/10/24 07:08",
-      "lastUpdatedFromCrawl": "2026/12/05 00:52"
+      "discoveredAt": "2026/10/24 07:08"
     },
     "cao-zeicho_digital_noukan_senmonka-20261104-006": {
       "discoveredAt": "2026/11/03 09:42"
@@ -117727,9 +117676,6 @@
     },
     "cas-cyber_security_honbu-20260914-007": {
       "discoveredAt": "2026/10/12 09:15"
-    },
-    "cas-cybersecurity_kakuryokaigi-20261026-001": {
-      "lastUpdatedFromCrawl": "2026/12/05 01:00"
     },
     "cas-cybersecurity_kakuryokaigi-20261106-002": {
       "discoveredAt": "2026/11/07 07:33",
@@ -119018,8 +118964,7 @@
       "discoveredAt": "2026/11/07 07:22"
     },
     "cfa-kodomo_sodachi-20261130-017": {
-      "discoveredAt": "2026/11/18 20:17",
-      "lastUpdatedFromCrawl": "2026/12/05 00:55"
+      "discoveredAt": "2026/11/18 20:17"
     },
     "cfa-shakai_katei-20261105-009": {
       "lastUpdatedFromCrawl": "2026/11/07 07:23"
@@ -125373,9 +125318,6 @@
     "jfa-suisan_gyoko-20261126-060": {
       "discoveredAt": "2026/11/28 01:21"
     },
-    "jfa-suisan_kanri-20150415-070": {
-      "lastUpdatedFromCrawl": "2026/12/05 00:51"
-    },
     "jfa-suisan_kanri-20261113-147": {
       "discoveredAt": "2026/11/13 22:57"
     },
@@ -125688,9 +125630,6 @@
     },
     "maff-daisansha_iinkai-20240603-001": {
       "discoveredAt": "2026/09/05 08:30"
-    },
-    "maff-gyocen_2028-20261027-001": {
-      "lastUpdatedFromCrawl": "2026/12/05 00:53"
     },
     "maff-gyocen_2028-20261202-002": {
       "discoveredAt": "2026/12/05 00:53"
@@ -128910,8 +128849,7 @@
       "discoveredAt": "2026/10/24 17:55"
     },
     "mhlw-2868-20261125-007": {
-      "discoveredAt": "2026/11/18 20:21",
-      "lastUpdatedFromCrawl": "2026/12/05 00:58"
+      "discoveredAt": "2026/11/18 20:21"
     },
     "mhlw-2872-20210930-001": {
       "discoveredAt": "2026/10/24 17:55"
@@ -130554,9 +130492,6 @@
     "mhlw-792-20130802-004": {
       "discoveredAt": "2026/11/07 07:37"
     },
-    "mhlw-793-20131011-001": {
-      "lastUpdatedFromCrawl": "2026/12/03 17:44"
-    },
     "mhlw-793-20131025-002": {
       "discoveredAt": "2026/11/07 07:37"
     },
@@ -130926,9 +130861,6 @@
     },
     "mhlw-800-20151020-003": {
       "lastUpdatedFromCrawl": "2026/11/07 07:41"
-    },
-    "mhlw-801-20110405-001": {
-      "lastUpdatedFromCrawl": "2026/12/03 17:44"
     },
     "mhlw-801-20110411-002": {
       "discoveredAt": "2026/11/07 07:41",
@@ -131761,8 +131693,7 @@
       "discoveredAt": "2026/10/08 19:17"
     },
     "mhlw-816-20261119-079": {
-      "discoveredAt": "2026/11/13 23:17",
-      "lastUpdatedFromCrawl": "2026/12/05 01:05"
+      "discoveredAt": "2026/11/13 23:17"
     },
     "mhlw-817-20150728-001": {
       "discoveredAt": "2026/09/19 18:29"
@@ -132267,9 +132198,6 @@
     "mhlw-830-20261015-017": {
       "discoveredAt": "2026/10/24 07:17"
     },
-    "mhlw-831-20110322-001": {
-      "lastUpdatedFromCrawl": "2026/12/03 17:45"
-    },
     "mhlw-831-20110421-002": {
       "discoveredAt": "2026/11/07 07:50",
       "lastUpdatedFromCrawl": "2026/11/22 21:48"
@@ -132372,9 +132300,6 @@
     },
     "mhlw-833-20110221-006": {
       "discoveredAt": "2026/11/07 07:50"
-    },
-    "mhlw-834-20100827-001": {
-      "lastUpdatedFromCrawl": "2026/12/03 17:45"
     },
     "mhlw-834-20101018-002": {
       "discoveredAt": "2026/11/07 07:51",
@@ -132735,9 +132660,6 @@
     },
     "mhlw-850-20140829-008": {
       "discoveredAt": "2026/11/07 07:53"
-    },
-    "mhlw-851-20120926-001": {
-      "lastUpdatedFromCrawl": "2026/12/03 17:48"
     },
     "mhlw-851-20121116-002": {
       "discoveredAt": "2026/11/07 07:53"
@@ -134131,9 +134053,6 @@
     "mhlw-881-20190605-005": {
       "discoveredAt": "2026/11/07 08:01"
     },
-    "mhlw-882-20111125-001": {
-      "lastUpdatedFromCrawl": "2026/12/03 17:51"
-    },
     "mhlw-882-20111207-002": {
       "discoveredAt": "2026/11/07 08:01"
     },
@@ -134166,9 +134085,6 @@
     },
     "mhlw-883-20220517-010": {
       "discoveredAt": "2026/09/19 18:31"
-    },
-    "mhlw-884-20111227-001": {
-      "lastUpdatedFromCrawl": "2026/12/03 17:51"
     },
     "mhlw-884-20120116-002": {
       "discoveredAt": "2026/11/07 08:01"
@@ -135167,9 +135083,6 @@
     },
     "mhlw-928-20261208-011": {
       "discoveredAt": "2026/12/02 16:35"
-    },
-    "mhlw-929-20131225-001": {
-      "lastUpdatedFromCrawl": "2026/12/03 17:49"
     },
     "mhlw-929-20140114-002": {
       "discoveredAt": "2026/11/07 08:10"
@@ -136399,8 +136312,7 @@
       "discoveredAt": "2026/11/03 10:12"
     },
     "mhlw-946-20261126-062": {
-      "discoveredAt": "2026/11/18 20:44",
-      "lastUpdatedFromCrawl": "2026/12/05 01:14"
+      "discoveredAt": "2026/11/18 20:44"
     },
     "mhlw-947-20170829-001": {
       "discoveredAt": "2026/09/19 18:34"
@@ -139217,8 +139129,7 @@
       "discoveredAt": "2026/09/30 08:02"
     },
     "mhlw-kakutei_kyoshutsu_nenkin_kondan-20261126-004": {
-      "discoveredAt": "2026/11/18 20:34",
-      "lastUpdatedFromCrawl": "2026/12/05 01:04"
+      "discoveredAt": "2026/11/18 20:34"
     },
     "mhlw-kansen_yobousesshu_shinsa-20240617-s03": {
       "discoveredAt": "2026/09/05 08:30"
@@ -148768,16 +148679,6 @@
     "nta-zeirishi-20261015-121": {
       "discoveredAt": "2026/11/27 08:25"
     },
-    "ppc-ai_privacy-20260407-s03": {
-      "discoveredAt": "2026/12/05 00:46"
-    },
-    "ppc-ai_privacy-20260826-s04": {
-      "discoveredAt": "2026/09/05 08:17",
-      "lastUpdatedFromCrawl": "2026/11/28 01:17"
-    },
-    "ppc-kondankai-20260407-s01": {
-      "discoveredAt": "2026/12/05 00:48"
-    },
     "ppc-personalinfo_kentoukai-20240729-001": {
       "discoveredAt": "2026/09/30 07:39"
     },
@@ -148798,9 +148699,6 @@
     },
     "ppc-personalinfo_kentoukai-20241216-s03": {
       "discoveredAt": "2026/09/19 11:46"
-    },
-    "ppc-personalinfo_kentoukai-20260407-s08": {
-      "discoveredAt": "2026/12/05 00:49"
     },
     "ra-fukko_suishin-20261023-050": {
       "discoveredAt": "2026/10/24 07:03",
@@ -148985,9 +148883,6 @@
     "smea-1393-20150210-s01": {
       "discoveredAt": "2026/09/19 11:55"
     },
-    "smea-160921jigyousyoukei-20990101-005": {
-      "discoveredAt": "2026/12/05 22:32"
-    },
     "smea-1616-20130122-002": {
       "discoveredAt": "2026/09/19 11:58"
     },
@@ -148999,12 +148894,6 @@
     },
     "smea-1616-20130424-006": {
       "discoveredAt": "2026/09/19 11:58"
-    },
-    "smea-170606smartsme-20170630-s01": {
-      "discoveredAt": "2026/12/04 22:53"
-    },
-    "smea-190424smartsme-20190424-s01": {
-      "discoveredAt": "2026/12/02 13:23"
     },
     "smea-keiei_shien_bunkakai-20250303-041": {
       "discoveredAt": "2026/09/05 08:18"

@@ -131,6 +131,9 @@ class TestDiscoverCouncils(unittest.TestCase):
         self.assertTrue(discover_councils.is_non_council_noise("政策・審議会等トップへ"))
         self.assertTrue(discover_councils.is_non_council_noise("各種本部・会議等の活動情報"))
         self.assertTrue(discover_councils.is_non_council_noise("度"))  # 1文字ゴミ
+        self.assertTrue(discover_councils.is_non_council_noise("平成28年"))
+        self.assertTrue(discover_councils.is_non_council_noise("令和5年"))
+        self.assertTrue(discover_councils.is_non_council_noise("2026年度"))
 
         # 5. PDF直リンク
         self.assertTrue(discover_councils.is_non_council_noise(

@@ -4005,6 +4005,15 @@
     "reason": "第1回検討会の開催案内報道発表URLのため非審議会として除外"
   },
   {
+    "id": "smea-160921jigyousyoukei",
+    "name": "平成28年",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/jigyousyoukei/160921jigyousyoukei.html",
+    "rejectedAt": "2026/12/06",
+    "reason": "元号年単体の非会議体見出し誤抽出 (Drop 157)"
+  },
+  {
     "id": "smea-1659",
     "name": "中小企業基盤技術研究会 全文",
     "ministry": "SMEA",
@@ -4012,6 +4021,33 @@
     "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/kenkyu/h12_06mono.html",
     "rejectedAt": "2026-08-28",
     "reason": "個別開催回・資料ページのため会議データ(meetings)側で管理（1会議体1レコード原則）"
+  },
+  {
+    "id": "smea-170606smartsme",
+    "name": "平成29年",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/smartsme/170606smartsme.html",
+    "rejectedAt": "2026/12/06",
+    "reason": "元号年単体の非会議体見出し誤抽出 (Drop 157)"
+  },
+  {
+    "id": "smea-180620smartsme",
+    "name": "平成30年",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/smartsme/180620smartsme.html",
+    "rejectedAt": "2026/12/06",
+    "reason": "元号年単体の非会議体見出し誤抽出 (Drop 157)"
+  },
+  {
+    "id": "smea-190424smartsme",
+    "name": "平成31年",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/smartsme/190424smartsme.html",
+    "rejectedAt": "2026/12/06",
+    "reason": "元号年単体の非会議体見出し誤抽出 (Drop 157)"
   },
   {
     "id": "smea-2804",
@@ -4588,5 +4624,14 @@
     "officialUrl": "",
     "rejectedAt": "",
     "reason": "単発開催回URLまたは案内ポータルのため除外"
+  },
+  {
+    "id": "smea-seichoken",
+    "name": "令和5年",
+    "ministry": "SMEA",
+    "category": "STUDY",
+    "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/seichoken/005.html",
+    "rejectedAt": "2026/12/06",
+    "reason": "元号年単体の非会議体見出し誤抽出 (Drop 157)"
   }
 ]

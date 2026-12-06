@@ -1,6 +1,320 @@
 {
   "meetings": [
     {
+      "id": "cao-252-20241205-377",
+      "councilId": "cao-252",
+      "name": "第377回 日本学術会議 幹事会",
+      "date": "2024/12/05",
+      "officialUrl": "https://www.scj.go.jp/ja/member/iinkai/kanji/siryo377.html",
+      "materials": [
+        {
+          "name": "議事要旨(PDF形式:164KB)",
+          "url": "https://www.scj.go.jp/ja/member/iinkai/kanji/pdf26/giji377.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cas-kenkou_iryou_sanyo-20241205-024",
+      "councilId": "cas-kenkou_iryou_sanyo",
+      "name": "第24回 健康・医療戦略参与会合",
+      "date": "2024/12/05",
+      "round": 24,
+      "officialUrl": "https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/sanyokaigou/dai24/gijigaiyou.pdf",
+      "materials": [
+        {
+          "name": "創薬力強化等に係る経済対策における対応",
+          "url": "https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/sanyokaigou/dai24/siryou1.pdf"
+        },
+        {
+          "name": "第3期健康・医療戦略概要(案)",
+          "url": "https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/sanyokaigou/dai24/siryou2-1.pdf"
+        },
+        {
+          "name": "第3期健康・医療戦略(案)",
+          "url": "https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/sanyokaigou/dai24/siryou2-2.pdf"
+        },
+        {
+          "name": "第3期医療分野研究開発推進計画概要(案)",
+          "url": "https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/sanyokaigou/dai24/siryou2-3.pdf"
+        },
+        {
+          "name": "第3期医療分野研究開発推進計画(案)",
+          "url": "https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/sanyokaigou/dai24/siryou2-4.pdf"
+        },
+        {
+          "name": "笠貫参与提出資料",
+          "url": "https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/sanyokaigou/dai24/siryou3.pdf"
+        },
+        {
+          "name": "健康・医療戦略参与会合の開催について",
+          "url": "https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/sanyokaigou/dai24/sankou1.pdf"
+        },
+        {
+          "name": "健康・医療戦略参与会合名簿",
+          "url": "https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/sanyokaigou/dai24/sankou2.pdf"
+        },
+        {
+          "name": "健康・医療戦略参与会合の運営について",
+          "url": "https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/sanyokaigou/dai24/sankou3.pdf"
+        },
+        {
+          "name": "健康・医療戦略(第2期)の推進体制について",
+          "url": "https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/sanyokaigou/dai24/sankou4.pdf"
+        },
+        {
+          "name": "健康・医療戦略(第2期)",
+          "url": "https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/sanyokaigou/dai24/sankou5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cas-shushoku_katsudou-20241205-012",
+      "councilId": "cas-shushoku_katsudou",
+      "name": "第12回 就職・採用活動日程に関する関係省庁連絡会議",
+      "date": "2024/12/05",
+      "officialUrl": "https://www.cas.go.jp/jp/seisaku/shushoku_katsudou/dai12/gijisidai.html",
+      "materials": [
+        {
+          "name": "本文(PDF:469KB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/shushoku_katsudou/dai12/siryou1-1.pdf"
+        },
+        {
+          "name": "ポイント(PDF:977KB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/shushoku_katsudou/dai12/siryou1-2.pdf"
+        },
+        {
+          "name": "就職・採用活動日程に関する関係省庁連絡会議構成員名簿(PDF:185KB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/shushoku_katsudou/dai12/sankou1.pdf"
+        },
+        {
+          "name": "就職・採用活動日程に関する関係省庁連絡会議の開催について(PDF:200KB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/shushoku_katsudou/dai12/sankou2.pdf"
+        },
+        {
+          "name": "内閣府調査結果(学生)(PDF:1,964KB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/shushoku_katsudou/dai12/sankou3.pdf"
+        },
+        {
+          "name": "経済団体・業界団体等へのフォローアップ調査結果(PDF:812KB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/shushoku_katsudou/dai12/sankou4.pdf"
+        },
+        {
+          "name": "文部科学省調査結果(大学等)(PDF:1,731KB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/shushoku_katsudou/dai12/sankou5.pdf"
+        },
+        {
+          "name": "文部科学省調査結果(企業)(PDF:2,210KB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/shushoku_katsudou/dai12/sankou6.pdf"
+        },
+        {
+          "name": "議事要旨",
+          "url": "https://www.cas.go.jp/jp/seisaku/shushoku_katsudou/dai12/gijiyousi.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cas-suisinkaigi-20241205-011",
+      "councilId": "cas-suisinkaigi",
+      "name": "第11回 国土強靱化推進会議",
+      "date": "2024/12/05",
+      "officialUrl": "https://www.cas.go.jp/jp/seisaku/suisinkaigi/joukyou_dai11/index.html",
+      "materials": [
+        {
+          "name": "第10回国土強靱化推進会議における意見と対応(案)(PDF/4.4MB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/suisinkaigi/joukyou_dai11/siryou1.pdf"
+        },
+        {
+          "name": "「事業実施環境の変化への対応」に関する評価(PDF/6.1MB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/suisinkaigi/joukyou_dai11/siryou2.pdf"
+        },
+        {
+          "name": "「災害外力の増大・耐力の低下への対応」「社会状況の変化への対応」「事業実施環境の変化への対応」に関する評価(PDF/7.4MB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/suisinkaigi/joukyou_dai11/siryou3-1.pdf"
+        },
+        {
+          "name": "評価の概要(PDF/1,009KB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/suisinkaigi/joukyou_dai11/siryou3-2.pdf"
+        },
+        {
+          "name": "国土強靱化実施中期計画の策定に向けた国土強靱化施策の評価について(案)(PDF/267KB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/suisinkaigi/joukyou_dai11/siryou4.pdf"
+        },
+        {
+          "name": "今後の進め方(案)(PDF/156KB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/suisinkaigi/joukyou_dai11/siryou5.pdf"
+        },
+        {
+          "name": "国民の安心・安全と持続的な成長に向けた総合経済対策(PDF/897KB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/suisinkaigi/joukyou_dai11/siryou6.pdf"
+        },
+        {
+          "name": "令和6年度国土強靱化関係の補正予算案の概要(PDF/892KB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/suisinkaigi/joukyou_dai11/siryou7.pdf"
+        },
+        {
+          "name": "令和6年能登半島地震を踏まえた災害対応の在り方について【概要】(PDF/1,149KB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/suisinkaigi/joukyou_dai11/sankou1.pdf"
+        },
+        {
+          "name": "第10回国土強靱化推進会議議事概要(PDF/246KB)",
+          "url": "https://www.cas.go.jp/jp/seisaku/suisinkaigi/joukyou_dai11/sankou2.pdf"
+        },
+        {
+          "name": "議事概要",
+          "url": "https://www.cas.go.jp/jp/seisaku/suisinkaigi/joukyou_dai11/gaiyou.pdf"
+        }
+      ]
+    },
+    {
+      "id": "fsa-kinyu_sonpo_wg-20241205-005",
+      "councilId": "fsa-kinyu_sonpo_wg",
+      "name": "第5回 損害保険業等に関する制度等ワーキング・グループ",
+      "date": "2024/12/05",
+      "round": 5,
+      "officialUrl": "https://www.fsa.go.jp/singi/sonpo_wg/gijishidai/20241205.html",
+      "materials": [
+        {
+          "name": "事務局説明資料",
+          "url": "https://www.fsa.go.jp/singi/sonpo_wg/siryou/20241205/1.pdf"
+        },
+        {
+          "name": "金融審議会 損害保険業等に関する制度等ワーキング・グループ報告(案)",
+          "url": "https://www.fsa.go.jp/singi/sonpo_wg/siryou/20241205/2.pdf"
+        },
+        {
+          "name": "議事録",
+          "url": "https://www.fsa.go.jp/singi/sonpo_wg/gijiroku/20241205.html"
+        }
+      ]
+    },
+    {
+      "id": "mhlw-2884-20241205-138",
+      "councilId": "mhlw-2884",
+      "name": "第138回 先進医療会議",
+      "date": "2024/12/05",
+      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/other-hoken_129195.html",
+      "materials": [
+        {
+          "name": "議事録",
+          "url": "https://www.mhlw.go.jp/stf/newpage_47354.html",
+          "type": "HTML"
+        },
+        {
+          "name": "第138回 2024年12月5日 (令和6年12月5日) - 議事録",
+          "url": "https://www.mhlw.go.jp/stf/newpage_46563.html",
+          "type": "HTML"
+        }
+      ]
+    },
+    {
+      "id": "mhlw-872-20241205-070",
+      "councilId": "mhlw-872",
+      "name": "第70回 疾病対策部会臓器移植委員会",
+      "date": "2024/12/05",
+      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_46562.html",
+      "materials": [
+        {
+          "name": "議事録",
+          "url": "https://www.mhlw.go.jp/content/10905750/001545463.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mhlw-shakai_hosho_iryou_hoken-20241205-188",
+      "councilId": "mhlw-shakai_hosho_iryou_hoken",
+      "name": "第188回 社会保障審議会 医療保険部会",
+      "date": "2024/12/05",
+      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_46486.html",
+      "materials": [
+        {
+          "name": "議事次第",
+          "url": "https://www.mhlw.go.jp/content/12401000/001345772.pdf"
+        },
+        {
+          "name": "委員名簿",
+          "url": "https://www.mhlw.go.jp/content/12401000/001345773.pdf"
+        },
+        {
+          "name": "【資料1】医療保険制度改革について",
+          "url": "https://www.mhlw.go.jp/content/12401000/001345774.pdf"
+        },
+        {
+          "name": "【資料2】「国民の安心・安全と持続的な成長に向けた総合経済対策~全ての世代の現在・将来の賃金・所得を増やす~」について",
+          "url": "https://www.mhlw.go.jp/content/12401000/001345775.pdf"
+        },
+        {
+          "name": "【資料3】令和6年度補正予算案(保険局関係)の主な事項について",
+          "url": "https://www.mhlw.go.jp/content/12401000/001345776.pdf"
+        },
+        {
+          "name": "第188回医療保険部会資料(全体版)",
+          "url": "https://www.mhlw.go.jp/content/12401000/001345777.pdf"
+        },
+        {
+          "name": "第188回 議事録",
+          "url": "https://www.mhlw.go.jp/stf/newpage_50368.html"
+        }
+      ]
+    },
+    {
+      "id": "mic-ipnet_iinkai-20241205-083",
+      "councilId": "mic-ipnet_iinkai",
+      "name": "情報通信審議会 情報通信技術分科会 IPネットワーク設備委員会（第83回）（2024年12月5日開催）",
+      "date": "2024/12/05",
+      "officialUrl": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/02kiban05_04000692.html",
+      "materials": [
+        {
+          "name": "資料83-1 委員会報告(案)についての意見募集の結果",
+          "url": "https://www.soumu.go.jp/main_content/000980248.pdf"
+        },
+        {
+          "name": "資料83-2 IPネットワーク設備委員会報告(案)",
+          "url": "https://www.soumu.go.jp/main_content/000980249.pdf"
+        },
+        {
+          "name": "資料83ー3 IPネットワーク設備委員会報告(案)概要",
+          "url": "https://www.soumu.go.jp/main_content/000980250.pdf"
+        },
+        {
+          "name": "資料83-4 今後の検討スケジュール(案)",
+          "url": "https://www.soumu.go.jp/main_content/000980251.pdf"
+        },
+        {
+          "name": "議事要旨",
+          "url": "https://www.soumu.go.jp/main_content/000981931.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mic-rikujo_musen_iinkai-20241205-089",
+      "councilId": "mic-rikujo_musen_iinkai",
+      "name": "情報通信審議会 情報通信技術分科会 陸上無線通信委員会（第89回）（2024年12月5日開催）",
+      "date": "2024/12/05",
+      "officialUrl": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/rikujou/02kiban14_04001185.html",
+      "materials": [
+        {
+          "name": "陸上無線通信委員会(第88回)議事概要(案)",
+          "url": "https://www.soumu.go.jp/main_content/000980107.pdf"
+        },
+        {
+          "name": "陸上無線通信委員会報告(案)「5GHz帯無線LANの上空利用に係る技術的条件」に提出された意見及び委員会の考え方(案)",
+          "url": "https://www.soumu.go.jp/main_content/000980229.pdf"
+        },
+        {
+          "name": "陸上無線通信委員会報告(案)「5GHz帯無線LANの上空利用に係る技術的条件」(概要版)",
+          "url": "https://www.soumu.go.jp/main_content/000980109.pdf"
+        },
+        {
+          "name": "陸上無線通信委員会報告(案)「5GHz帯無線LANの上空利用に係る技術的条件」",
+          "url": "https://www.soumu.go.jp/main_content/000980110.pdf"
+        },
+        {
+          "name": "「業務用陸上無線通信の高度化等に関する技術的条件」のうち「40GHz帯鉄道用無線通信システムの技術的条件」の検討開始について",
+          "url": "https://www.soumu.go.jp/main_content/000980111.pdf"
+        }
+      ]
+    },
+    {
       "id": "anre-1783-20241204-006",
       "councilId": "anre-1783",
       "name": "令和6年度 第6回 GX実現に向けた排出量取引制度の検討に資する法的課題研究会",
@@ -356883,19 +357197,6 @@
       ]
     },
     {
-      "id": "smea-190424smartsme-20190424-s01",
-      "councilId": "smea-190424smartsme",
-      "name": "平成31年",
-      "date": "2019/04/24",
-      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/smartsme/190424smartsme.html",
-      "materials": [
-        {
-          "name": "議事次第",
-          "url": "https://www.chusho.meti.go.jp/koukai/kenkyukai/smartsme/2019/190424smartsme00.pdf"
-        }
-      ]
-    },
-    {
       "id": "cas-titeki_kensho_hyoka_kikaku-20190423-006",
       "councilId": "cas-titeki_kensho_hyoka_kikaku",
       "name": "2019年 コンテンツ分野 第6回 検証・評価・企画委員会",
@@ -415526,19 +415827,6 @@
         {
           "name": "最適化効果指標・サービス指標一覧",
           "url": "https://warp.da.ndl.go.jp/info:ndljp/pid/11591426/www.mod.go.jp/j/approach/agenda/meeting/materials/gyousei-jyohoka/sonota/pdf/h28/kaiji_yosankaikei_chk28_kpi.pdf"
-        }
-      ]
-    },
-    {
-      "id": "smea-170606smartsme-20170630-s01",
-      "councilId": "smea-170606smartsme",
-      "name": "平成29年",
-      "date": "2017/06/30",
-      "officialUrl": "https://www.chusho.meti.go.jp/koukai/kenkyukai/smartsme/170606smartsme.html",
-      "materials": [
-        {
-          "name": "スマートSME(中小企業)研究会中間論点整理 参考資料集(案)",
-          "url": "https://www.chusho.meti.go.jp/koukai/kenkyukai/smartsme/2017/170606smartsme02C.pdf"
         }
       ]
     },
@@ -483662,7 +483950,7 @@
       "name": "第70回 水産政策審議会 資源管理分科会",
       "date": "2015/04/15",
       "round": 70,
-      "officialUrl": "https://www.jfa.maff.go.jp/j/council/seisaku/kanri/bunkakai_60/pdf/bunkakai_70.html",
+      "officialUrl": "https://www.jfa.maff.go.jp/j/council/seisaku/kanri/index.html",
       "materials": [
         {
           "name": "議事録",
@@ -521139,7 +521427,7 @@
       "councilId": "mhlw-929",
       "name": "第1回 労働条件分科会有期雇用特別部会",
       "date": "2013/12/25",
-      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/0000033692.html",
+      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-rousei_172430.html",
       "materials": [
         {
           "name": "こちら[194KB]",
@@ -528061,7 +528349,7 @@
       "councilId": "mhlw-793",
       "name": "第1回 年金保険料の徴収体制強化等に関する専門委員会",
       "date": "2013/10/11",
-      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/0000025816.html",
+      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_161422.html",
       "materials": [
         {
           "name": "こちら[194KB]",
@@ -550444,7 +550732,7 @@
       "councilId": "mhlw-851",
       "name": "第1回 科学技術部会再生医療の安全性確保と推進に関する専門委員会",
       "date": "2012/09/26",
-      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/2r9852000002h9ie.html",
+      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127733.html",
       "materials": [
         {
           "name": "こちら[194KB]",
@@ -566354,7 +566642,7 @@
       "councilId": "mhlw-884",
       "name": "第1回 歯科口腔保健の推進に関する専門委員会ワーキンググループ",
       "date": "2011/12/27",
-      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/2r9852000001zjzy.html",
+      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127754.html",
       "materials": [
         {
           "name": "こちら[194KB]",
@@ -568783,7 +569071,7 @@
       "councilId": "mhlw-882",
       "name": "第1回 次期国民健康づくり運動プラン策定専門委員会",
       "date": "2011/11/25",
-      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/2r9852000001wfoo.html",
+      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127752.html",
       "materials": [
         {
           "name": "こちら[194KB]",
@@ -580797,7 +581085,7 @@
       "councilId": "mhlw-801",
       "name": "第1回 第3号被保険者不整合記録問題対策特別部会",
       "date": "2011/04/05",
-      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/2r98520000017wvy.html",
+      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126728.html",
       "materials": [
         {
           "name": "こちら[194KB]",
@@ -581510,7 +581798,7 @@
       "councilId": "mhlw-831",
       "name": "第1回 医薬品等制度改正検討部会",
       "date": "2011/03/22",
-      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/2r98520000015f4q.html",
+      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127718.html",
       "materials": [
         {
           "name": "こちら[194KB]",
@@ -590210,7 +590498,7 @@
       "councilId": "mhlw-834",
       "name": "第1回 感染症分科会予防接種部会ワクチン評価に関する小委員会",
       "date": "2010/08/27",
-      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/2r9852000000on69.html",
+      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127721.html",
       "materials": [
         {
           "name": "こちら[194KB]",

@@ -1,8 +1,8 @@
 # PMHub 改善・機能実装（Drop）マスタードキュメント (DROPS.md)
 
 > **最終更新**: 2026-12-06  
-> **最新 Drop**: **Drop 156**（2026-12-06 完了）  
-> **次期予定 Drop**: **Drop 157**（Track [Core-Policy-Filter]: 「重要政策会議のみ」クイック絞り込み機能、または Track [Search]）  
+> **最新 Drop**: **Drop 157**（2026-12-06 完了）  
+> **次期予定 Drop**: **Drop 158**（Track [Core-Policy-Filter]: 「重要政策会議のみ」クイック絞り込み機能、または Track [Search]）  
 > 
 > 本ドキュメントは、PMHub の継続的改善ロードマップおよび実装記録を一元管理するマスタードキュメントです。  `
 > 今後の構想テーマは **「Track（トラック）」** として管理し、着手・個別実装単位は最新連番を付与した **「Drop（ドロップ）」** として連番アーカイブします。  `
@@ -301,6 +301,7 @@ GitHub Actions で自動更新・push されたリモートの最新データ（
 | **Drop 154** | **国家サイバー統括室の会議体・開催回ワンストップ新規登録 & 品質ガード是正** | **国家サイバー統括室（`cyber.go.jp`）配下の未登録17会議体・195開催回・1,682資料を一括登録**<br>既存のサイバーセキュリティ戦略本部を除く現役7組織・終了10組織（`is_closed=1`）を内閣官房（`CAS`）配下に登録。全195開催回・末端PDF資料1,682件・スクレイピングルール（`tpl-parent-table-direct`）を連動反映し、`manual_lock=1` で保護。併せてリモート由来の2099ダミー日付（`mof-1135`）およびPPCグローバルナビ重複（`?ref=gnavi`）を是正。 | **新規17会議体・195開催回・1,682資料登録、統合10ケース＋単体14種完全合格** |
 | **Drop 155** | **デジタル庁会議体の網羅補完（ベース・レジストリ等7組織追加）& 廃止明記11会議体のクロール対象外化** | **デジタル庁（`digital.go.jp/councils`）全70会議体突合・完全整備**<br>未登録7組織（ベース・レジストリ推進有識者会合、AI・デジタル改革推進専門調査会、国・地方デジタル共通基盤推進連絡協議会・同WT、マルチステークホルダーモデル、デジタル臨時行政調査会、マイナンバー情報総点検本部）を全開催回・配付資料・スクレイピングルール含めワンストップ登録。廃止・終了明記11会議体（新規2＋既存9、`is_closed=1`）をクロール対象外化し、EBPM推進委員会（`digital-389`）を全2回へ補完是正。 | **新規7会議体・24開催回・180資料登録、廃止11組織クローズ、全10ケース+単体14種完全合格** |
 | **Drop 156** | **SNSシェア対応（URLパラメータ直リンク共有・静的OGP/Twitter Card・フッターポートフォリオ導線）** | **特定切り口URL共有・静的OGP画像自動生成・姉妹ツール相互送客の実装**<br>1. **URLパラメータ同期・復元（`docs/app.js`, `docs/index.html`, `docs/styles.css`）**: 検索語・省庁・種別・期間・並び替え・新着/ウォッチフィルタ・表示モード・統計軸・会議体展開（`council`）・開催回モーダル（`meeting`）を `URLSearchParams` + `history.replaceState` で同期・復元し、ヘッダー/モーダル/会議体/開催回の各所に直リンク「URLをコピー」ボタン＋トースト通知を配備。<br>2. **OGP / Twitter Card & 静的OGP画像生成（`scripts/generate_ogp.py`, `docs/ogp.png`）**: `summary_large_image` 等メタタグ一式を設定し、Pillowにより実統計入り1200×630px画像 `docs/ogp.png` を生成。<br>3. **フッター導線（`docs/index.html`, `docs/styles.css`）**: 制作者（`m03k0103`）と姉妹ツール（Giin、World Blocs）への外部リンクを既存デザイン準拠で追加。 | **`testing/app.test.js` 58件・`test_js_runtime.js` 全項目・統合スイート9/10ケース＋単体14種合格（ケース4は作業前`4552c44`由来既存データ2件でFAIL）** |
+| **Drop 157** | **SMEA年号単体見出し誤登録・PPCグローバルナビ重複の是正と再発防止ガード実装** | **ケース4検出の既存データ2系統の横展開クレンジング＆再発防止ガード配備**<br>1. **SMEA年号単体ゴミ会議体の却下削除 & ディスカバリー除外ガード**: `smea-160921jigyousyoukei`（`平成28年` / 2099仮日付）を含む全5件の年号単体誤抽出会議体（3開催回・3資料含む）を `rejected_councils` 登録の上削除し、`is_non_council_noise()`（`admin/discovery_modules/noise_filters.py`）に元号・西暦年単体見出し除外を追加。<br>2. **PPC `?ref=gnavi`・法改正特集重複開催回の削除 & クローラー除外ガード**: `ppc-ai_privacy`・`ppc-kondankai`・`ppc-personalinfo_kentoukai` に混入した `?ref=gnavi` / `改正個人情報保護法について` 重複開催回5件（65資料含む）を削除し、`_GENERIC_INDEX_URL_PATTERNS` へ `[?&]ref=(?:gnavi\|fnavi\|snavi\|navi)\b` を追加するとともに `PPC` 除外パターン・タイトル（DB `ministries` およびフォールバック設定双方）を拡充。<br>3. **単体テスト追加（`test_crawler_foundation.py`, `test_discover_councils.py`）＆ 統合テスト全合格復旧**。 | **年号単体5会議体・PPC重複5開催回を除去（2099日付・?ref=gnavi 0件）、全25,873開催回重複ゼロ、統合10/10ケース＋単体14/14種完全合格** |
 
 ---
 
@@ -5292,3 +5293,30 @@ python testing/run_test_suite.py --all-layers : PASSED（統合10ケース＋全
 #### 4. 今後の課題・ネクストアクション
 - `main` マージおよび GitHub Pages 反映後、本番 URL（`https://m03k0103.github.io/PMHub/`）での OGP / `ogp.png` 取得確認および将来の Cloudflare Pages 併用時の拡張検討。
 - 作業開始前 `origin/main`（`4552c44`）でケース 4 が検出した既存データ 2 件（`smea-160921jigyousyoukei-20990101-005` の仮日付、および `https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou?ref=gnavi` の会議間重複）の別枠是正。
+
+### Drop 157: SMEA年号単体見出し誤登録・PPCグローバルナビ重複の是正と再発防止ガード実装 (2026-12-06 完了)
+
+#### 1. 背景と目的
+- **統合テストスイート ケース 4 で検出された既存データ 2 件（`origin/main` `4552c44` 由来）の根本是正**:
+  1. `smea-160921jigyousyoukei-20990101-005`: 会議体名が年号見出しのみの誤抽出（`平成28年`）として新規追加され、日付未取得（`2099/01/01`）で残存していた。横展開確認により SMEA 配下に同種年号単体会議体が計 5 件存在することを確認。
+  2. `https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou?ref=gnavi`: 個人情報保護委員会（PPC）サイトのグローバルナビゲーションリンク（`?ref=gnavi` 付きの改正個人情報保護法特集ページ等）が `ppc-ai_privacy`, `ppc-kondankai`, `ppc-personalinfo_kentoukai` の 3 会議体に開催回として誤登録（計 5 開催回）され、会議間 URL 重複を引き起こしていた。
+
+#### 2. 主要な施策・修正内容
+1. **再発防止ガードの実装（`admin/discovery_modules/noise_filters.py`, `admin/crawler.py`, `admin/crawler_modules/filters.py`, SQLite DB）**:
+   - `is_non_council_noise()`（`admin/discovery_modules/noise_filters.py`）に元号・西暦年単体見出し（例: `平成28年`, `令和5年`, `2026年度`）を除外する正規表現ガードを追加。
+   - `_GENERIC_INDEX_URL_PATTERNS`（`admin/crawler.py`・`admin/crawler_modules/filters.py` 双方同期）へ汎用ナビクエリ除外パターン `[?&]ref=(?:gnavi|fnavi|snavi|navi)\b` を追加。
+   - `PPC` 除外設定（SQLite `admin_configs.ministries['PPC']` および `_FALLBACK_MINISTRY_EXCLUSIONS['PPC']` 双方）へ `exclude_url_patterns`（`personalinfo/legal/r\d+kaiseihogohou`, `kaiseihou_feature`）および `exclude_title_keywords`（`令和３年改正個人情報保護法について`, `改正個人情報保護法について`）を追加。
+2. **マスター DB クレンジング（横展開含む）と 2 系統 JSON 同期（`admin/pmhub.db` → `admin/db/export_data.py`）**:
+   - SMEA 年号単体誤登録会議体 5 件（`smea-160921jigyousyoukei`, `smea-seichoken`, `smea-190424smartsme`, `smea-170606smartsme`, `smea-180620smartsme`）を `rejected_councils` へ登録（計 515 件）の上、会議体 5 件・配下開催回 3 件・配付資料 3 件を削除。
+   - PPC グローバルナビ・法改正特集誤登録開催回 5 件（`ppc-ai_privacy-20260826-s04`, `ppc-ai_privacy-20260407-s03`, `ppc-ai_privacy-20251125-003`, `ppc-kondankai-20260407-s01`, `ppc-personalinfo_kentoukai-20260407-s08`、配付資料 65 件）を削除し、対象 3 会議体の `past_year_count` を再計算。
+   - `admin/db/export_data.py` により `docs/data.json`, `docs/data_archive.json`, `admin/admin_data.json`, `admin/rejected_councils.json` を同時更新（1,938 会議体・25,873 開催回）。
+3. **単体テストの追加（`testing/test_crawler_foundation.py`, `testing/test_discover_councils.py`）**:
+   - `?ref=gnavi` URL および PPC 法改正特集ページ除外の検証を追加（`test_crawler_foundation.py` 計 12 件合格）。
+   - `is_non_council_noise()` の元号・西暦年単体見出し除外検証を追加（`test_discover_councils.py` 計 10 件合格）。
+
+#### 3. 達成された指標・成果
+- **データ整合性復旧**: `2099/01/01` 未確定日付 **0 件**、`?ref=gnavi` 開催回 **0 件**、全 1,938 会議体・25,873 開催回で重複・康煕部首 **0 件**。
+- **統合テストスイート（`testing/run_test_suite.py --all-layers`）**: 統合 10/10 ケース（ケース 4 含む）＋単体 14/14 種すべて完全合格。
+
+#### 4. 今後の課題・ネクストアクション
+- 次回 Daily / Weekly / Monthly 定時クロールにて、追加した除外パターンと年号単体見出しガードにより同種誤抽出が再発しないことを継続監視する。
