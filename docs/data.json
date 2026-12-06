@@ -740,6 +740,14 @@
       "hexColor": "#10b981",
       "newsPortals": [
         {
+          "url": "https://www.meti.go.jp/shingikai/index.html",
+          "type": "news_feed"
+        },
+        {
+          "url": "https://www.meti.go.jp/shingikai/information/index.html",
+          "type": "news_feed"
+        },
+        {
           "url": "https://www.meti.go.jp/press/index.html",
           "type": "news_feed"
         }
@@ -797,6 +805,10 @@
       ],
       "hexColor": "#475569",
       "newsPortals": [
+        {
+          "url": "https://www.chusho.meti.go.jp/rss/index.xml",
+          "type": "rss"
+        },
         {
           "url": "https://www.chusho.meti.go.jp/kai/index.html",
           "type": "news_feed"

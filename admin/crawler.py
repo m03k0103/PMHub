@@ -652,8 +652,28 @@ _FALLBACK_HOST_RATE_LIMITS = {
     "cas.go.jp": 1.0,
     "www.kantei.go.jp": 1.0,
     "kantei.go.jp": 1.0,
-    "www.meti.go.jp": 1.5,
-    "meti.go.jp": 1.5,
+    "www.meti.go.jp": 8.0,
+    "meti.go.jp": 8.0,
+    "www.chusho.meti.go.jp": 6.0,
+    "chusho.meti.go.jp": 6.0,
+    "www.enecho.meti.go.jp": 6.0,
+    "enecho.meti.go.jp": 6.0,
+    "www.egc.meti.go.jp": 6.0,
+    "egc.meti.go.jp": 6.0,
+}
+
+_FALLBACK_HOST_MAX_COUNCILS_PER_RUN = {
+    "www.meti.go.jp": 3,
+    "www.chusho.meti.go.jp": 3,
+    "www.enecho.meti.go.jp": 3,
+    "www.egc.meti.go.jp": 2,
+}
+
+_FALLBACK_HOST_MAX_SUBPAGES_PER_COUNCIL = {
+    "www.meti.go.jp": 2,
+    "www.chusho.meti.go.jp": 2,
+    "www.enecho.meti.go.jp": 2,
+    "www.egc.meti.go.jp": 2,
 }
 
 
@@ -684,6 +704,8 @@ MINISTRY_DOMAINS = {}
 _OTHER_MINISTRY_DOMAINS_MAP = {}
 MINISTRY_NEWS_PORTALS = {}
 _MINISTRY_EXCLUSIONS_MAP = {}
+HOST_MAX_COUNCILS_PER_RUN = dict(_FALLBACK_HOST_MAX_COUNCILS_PER_RUN)
+HOST_MAX_SUBPAGES_PER_COUNCIL = dict(_FALLBACK_HOST_MAX_SUBPAGES_PER_COUNCIL)
 
 # Drop 96: フォールバック用省庁別除外設定
 _FALLBACK_MINISTRY_EXCLUSIONS = {
@@ -833,6 +855,20 @@ def load_ministry_and_host_configs_from_db(db_path=None, data=None):
             for h_key, h_val in hr_limits.items():
                 if isinstance(h_val, (int, float)) and h_val >= 0.35:
                     HOST_RATE_LIMITS[str(h_key).lower().strip()] = float(h_val)
+        hm_councils = crawler_cfg.get("host_max_councils_per_run")
+        if isinstance(hm_councils, dict) and hm_councils:
+            HOST_MAX_COUNCILS_PER_RUN.clear()
+            HOST_MAX_COUNCILS_PER_RUN.update(_FALLBACK_HOST_MAX_COUNCILS_PER_RUN)
+            for h_key, h_val in hm_councils.items():
+                if isinstance(h_val, int) and h_val >= 1:
+                    HOST_MAX_COUNCILS_PER_RUN[str(h_key).lower().strip()] = int(h_val)
+        hm_subpages = crawler_cfg.get("host_max_subpages_per_council")
+        if isinstance(hm_subpages, dict) and hm_subpages:
+            HOST_MAX_SUBPAGES_PER_COUNCIL.clear()
+            HOST_MAX_SUBPAGES_PER_COUNCIL.update(_FALLBACK_HOST_MAX_SUBPAGES_PER_COUNCIL)
+            for h_key, h_val in hm_subpages.items():
+                if isinstance(h_val, int) and h_val >= 1:
+                    HOST_MAX_SUBPAGES_PER_COUNCIL[str(h_key).lower().strip()] = int(h_val)
 
     # Drop 99: scraping_rules から material_dir_prefix_map をロード
     new_dir_prefix_map = {}
@@ -1283,13 +1319,84 @@ _MINISTRY_EXCLUSIONS_MAP = {k: dict(v) for k, v in _FALLBACK_MINISTRY_EXCLUSIONS
 load_ministry_and_host_configs_from_db()
 
 def _get_host_interval(host):
-    """ホストごとの適正アクセス間隔（秒）を取得する（CR-49）"""
+    """ホストごとの適正アクセス間隔（秒）を取得する（CR-49: 完全一致および最長ドメインサフィックス優先）"""
     if not host:
         return _DEFAULT_HOST_INTERVAL
-    for domain, interval in HOST_RATE_LIMITS.items():
-        if host == domain or host.endswith('.' + domain):
+    if host in HOST_RATE_LIMITS:
+        return HOST_RATE_LIMITS[host]
+    for domain, interval in sorted(HOST_RATE_LIMITS.items(), key=lambda kv: len(kv[0]), reverse=True):
+        if host.endswith('.' + domain):
             return interval
     return _DEFAULT_HOST_INTERVAL
+
+
+def _get_host_subpage_budget(url_or_host):
+    """WAF厳格ホストにおける1会議体あたり最大サブページ探索件数を取得する"""
+    host = _normalize_waf_host(url_or_host)
+    if not host or not HOST_MAX_SUBPAGES_PER_COUNCIL:
+        return None
+    if host in HOST_MAX_SUBPAGES_PER_COUNCIL:
+        return HOST_MAX_SUBPAGES_PER_COUNCIL[host]
+    for domain, limit in sorted(HOST_MAX_SUBPAGES_PER_COUNCIL.items(), key=lambda kv: len(kv[0]), reverse=True):
+        if host.endswith('.' + domain):
+            return limit
+    return None
+
+
+def apply_host_rotation_budget(targets, crawl_statuses=None, host_budgets=None):
+    """
+    WAF厳格ホストごとに1実行あたりの最大巡回会議体数を制限し、
+    前回クロール時刻 (lastAttempt) が古い順（未巡回優先）で分割ローテーション選出する。
+    """
+    if not targets or not isinstance(host_budgets, dict) or not host_budgets:
+        return list(targets or [])
+
+    norm_budgets = {
+        str(k).lower().strip(): int(v)
+        for k, v in host_budgets.items()
+        if k and isinstance(v, (int, float)) and int(v) >= 1
+    }
+    if not norm_budgets:
+        return list(targets)
+
+    statuses = crawl_statuses if isinstance(crawl_statuses, dict) else {}
+
+    def _match_budget_key(target):
+        host = _normalize_waf_host(target.get("url") or target.get("officialUrl") or "")
+        if not host:
+            return None
+        if host in norm_budgets:
+            return host
+        for domain in sorted(norm_budgets.keys(), key=len, reverse=True):
+            if host.endswith('.' + domain):
+                return domain
+        return None
+
+    indices_by_bkey = {}
+    unbudgeted_indices = set()
+    for idx, t in enumerate(targets):
+        bkey = _match_budget_key(t)
+        if bkey is None:
+            unbudgeted_indices.add(idx)
+        else:
+            indices_by_bkey.setdefault(bkey, []).append(idx)
+
+    allowed_indices = set(unbudgeted_indices)
+    for bkey, idx_list in indices_by_bkey.items():
+        budget = norm_budgets[bkey]
+        if len(idx_list) <= budget:
+            allowed_indices.update(idx_list)
+        else:
+            ranked = sorted(
+                idx_list,
+                key=lambda i: (
+                    str((statuses.get(targets[i].get("id"), {}) or {}).get("lastAttempt") or ""),
+                    i,
+                )
+            )
+            allowed_indices.update(ranked[:budget])
+
+    return [t for idx, t in enumerate(targets) if idx in allowed_indices]
 
 def _rate_limit_host(host):
     """
@@ -2723,6 +2830,10 @@ def _crawl_subpages(target_url, html, rule, quirk_note, pdf_pattern, existing_ur
             max_recent=recheck_recent,
             full_check=full_check
         )
+        sub_budget = _get_host_subpage_budget(target_url)
+        if sub_budget and len(target_subpages) > sub_budget:
+            print(f"   [WAF負荷抑制] 厳格ホスト上限により今回探索サブページを最新 {sub_budget} 件へ制限 (候補 {len(target_subpages)} 件)")
+            target_subpages = target_subpages[:sub_budget]
         if inc_stats["skipped_known"] > 0 or inc_stats["unvisited"] > 0:
             print(f"   [差分巡回探索キュー ({quirk_note})] 探索対象候補: 計 {inc_stats['total_targets']} 件 (未訪問候補 {inc_stats['unvisited']} 件, 更新確認 {inc_stats['recent_update']} 件) / 既登録スキップ {inc_stats['skipped_known']} 件")
         else:
@@ -4757,6 +4868,20 @@ def run_meeting_crawler(
         # data.json を読み込み（ステータス更新用）
         data = load_data_json(DATA_JSON_FILE)
 
+        # WAF厳格ホストの分割ローテーション上限適用（設定が存在する場合のみ古い順に選出）
+        crawler_cfg_rot = data.get("crawlerConfig") if isinstance(data, dict) else None
+        host_budgets = crawler_cfg_rot.get("host_max_councils_per_run") if isinstance(crawler_cfg_rot, dict) else None
+        if isinstance(host_budgets, dict) and host_budgets:
+            rotated_targets = apply_host_rotation_budget(
+                CRAWL_TARGETS,
+                crawl_statuses=(data.get("crawlStatus") or {}),
+                host_budgets=host_budgets,
+            )
+            if len(rotated_targets) < len(CRAWL_TARGETS):
+                deferred_cnt = len(CRAWL_TARGETS) - len(rotated_targets)
+                CRAWL_TARGETS = rotated_targets
+                emit(f"[WAF分割ローテーション] WAF厳格ホストの上限設定に基づき {len(CRAWL_TARGETS)} 件を今回対象とし、{deferred_cnt} 件を次回巡回へ繰り越しました。")
+
         # Drop 76 (要件3) & Drop 81 & Drop 138 & Drop 149: 前回のクロールで付与された新着フラグをリセット
         # (ただし前回クロール時刻より後にディスカバリーで新規追加された会議体は保護。部分クロール・階層限定クロール時は対象会議体のみリセット)
         prev_last_crawl = str(data.get("lastCrawlTime") or "").replace("-", "/")
@@ -5135,7 +5260,7 @@ def resolve_news_portal_urls(portal_def):
     url = portal_def["url"]
     ptype = portal_def.get("type", "news_feed")
 
-    if ptype in ("news_feed", "mhlw_indexshingi"):
+    if ptype in ("news_feed", "mhlw_indexshingi", "rss"):
         return [url]
 
     html = fetch_url(url, timeout=10)
@@ -5276,7 +5401,87 @@ def extract_news_date_with_year(text, base_year="2026"):
 
 
 def extract_news_items_from_html(html, page_url, ministry_code, ptype, since_date=None):
-    """HTMLから会議関連のニュース記事を抽出（Drop 68 / Drop 133 / Drop 134）"""
+    """HTMLまたはRSS/RDFフィードから会議関連のニュース記事を抽出（Drop 68 / Drop 133 / Drop 134）"""
+    if ptype == "rss":
+        import xml.etree.ElementTree as ET
+        import email.utils as _email_utils
+
+        rss_keywords = ["審議会", "検討会", "部会", "委員会", "懇談会", "ワーキング", "タスクフォース", "分科会", "研究会", "有識者会議"]
+        rss_nav_excludes = ["トップページ", "目次", "プライバシーポリシー", "アクセシビリティ", "リンク集", "免責事項", "採用", "公募", "人事異動", "の委員について", "委員の任命", "委員の選任", "委員について"]
+        rss_base_year = since_date[:4] if (since_date and len(since_date) >= 4 and since_date[:4].isdigit()) else str(datetime.now().year)
+        rss_items = []
+        seen_rss_urls = set()
+
+        def _parse_rss_date(raw_dt_str):
+            s = str(raw_dt_str or "").strip()
+            if not s:
+                return ""
+            iso_m = re.match(r'^(\d{4})[-/](\d{1,2})[-/](\d{1,2})', s)
+            if iso_m:
+                return f"{int(iso_m.group(1)):04d}/{int(iso_m.group(2)):02d}/{int(iso_m.group(3)):02d}"
+            try:
+                dt_obj = _email_utils.parsedate_to_datetime(s)
+                if dt_obj:
+                    return dt_obj.strftime("%Y/%m/%d")
+            except Exception:
+                pass
+            return extract_news_date_with_year(s, rss_base_year)
+
+        entries = []
+        try:
+            root = ET.fromstring((html or "").strip())
+            for elem in root.iter():
+                local = elem.tag.rsplit("}", 1)[-1].lower()
+                if local in ("item", "entry"):
+                    title_txt = ""
+                    link_href = ""
+                    date_raw = ""
+                    for ch in elem:
+                        c_tag = ch.tag.rsplit("}", 1)[-1].lower()
+                        if c_tag == "title" and not title_txt:
+                            title_txt = (ch.text or "").strip()
+                        elif c_tag == "link" and not link_href:
+                            link_href = (ch.text or "").strip() or (ch.attrib.get("href") or "").strip()
+                        elif c_tag in ("date", "pubdate", "updated", "published") and not date_raw:
+                            date_raw = (ch.text or "").strip()
+                    if title_txt and link_href:
+                        entries.append((title_txt, link_href, date_raw))
+        except Exception:
+            for m_item in re.finditer(r'<(?:item|entry)\b[^>]*>(.*?)</(?:item|entry)>', html or "", re.S | re.I):
+                blk = m_item.group(1)
+                tm = re.search(r'<title[^>]*>(.*?)</title>', blk, re.S | re.I)
+                lm = re.search(r'<link[^>]*href=["\']([^"\']+)["\']|<link[^>]*>(.*?)</link>', blk, re.S | re.I)
+                dm = re.search(r'<(?:dc:date|pubDate|updated|published)[^>]*>(.*?)</(?:dc:date|pubDate|updated|published)>', blk, re.S | re.I)
+                t_val = re.sub(r'<[^>]+>', '', tm.group(1)).strip() if tm else ""
+                l_val = (lm.group(1) or lm.group(2) or "").strip() if lm else ""
+                d_val = dm.group(1).strip() if dm else ""
+                if t_val and l_val:
+                    entries.append((t_val, l_val, d_val))
+
+        for raw_title, raw_link, raw_date in entries:
+            text = normalize_text(raw_title)
+            if not text or not raw_link:
+                continue
+            if not (any(kw in text for kw in rss_keywords) or any(re.search(p, text) for p in [r'第\s*\d+\s*回', r'開催', r'配付資料', r'議事録', r'議事次第'])):
+                continue
+            if any(nav in text for nav in rss_nav_excludes):
+                continue
+            full_url = urllib.parse.urljoin(page_url, raw_link)
+            if full_url in seen_rss_urls:
+                continue
+            item_date = _parse_rss_date(raw_date) or extract_news_date_with_year(text, rss_base_year)
+            if since_date and (not item_date or item_date < since_date):
+                continue
+            seen_rss_urls.add(full_url)
+            rss_items.append({
+                "title": text,
+                "url": full_url,
+                "date": item_date,
+                "is_shingi_index": False,
+                "ministry": ministry_code
+            })
+        return rss_items
+
     soup = BeautifulSoup(html, "html.parser")
     items = []
 

@@ -802,6 +802,56 @@ class TestCrawlerIncremental(unittest.TestCase):
         self.assertIn("fsa-quantum_finance", data["scrapingRules"])
         self.assertIn("fsa-quantum_finance", detected_to_crawl)
 
+    def test_extract_news_items_from_rss_rdf_and_atom(self):
+        """RSS 1.0 (RDF) / RSS 2.0 / Atom フィードから会議関連アイテムが抽出・日付フィルタされること"""
+        rdf_xml = """<?xml version="1.0" encoding="utf-8"?>
+        <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+                 xmlns:dc="http://purl.org/dc/elements/1.1/"
+                 xmlns="http://purl.org/rss/1.0/">
+          <channel rdf:about="https://www.chusho.meti.go.jp/">
+            <title>中小企業庁</title>
+          </channel>
+          <item rdf:about="https://www.chusho.meti.go.jp/koukai/shingikai/soukai/042.html">
+            <title>第42回中小企業政策審議会を開催しました</title>
+            <link>https://www.chusho.meti.go.jp/koukai/shingikai/soukai/042.html</link>
+            <dc:date>2026-12-05T10:00:00+09:00</dc:date>
+          </item>
+          <item rdf:about="https://www.chusho.meti.go.jp/other/hojokin.html">
+            <title>補助金の公募を開始しました</title>
+            <link>https://www.chusho.meti.go.jp/other/hojokin.html</link>
+            <dc:date>2026-12-05T10:00:00+09:00</dc:date>
+          </item>
+          <item rdf:about="https://www.chusho.meti.go.jp/koukai/kenkyukai/old/001.html">
+            <title>第1回古い検討会を開催しました</title>
+            <link>https://www.chusho.meti.go.jp/koukai/kenkyukai/old/001.html</link>
+            <dc:date>2026-11-01T10:00:00+09:00</dc:date>
+          </item>
+        </rdf:RDF>
+        """
+        rss_url = "https://www.chusho.meti.go.jp/rss/index.xml"
+        self.assertEqual(crawler.resolve_news_portal_urls({"url": rss_url, "type": "rss"}), [rss_url])
+
+        items = crawler.extract_news_items_from_html(rdf_xml, rss_url, "SMEA", "rss", since_date="2026/12/01")
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["url"], "https://www.chusho.meti.go.jp/koukai/shingikai/soukai/042.html")
+        self.assertEqual(items[0]["date"], "2026/12/05")
+
+        atom_xml = """<?xml version="1.0" encoding="utf-8"?>
+        <feed xmlns="http://www.w3.org/2005/Atom">
+          <entry>
+            <title>AIガバナンス検討会 第5回配付資料</title>
+            <link href="/shingikai/ai/005.html" />
+            <updated>2026-12-06T09:00:00+09:00</updated>
+          </entry>
+        </feed>
+        """
+        atom_items = crawler.extract_news_items_from_html(
+            atom_xml, "https://www.meti.go.jp/feed.xml", "METI", "rss", since_date="2026/12/01"
+        )
+        self.assertEqual(len(atom_items), 1)
+        self.assertEqual(atom_items[0]["url"], "https://www.meti.go.jp/shingikai/ai/005.html")
+        self.assertEqual(atom_items[0]["date"], "2026/12/06")
+
 
 if __name__ == '__main__':
     unittest.main()
