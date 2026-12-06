@@ -25,9 +25,12 @@ class TestWafResilience(unittest.TestCase):
 
     def test_dynamic_host_interval(self):
         """CR-49: ドメイン別動的レートリミットが正しく解決されるか検証"""
-        self.assertEqual(crawler._get_host_interval("www.meti.go.jp"), 1.5)
-        self.assertEqual(crawler._get_host_interval("meti.go.jp"), 1.5)
-        self.assertEqual(crawler._get_host_interval("sub.meti.go.jp"), 1.5)
+        self.assertEqual(crawler._get_host_interval("www.meti.go.jp"), 8.0)
+        self.assertEqual(crawler._get_host_interval("meti.go.jp"), 8.0)
+        self.assertEqual(crawler._get_host_interval("sub.meti.go.jp"), 8.0)
+        self.assertEqual(crawler._get_host_interval("www.chusho.meti.go.jp"), 6.0)
+        self.assertEqual(crawler._get_host_interval("www.enecho.meti.go.jp"), 6.0)
+        self.assertEqual(crawler._get_host_interval("www.egc.meti.go.jp"), 6.0)
         self.assertEqual(crawler._get_host_interval("www.mhlw.go.jp"), 0.5)
         self.assertEqual(crawler._get_host_interval("www.cao.go.jp"), 0.5)
         self.assertEqual(crawler._get_host_interval(""), 0.5)
@@ -481,6 +484,30 @@ class TestWafResilience(unittest.TestCase):
         # 通常の取得失敗はインクリメントされること
         crawler.update_crawl_status(data, "meti-sample", None, "WAF 202 Challenge: https://www.meti.go.jp/test.html")
         self.assertEqual(data["councils"][0]["crawlStatus"]["consecutiveFailures"], 3)
+
+    def test_apply_host_rotation_budget_selects_oldest_first(self):
+        """WAF厳格ホストの分割ローテーション選出で前回巡回が古い/未巡回の会議体が優先選出され、他ホストは無傷であること"""
+        targets = [
+            {"id": "meti-new", "url": "https://www.meti.go.jp/a.html"},
+            {"id": "mhlw-1", "url": "https://www.mhlw.go.jp/a.html"},
+            {"id": "meti-old", "url": "https://www.meti.go.jp/b.html"},
+            {"id": "meti-never", "url": "https://www.meti.go.jp/c.html"},
+            {"id": "meti-mid", "url": "https://www.meti.go.jp/d.html"},
+            {"id": "smea-1", "url": "https://www.chusho.meti.go.jp/a.html"},
+            {"id": "smea-2", "url": "https://www.chusho.meti.go.jp/b.html"},
+        ]
+        statuses = {
+            "meti-new": {"lastAttempt": "2026-12-05 10:00:00"},
+            "meti-old": {"lastAttempt": "2026-11-20 10:00:00"},
+            "meti-mid": {"lastAttempt": "2026-12-01 10:00:00"},
+            "smea-1": {"lastAttempt": "2026-12-05 01:00:00"},
+            "smea-2": {"lastAttempt": "2026-11-15 01:00:00"},
+        }
+        budgets = {"www.meti.go.jp": 2, "www.chusho.meti.go.jp": 1}
+        selected = crawler.apply_host_rotation_budget(targets, crawl_statuses=statuses, host_budgets=budgets)
+        selected_ids = [t["id"] for t in selected]
+        # mhlw-1（上限外）は維持、meti は未巡回と最古の2件、smea は最古の1件のみ選出
+        self.assertEqual(selected_ids, ["mhlw-1", "meti-old", "meti-never", "smea-2"])
 
 
 if __name__ == '__main__':

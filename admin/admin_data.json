@@ -28836,10 +28836,14 @@
       "cas.go.jp": 1.0,
       "www.kantei.go.jp": 1.0,
       "kantei.go.jp": 1.0,
-      "www.meti.go.jp": 1.5,
-      "meti.go.jp": 1.5,
-      "www.chusho.meti.go.jp": 2.0,
-      "chusho.meti.go.jp": 2.0
+      "www.meti.go.jp": 8.0,
+      "meti.go.jp": 8.0,
+      "www.chusho.meti.go.jp": 6.0,
+      "chusho.meti.go.jp": 6.0,
+      "www.enecho.meti.go.jp": 6.0,
+      "enecho.meti.go.jp": 6.0,
+      "www.egc.meti.go.jp": 6.0,
+      "egc.meti.go.jp": 6.0
     },
     "ministryLastCrawlTime": {
       "CAO": "2026/12/04 10:32",
@@ -28959,6 +28963,18 @@
       "mhlw-2883": "2026/12/04 10:32",
       "fsa-kigyou_kaikei_shingi": "2026/12/04 10:32",
       "fsa-kigyou_hoshou_bukai": "2026/12/04 10:32"
+    },
+    "host_max_councils_per_run": {
+      "www.meti.go.jp": 3,
+      "www.chusho.meti.go.jp": 3,
+      "www.enecho.meti.go.jp": 3,
+      "www.egc.meti.go.jp": 2
+    },
+    "host_max_subpages_per_council": {
+      "www.meti.go.jp": 2,
+      "www.chusho.meti.go.jp": 2,
+      "www.enecho.meti.go.jp": 2,
+      "www.egc.meti.go.jp": 2
     }
   },
   "rejectedCouncils": [
