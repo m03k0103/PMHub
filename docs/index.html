@@ -8,6 +8,26 @@
   <meta name="description"
     content="PM-HUBでは、各省庁の審議会・検討会等の会議情報をリアルタイムに集約し、配布資料や議事録へのダイレクトリンク、AIによる要約をワンストップで提供する情報収集ポータルです。資料の検索、分析、監視を効率化し、政策決定プロセスの透明性を高めます。" />
   <meta name="keywords" content="政策会議ウォッチ, PMHub, 審議会, 諮問会議, 議事録, 政府配布資料" />
+  <link rel="canonical" href="https://m03k0103.github.io/PMHub/" />
+
+  <!-- Open Graph / Twitter Card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="政策会議ウォッチ (PMHub)" />
+  <meta property="og:title" content="政策会議ウォッチ | 日本政府 各種会議・配付資料 集約ポータル" />
+  <meta property="og:description"
+    content="全21省庁の審議会・検討会・有識者会議の開催情報と配付資料・議事録への一次ソース直リンクを横断検索・可視化する静的ポータル。" />
+  <meta property="og:url" content="https://m03k0103.github.io/PMHub/" />
+  <meta property="og:image" content="https://m03k0103.github.io/PMHub/ogp.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="政策会議ウォッチ (PMHub) - 日本政府 各種会議・配付資料 集約ポータル" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="政策会議ウォッチ | 日本政府 各種会議・配付資料 集約ポータル" />
+  <meta name="twitter:description"
+    content="全21省庁の審議会・検討会・有識者会議の開催情報と配付資料・議事録への一次ソース直リンクを横断検索・可視化。" />
+  <meta name="twitter:image" content="https://m03k0103.github.io/PMHub/ogp.png" />
+
   <meta http-equiv="Content-Security-Policy"
     content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self'; form-action 'self';" />
 
@@ -33,7 +53,7 @@
   <meta http-equiv="Expires" content="0" />
 
   <!-- Custom Styles -->
-  <link rel="stylesheet" href="styles.css?v=20261102" />
+  <link rel="stylesheet" href="styles.css?v=20261206" />
 </head>
 
 <body>
@@ -96,6 +116,14 @@
 
       <!-- Right Header Actions -->
       <div class="header-actions" style="display:flex; align-items:center; gap:0.5rem;">
+        <button class="btn-share-url" id="copyShareUrlBtn" type="button" title="現在の表示状態のURLをコピー">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+          </svg>
+          <span class="btn-share-label">URLをコピー</span>
+        </button>
         <button class="btn-theme-toggle" id="themeToggleBtn" title="ダーク / ライト表示切り替え">
           <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
             stroke-width="2">
@@ -557,19 +585,33 @@
 
   <!-- PAGE BOTTOM FOOTER WITH DATA EXPORT -->
   <footer class="site-footer">
-    <div class="container footer-flex">
-      <div class="footer-info">
-        <span>政策会議ウォッチ (PM-HUB) &bull; 日本政府全21省庁・審議会集約ポータル</span>
+    <div class="container">
+      <div class="footer-flex">
+        <div class="footer-info">
+          <span>政策会議ウォッチ (PM-HUB) &bull; 日本政府全21省庁・審議会集約ポータル</span>
+        </div>
+        <div class="footer-actions">
+          <button class="btn-export-data" id="exportDataBtn" title="全検索結果をJSON/CSV出力">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>データ出力 (JSON / CSV)</span>
+          </button>
+        </div>
       </div>
-      <div class="footer-actions">
-        <button class="btn-export-data" id="exportDataBtn" title="全検索結果をJSON/CSV出力">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-            <polyline points="7 10 12 15 17 10" />
-            <line x1="12" y1="15" x2="12" y2="3" />
-          </svg>
-          <span>データ出力 (JSON / CSV)</span>
-        </button>
+      <div class="footer-portfolio-bar">
+        <div class="footer-portfolio-group">
+          <span class="footer-portfolio-label">制作者</span>
+          <a href="https://github.com/m03k0103" target="_blank" rel="noopener noreferrer" class="footer-link">m03k0103</a>
+        </div>
+        <span class="footer-divider" aria-hidden="true">/</span>
+        <div class="footer-portfolio-group">
+          <span class="footer-portfolio-label">関連ツール</span>
+          <a href="https://github.com/m03k0103/Giin" target="_blank" rel="noopener noreferrer" class="footer-link">Giin<span class="footer-link-desc">（国会議員 属性データ可視化ダッシュボード）</span></a>
+          <a href="https://github.com/m03k0103/world-blocs" target="_blank" rel="noopener noreferrer" class="footer-link">World Blocs<span class="footer-link-desc">（国際枠組み・条約・同盟の可視化比較プラットフォーム）</span></a>
+        </div>
       </div>
     </div>
   </footer>
@@ -630,7 +672,15 @@
       </div>
 
       <div class="modal-footer">
-        <button class="btn-secondary" id="copyCitationBtn">
+        <button class="btn-secondary" id="copyModalShareUrlBtn" type="button" title="この開催回を開く直リンクURLをコピー">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+          </svg>
+          URLをコピー
+        </button>
+        <button class="btn-secondary" id="copyCitationBtn" type="button">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
             <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
@@ -655,7 +705,7 @@
   <div class="toast-container" id="toastContainer"></div>
 
   <!-- Scripts -->
-  <script src="app.js?v=20261122"></script>
+  <script src="app.js?v=20261206"></script>
 </body>
 
 </html>
