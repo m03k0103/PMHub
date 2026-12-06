@@ -591,6 +591,7 @@ _GENERIC_INDEX_URL_PATTERNS = re.compile(
     r'meibo(?:\.html|/)?$|'
     r'_backno(?:\.html|/)?$|'
     r'index_backno(?:\.html|/)?$|'
+    r'index_log\d*\.html?$|'
     r'backnumber(?:\.html|/)?$|'
     r'b_menu/b004\.htm|'
     r'kaisai_yotei(?:/index\.html)?$|'
@@ -4460,14 +4461,10 @@ def sync_new_meetings_from_crawl(data, target, scraped_item):
         if is_parent_url and not clean_materials_list:
             continue
 
-        # 開催日未確認（2099/01/01）の場合の厳格ガード（資料0件・回次なしまたはジェネリックタイトルは登録禁止）
+        # 開催日未確認（2099/01/01）の場合の厳格ガード（Case 4 準拠: 2099プレースホルダー日付の新規開催回を自動登録しない）
         if is_date_unconfirmed:
-            if not clean_materials_list or not sess_nums:
-                continue
-            if is_generic_title_text(sub_title) or any(kw in sub_title for kw in COMMON_NAV_KEYWORDS) or any(kw in sub_title for kw in ORGANIZATION_DOC_KEYWORDS):
-                continue
-            if any(kw in sub_title for kw in ['現在の会議', '年度', '関連', 'ニュース', '利用について', 'カメラ']):
-                continue
+            print(f"  ⏭️ [日付未確認スキップ] {sub_title} ({sub_url}): 開催日を特定できないため新規登録を見送りました。")
+            continue
 
         # 配付資料0件の場合の厳格ガード（AGENTS.md 第11条・第12条: 資料なし非会議ページの誤登録遮断）
         if not clean_materials_list:
@@ -4597,10 +4594,10 @@ def update_crawl_status(data, council_id, scraped_item, failure_reason=None):
             prev_failures = prev_status.get("consecutiveFailures", 0)
 
             if scraped_item is None:
-                # fetch自体が失敗（ホスト単位WAFサーキットブレーカーによる事前スキップ時は連続失敗回数を水増ししない）
+                # fetch自体が失敗（ホスト単位WAFサーキットブレーカーによる事前スキップ時は連続失敗回数およびlastAttemptを維持し次回優先ローテーション）
                 is_waf_skip = str(failure_reason or "").startswith("WAF Blocked Skip")
                 council["crawlStatus"] = {
-                    "lastAttempt": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+                    "lastAttempt": prev_status.get("lastAttempt", "") if is_waf_skip else datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
                     "result": "failed",
                     "resultReason": failure_reason or "Fetch failed",
                     "extractionMethod": "none",

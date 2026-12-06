@@ -1,5 +1,5 @@
 {
-  "lastCrawlTime": "2026/12/06 17:02",
+  "lastCrawlTime": "2026/12/06 18:06",
   "scrapingRuleTemplates": {
     "tpl-general-round-subpage": {
       "subpage_discovery_pattern": "(?:dai\\d+|\\d+kai|kaisai|gijisidai|gijiroku|haifu|session|meeting|\\b\\d{3,4}\\.html|\\d{2,3}/(?:index\\.html)?)",
@@ -8958,7 +8958,7 @@
       "manualLockActive": true
     },
     "anre-1746": {
-      "lastAttempt": "2026-12-06 17:00:53",
+      "lastAttempt": "2026-12-06 18:04:50",
       "result": "success",
       "resultReason": "開催回 1 件を検出（資料・日付完備）",
       "extractionMethod": "rule",
@@ -8969,7 +8969,7 @@
       "manualLockActive": false
     },
     "anre-1747": {
-      "lastAttempt": "2026-12-06 17:01:06",
+      "lastAttempt": "2026-12-06 18:05:13",
       "result": "success",
       "resultReason": "開催回 1 件を検出（資料・日付完備）",
       "extractionMethod": "rule",
@@ -8980,7 +8980,7 @@
       "manualLockActive": false
     },
     "anre-1748": {
-      "lastAttempt": "2026-12-06 17:01:10",
+      "lastAttempt": "2026-12-06 18:05:31",
       "result": "success",
       "resultReason": "開催回 1 件を検出（資料・日付完備）",
       "extractionMethod": "rule",
@@ -9464,11 +9464,11 @@
       "manualLockActive": false
     },
     "anre-souene_kihon_seisaku": {
-      "lastAttempt": "2026-12-06 17:01:04",
+      "lastAttempt": "2026-12-06 18:05:04",
       "result": "success",
-      "resultReason": "開催回 5 件を検出（資料・日付完備）",
+      "resultReason": "開催回 2 件を検出（資料・日付完備）",
       "extractionMethod": "rule",
-      "materialsCount": 226,
+      "materialsCount": 208,
       "datesCount": 5,
       "failureReason": "",
       "consecutiveFailures": 0,
@@ -18836,18 +18836,18 @@
       "manualLockActive": false
     },
     "meti-1664": {
-      "lastAttempt": "2026-12-06 17:01:45",
+      "lastAttempt": "2026-12-06 18:05:55",
       "result": "failed",
       "resultReason": "WAF 202 Challenge: https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/index.html",
       "extractionMethod": "none",
       "materialsCount": 0,
       "datesCount": 0,
       "failureReason": "WAF 202 Challenge: https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/index.html",
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "manualLockActive": true
     },
     "meti-1666": {
-      "lastAttempt": "2026-12-06 17:02:04",
+      "lastAttempt": "2026-12-06 18:06:42",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -18858,7 +18858,7 @@
       "manualLockActive": true
     },
     "meti-1673": {
-      "lastAttempt": "2026-12-06 17:02:03",
+      "lastAttempt": "2026-12-06 18:06:41",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.meti.go.jp)",
       "extractionMethod": "none",
@@ -19122,11 +19122,11 @@
       "manualLockActive": true
     },
     "meti-denryoku_gas_kanshi": {
-      "lastAttempt": "2026-12-06 17:01:58",
+      "lastAttempt": "2026-12-06 18:06:36",
       "result": "success",
-      "resultReason": "開催回 32 件を検出（資料・日付完備）",
+      "resultReason": "開催回 28 件を検出（資料・日付完備）",
       "extractionMethod": "rule",
-      "materialsCount": 749,
+      "materialsCount": 349,
       "datesCount": 5,
       "failureReason": "",
       "consecutiveFailures": 0,
@@ -19210,7 +19210,7 @@
       "manualLockActive": true
     },
     "meti-sankoshin_chiteki_zaisan": {
-      "lastAttempt": "2026-12-06 17:02:04",
+      "lastAttempt": "2026-12-06 18:06:42",
       "result": "success",
       "resultReason": "開催回 40 件を検出（資料・日付完備）",
       "extractionMethod": "rule",
@@ -28659,7 +28659,7 @@
       "manualLockActive": false
     },
     "smea-1306": {
-      "lastAttempt": "2026-12-06 17:00:19",
+      "lastAttempt": "2026-12-06 18:04:05",
       "result": "success",
       "resultReason": "開催回 2 件を検出（資料・日付完備）",
       "extractionMethod": "rule",
@@ -28670,18 +28670,18 @@
       "manualLockActive": false
     },
     "smea-1307": {
-      "lastAttempt": "2026-12-06 17:00:19",
+      "lastAttempt": "2026-12-06 18:04:12",
       "result": "failed",
-      "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
+      "resultReason": "WAF 202 Challenge: https://www.chusho.meti.go.jp/koukai/shingikai/kihonmondai/index2.html",
       "extractionMethod": "none",
       "materialsCount": 0,
       "datesCount": 0,
-      "failureReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
-      "consecutiveFailures": 1,
+      "failureReason": "WAF 202 Challenge: https://www.chusho.meti.go.jp/koukai/shingikai/kihonmondai/index2.html",
+      "consecutiveFailures": 2,
       "manualLockActive": true
     },
     "smea-1308": {
-      "lastAttempt": "2026-12-06 17:00:20",
+      "lastAttempt": "2026-12-06 18:04:13",
       "result": "failed",
       "resultReason": "WAF Blocked Skip (Host www.chusho.meti.go.jp)",
       "extractionMethod": "none",
@@ -28863,7 +28863,7 @@
       "MAFF": "2026/12/04 10:32",
       "RINYA": "2026/12/04 10:32",
       "JFA": "2026/12/04 10:32",
-      "METI": "2026/12/06 17:01",
+      "METI": "2026/12/06 18:05",
       "MLIT": "2026/12/04 10:32",
       "MOE": "2026/12/04 10:32",
       "NRA": "2026/12/04 10:32",
@@ -28873,8 +28873,8 @@
       "ISA": "2026/12/04 10:32",
       "JSA": "2026/12/04 10:32",
       "ACA": "2026/12/04 10:32",
-      "ANRE": "2026/12/06 17:00",
-      "SMEA": "2026/12/06 16:59",
+      "ANRE": "2026/12/06 18:04",
+      "SMEA": "2026/12/06 18:03",
       "NTA": "2026/12/04 10:32",
       "ATLA": "2026/12/04 10:32"
     },

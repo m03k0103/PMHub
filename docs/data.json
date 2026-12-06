@@ -816,10 +816,6 @@
         {
           "url": "https://www.chusho.meti.go.jp/kai/old_index.html",
           "type": "news_feed"
-        },
-        {
-          "url": "https://www.chusho.meti.go.jp/",
-          "type": "news_feed"
         }
       ]
     },
@@ -20101,7 +20097,6 @@
       "name": "第626回 電力・ガス取引監視等委員会",
       "date": "2026/12/02",
       "officialUrl": "https://www.egc.meti.go.jp/activity/emsc/626_haifu.html",
-      "isNewlyDiscovered": true,
       "materials": []
     },
     {
@@ -227696,7 +227691,7 @@
     "cas-zensedai_hosyo",
     "mof-zaiseiseido_bunkakai"
   ],
-  "lastCrawlTime": "2026/12/06 17:02",
+  "lastCrawlTime": "2026/12/06 18:06",
   "hasArchive": true,
   "totalMeetingsCount": 25828,
   "totalMaterialsCount": 164390
