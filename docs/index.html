@@ -53,7 +53,7 @@
   <meta http-equiv="Expires" content="0" />
 
   <!-- Custom Styles -->
-  <link rel="stylesheet" href="styles.css?v=20261206" />
+  <link rel="stylesheet" href="styles.css?v=20261208" />
 </head>
 
 <body>
@@ -374,6 +374,16 @@
 
       <!-- MODE A: BY_COUNCIL VIEW -->
       <div id="byCouncilView" class="hidden">
+        <div class="single-council-bar hidden" id="singleCouncilBar">
+          <button class="btn-back-to-list" id="backToAllCouncilsBtn" type="button">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="19" y1="12" x2="5" y2="12" />
+              <polyline points="12 19 5 12 12 5" />
+            </svg>
+            <span>すべての会議体一覧に戻る</span>
+          </button>
+        </div>
         <div class="councils-accordion-list" id="councilsAccordionList">
           <!-- Council accordion cards injected here -->
         </div>
@@ -705,7 +715,7 @@
   <div class="toast-container" id="toastContainer"></div>
 
   <!-- Scripts -->
-  <script src="app.js?v=20261206"></script>
+  <script src="app.js?v=20261208"></script>
 </body>
 
 </html>

@@ -1,8 +1,8 @@
 # PMHub 改善・機能実装（Drop）マスタードキュメント (DROPS.md)
 
-> **最終更新**: 2026-12-06  
-> **最新 Drop**: **Drop 157**（2026-12-06 完了）  
-> **次期予定 Drop**: **Drop 158**（Track [Core-Policy-Filter]: 「重要政策会議のみ」クイック絞り込み機能、または Track [Search]）  
+> **最終更新**: 2026-12-08  
+> **最新 Drop**: **Drop 158**（2026-12-08 完了）  
+> **次期予定 Drop**: **Drop 159**（Track [Core-Policy-Filter]: 「重要政策会議のみ」クイック絞り込み機能、または Track [Search]）  
 > 
 > 本ドキュメントは、PMHub の継続的改善ロードマップおよび実装記録を一元管理するマスタードキュメントです。  `
 > 今後の構想テーマは **「Track（トラック）」** として管理し、着手・個別実装単位は最新連番を付与した **「Drop（ドロップ）」** として連番アーカイブします。  `
@@ -302,6 +302,7 @@ GitHub Actions で自動更新・push されたリモートの最新データ（
 | **Drop 155** | **デジタル庁会議体の網羅補完（ベース・レジストリ等7組織追加）& 廃止明記11会議体のクロール対象外化** | **デジタル庁（`digital.go.jp/councils`）全70会議体突合・完全整備**<br>未登録7組織（ベース・レジストリ推進有識者会合、AI・デジタル改革推進専門調査会、国・地方デジタル共通基盤推進連絡協議会・同WT、マルチステークホルダーモデル、デジタル臨時行政調査会、マイナンバー情報総点検本部）を全開催回・配付資料・スクレイピングルール含めワンストップ登録。廃止・終了明記11会議体（新規2＋既存9、`is_closed=1`）をクロール対象外化し、EBPM推進委員会（`digital-389`）を全2回へ補完是正。 | **新規7会議体・24開催回・180資料登録、廃止11組織クローズ、全10ケース+単体14種完全合格** |
 | **Drop 156** | **SNSシェア対応（URLパラメータ直リンク共有・静的OGP/Twitter Card・フッターポートフォリオ導線）** | **特定切り口URL共有・静的OGP画像自動生成・姉妹ツール相互送客の実装**<br>1. **URLパラメータ同期・復元（`docs/app.js`, `docs/index.html`, `docs/styles.css`）**: 検索語・省庁・種別・期間・並び替え・新着/ウォッチフィルタ・表示モード・統計軸・会議体展開（`council`）・開催回モーダル（`meeting`）を `URLSearchParams` + `history.replaceState` で同期・復元し、ヘッダー/モーダル/会議体/開催回の各所に直リンク「URLをコピー」ボタン＋トースト通知を配備。<br>2. **OGP / Twitter Card & 静的OGP画像生成（`scripts/generate_ogp.py`, `docs/ogp.png`）**: `summary_large_image` 等メタタグ一式を設定し、Pillowにより実統計入り1200×630px画像 `docs/ogp.png` を生成。<br>3. **フッター導線（`docs/index.html`, `docs/styles.css`）**: 制作者（`m03k0103`）と姉妹ツール（Giin、World Blocs）への外部リンクを既存デザイン準拠で追加。 | **`testing/app.test.js` 58件・`test_js_runtime.js` 全項目・統合スイート9/10ケース＋単体14種合格（ケース4は作業前`4552c44`由来既存データ2件でFAIL）** |
 | **Drop 157** | **SMEA年号単体見出し誤登録・PPCグローバルナビ重複の是正と再発防止ガード実装** | **ケース4検出の既存データ2系統の横展開クレンジング＆再発防止ガード配備**<br>1. **SMEA年号単体ゴミ会議体の却下削除 & ディスカバリー除外ガード**: `smea-160921jigyousyoukei`（`平成28年` / 2099仮日付）を含む全5件の年号単体誤抽出会議体（3開催回・3資料含む）を `rejected_councils` 登録の上削除し、`is_non_council_noise()`（`admin/discovery_modules/noise_filters.py`）に元号・西暦年単体見出し除外を追加。<br>2. **PPC `?ref=gnavi`・法改正特集重複開催回の削除 & クローラー除外ガード**: `ppc-ai_privacy`・`ppc-kondankai`・`ppc-personalinfo_kentoukai` に混入した `?ref=gnavi` / `改正個人情報保護法について` 重複開催回5件（65資料含む）を削除し、`_GENERIC_INDEX_URL_PATTERNS` へ `[?&]ref=(?:gnavi\|fnavi\|snavi\|navi)\b` を追加するとともに `PPC` 除外パターン・タイトル（DB `ministries` およびフォールバック設定双方）を拡充。<br>3. **単体テスト追加（`test_crawler_foundation.py`, `test_discover_councils.py`）＆ 統合テスト全合格復旧**。 | **年号単体5会議体・PPC重複5開催回を除去（2099日付・?ref=gnavi 0件）、全25,873開催回重複ゼロ、統合10/10ケース＋単体14/14種完全合格** |
+| **Drop 158** | **会議体直リンクURL（`?council={ID}`）の単一会議体表示モード実装** | **会議体「URLをコピー」から開くURLを一覧スクロールから専用単一会議体表示ビューへ刷新**<br>1. **`?council={ID}` の単一会議体専用化（`docs/app.js`）**: 通常一覧でアコーディオンを開閉しても `?council=` をアドレスバーへ付与しないよう `serializeStateToSearchParams()` および `toggleCouncilAccordion()` を変更し、`?council={ID}` 開封時は統計ストリップ・モード切替・検索/フィルターバーを隠して該当会議体カード1件（常時展開）のみを描画。<br>2. **一覧戻り導線・アーカイブ優先読込・開催回直リンク対応（`docs/index.html`, `docs/styles.css`, `docs/app.js`）**: 「← すべての会議体一覧に戻る」バー（`#singleCouncilBar`）、ロゴ・タブ切替での一覧復帰、`?council={ID}` 時の `data_archive.json` 優先ロードによる全開催回表示、`?council={ID}&meeting={MID}` の単一会議体背景＋モーダル表示、未存在ID時の案内カード（「指定された会議体が見つかりませんでした」）を実装。<br>3. **単体・ランタイム検証追加（`testing/app.test.js`, `testing/test_js_runtime.js`）**。 | **単一会議体表示・未存在案内・一覧復帰対応、U1 (58テスト) / ケース3 / 統合10ケース＋単体14種完全合格** |
 
 ---
 
@@ -5320,3 +5321,32 @@ python testing/run_test_suite.py --all-layers : PASSED（統合10ケース＋全
 
 #### 4. 今後の課題・ネクストアクション
 - 次回 Daily / Weekly / Monthly 定時クロールにて、追加した除外パターンと年号単体見出しガードにより同種誤抽出が再発しないことを継続監視する。
+
+### Drop 158: 会議体直リンクURL（?council=ID）の単一会議体表示モード実装 (2026-12-08 完了)
+
+#### 1. 背景と目的
+- **共有URLから開いた際の閲覧体験向上**:
+  - 従来、`?council={ID}` を開くと通常の全会議体一覧を描画した上で該当カードへスクロールしており、さらに通常一覧でアコーディオンを開閉するたびにアドレスバーへ `?council={ID}` が付与されていた。
+  - 共有された会議体URLでは上部ヘッダーを残しつつ該当会議体の情報だけをすっきり表示する専用ビューへの改善を実施した。
+
+#### 2. 主要な施策・修正内容
+1. **URL状態シリアライズとアコーディオン開閉の分離（`docs/app.js`）**:
+   - `serializeStateToSearchParams()` から `expandedCouncilIds` へのフォールバックを除去し、`focusedCouncilId` が明示設定されている場合のみ `?council=` を出力する仕様へ変更。
+   - 通常一覧の `toggleCouncilAccordion()` では `focusedCouncilId` を更新せず、アドレスバーへ `?council=` が付与されないように整理。
+2. **単一会議体表示モードとUI導線の実装（`docs/index.html`, `docs/styles.css`, `docs/app.js`）**:
+   - `isSingleCouncilMode()`, `syncSingleCouncilModeUI()`, `exitSingleCouncilMode()` を実装し、`?council={ID}` 指定時は上部ヘッダー（ロゴ・ナビゲーションタブ・URLコピー・テーマ切替）を残しつつ `.hero-stats-strip`・`.view-mode-toggle`・`.filter-panel` を非表示化。
+   - 「← すべての会議体一覧に戻る」バー（`#singleCouncilBar`）を配置し、戻りボタン・上部ロゴ・タブ切替で通常一覧へスムーズに復帰（`?council=` 解除）できるようにした。
+   - 該当会議体カード（1件）は検索・期間フィルターをバイパスして常時展開（`.single-council-card.expanded` / 開閉アイコン非表示・クリック折りたたみ無効化）とし、2年以上前のアーカイブ（`data_archive.json`）も優先ロード完了時に自動再描画する。
+   - `?council={ID}&meeting={MID}` 形式の開催回直リンクは親会議体の単一表示を背景にモーダルを開き、存在しない会議体IDが指定された場合は「指定された会議体が見つかりませんでした」案内カードと「すべての会議体一覧を見る」ボタンを表示。
+3. **単体・ランタイムテストの拡充（`testing/app.test.js`, `testing/test_js_runtime.js`）**:
+   - `app.test.js`（U1）へ `expandedCouncilIds` のみでは `?council=` が出力されない検証を追加（全58テスト合格）。
+   - `test_js_runtime.js`（ケース3）へ有効 `?council=` の1件限定表示・一覧復帰および未存在ID案内カードの実行時検証を追加。
+
+#### 3. 達成された指標・成果
+- **UI・ルーティング検証**:
+  - `node --test testing/app.test.js` 58/58 件合格、`node testing/test_js_runtime.js` 全項目合格（クラッシュ 0件・divバランス 95個）。
+  - `python testing/run_test_suite.py --all-layers` にて統合 10/10 ケース＋単体 14/14 種に完全合格（51.54秒）。
+
+#### 4. クローラーへの影響・今後の課題・アクション
+- 本改修は公開ポータルフロントエンド（`docs/`）のみの変更であり、クローラー・スクレイピングルール・SQLiteマスターDB・JSONデータへの影響はない。
+- 次期 **Drop 159** にて `Track [Core-Policy-Filter]` または `Track [Search]` 等の検討を進める。

@@ -376,7 +376,7 @@ function createMockDOM(sampleData, sampleRejected) {
     getElementById,
     createElement: (tag) => createMockElement('', tag),
     querySelectorAll: (sel) => [createMockElement('mock-item')],
-    querySelector: (sel) => createMockElement('mock-item'),
+    querySelector: (sel) => (sel && sel.startsWith('.') ? getElementById(sel) : createMockElement('mock-item')),
     addEventListener: (evt, cb) => {
       if (!listeners[evt]) listeners[evt] = [];
       listeners[evt].push(cb);
@@ -607,7 +607,7 @@ async function testPublicPortalRuntime(sampleData) {
     return false;
   }
 
-  // URLパラメータ直リンク復元検証 (Drop 156): フィルタ復元および特定会議体展開フォーカス
+  // URLパラメータ直リンク復元検証 (Drop 156 / Drop 158): フィルタ復元＋単一会議体表示＋未存在案内
   try {
     const sampleCouncilId = (sampleData.councils && sampleData.councils[0] && sampleData.councils[0].id) || '';
     if (!sampleCouncilId) {
@@ -616,7 +616,7 @@ async function testPublicPortalRuntime(sampleData) {
     }
     const { mockDoc: urlDoc, mockWin: urlWin, elements: urlEls } = createMockDOM(sampleData, []);
     let replacedUrl = '';
-    urlWin.location.search = `?ministry=FSA&q=AI&mode=BY_DATE&council=${encodeURIComponent(sampleCouncilId)}`;
+    urlWin.location.search = `?ministry=FSA&q=AI&mode=BY_DATE`;
     urlWin.location.pathname = '/PMHub/';
     urlWin.location.href = `http://localhost:8000/PMHub/${urlWin.location.search}`;
     urlWin.history.replaceState = (_, __, nextUrl) => { replacedUrl = nextUrl; };
@@ -647,7 +647,76 @@ async function testPublicPortalRuntime(sampleData) {
       logFail(`状態変更時の history.replaceState 同期が期待通りではありません (${replacedUrl})`);
       return false;
     }
-    logPass(`URLパラメータ初期化復元 (?ministry=FSA&q=AI&mode=BY_DATE&council=${sampleCouncilId}) およびリアルタイム URL 同期を検証完了`);
+    logPass(`URLパラメータ初期化復元 (?ministry=FSA&q=AI&mode=BY_DATE) およびリアルタイム URL 同期を検証完了`);
+
+    // 単一会議体表示モード検証 (Drop 158): 有効な ?council={id}
+    const { mockDoc: singleDoc, mockWin: singleWin, elements: singleEls } = createMockDOM(sampleData, []);
+    let singleReplacedUrl = '';
+    singleWin.location.search = `?council=${encodeURIComponent(sampleCouncilId)}`;
+    singleWin.location.pathname = '/PMHub/';
+    singleWin.location.href = `http://localhost:8000/PMHub/${singleWin.location.search}`;
+    singleWin.history.replaceState = (_, __, nextUrl) => { singleReplacedUrl = nextUrl; };
+
+    global.document = singleDoc;
+    global.window = singleWin;
+    global.localStorage = singleWin.localStorage;
+    global.fetch = singleWin.fetch;
+    global.Chart = singleWin.Chart;
+
+    eval(appJsCode);
+    await singleDoc.dispatchEvent({ type: 'DOMContentLoaded' });
+    await new Promise(r => setTimeout(r, 40));
+
+    const singleHtml = (singleEls['councilsAccordionList'] && singleEls['councilsAccordionList'].innerHTML) || '';
+    const cardCount = (singleHtml.match(/class="council-accordion-card /g) || []).length;
+    if (
+      !singleDoc.body.classList.contains('single-council-mode') ||
+      cardCount !== 1 ||
+      !singleHtml.includes('single-council-card') ||
+      !singleHtml.includes(`council-card-${sampleCouncilId}`) ||
+      !singleEls['singleCouncilBar'] ||
+      singleEls['singleCouncilBar'].classList.contains('hidden') ||
+      !singleEls['.hero-stats-strip']?.classList.contains('hidden') ||
+      !singleEls['.filter-panel']?.classList.contains('hidden')
+    ) {
+      logFail(`単一会議体表示モード (?council=${sampleCouncilId}) の描画・表示制御が期待通りではありません (cardCount=${cardCount})`);
+      return false;
+    }
+
+    // 戻りボタン押下で通常一覧へ復帰し、URLから ?council= が消えること
+    singleEls['backToAllCouncilsBtn'].dispatchEvent({ type: 'click' });
+    if (
+      singleDoc.body.classList.contains('single-council-mode') ||
+      !singleEls['singleCouncilBar'].classList.contains('hidden') ||
+      singleReplacedUrl.includes('council=')
+    ) {
+      logFail(`単一会議体表示モードからの一覧復帰が期待通りではありません (replacedUrl=${singleReplacedUrl})`);
+      return false;
+    }
+    logPass(`単一会議体表示モード (?council=${sampleCouncilId}) の1件限定表示・常時展開・一覧復帰を検証完了`);
+
+    // 存在しない会議体ID指定時の案内カード検証 (Drop 158)
+    const { mockDoc: missingDoc, mockWin: missingWin, elements: missingEls } = createMockDOM(sampleData, []);
+    missingWin.location.search = '?council=nonexistent-council-999';
+    missingWin.location.pathname = '/PMHub/';
+    missingWin.location.href = `http://localhost:8000/PMHub/${missingWin.location.search}`;
+
+    global.document = missingDoc;
+    global.window = missingWin;
+    global.localStorage = missingWin.localStorage;
+    global.fetch = missingWin.fetch;
+    global.Chart = missingWin.Chart;
+
+    eval(appJsCode);
+    await missingDoc.dispatchEvent({ type: 'DOMContentLoaded' });
+    await new Promise(r => setTimeout(r, 40));
+
+    const missingHtml = (missingEls['councilsAccordionList'] && missingEls['councilsAccordionList'].innerHTML) || '';
+    if (!missingHtml.includes('指定された会議体が見つかりませんでした') || !missingHtml.includes('data-exit-single-council')) {
+      logFail("存在しない会議体ID指定時の案内カード・一覧復帰ボタンが描画されていません");
+      return false;
+    }
+    logPass("存在しない会議体ID (?council=nonexistent-council-999) の案内カード表示を検証完了");
   } catch (err) {
     logFail(`URLパラメータ復元検証中に例外発生: ${err.stack || err.message}`);
     return false;

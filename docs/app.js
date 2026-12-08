@@ -193,11 +193,16 @@ document.addEventListener('DOMContentLoaded', async () => {
     retryLoadBtn: document.getElementById('retryLoadBtn'),
     archiveLoadingBanner: document.getElementById('archiveLoadingBanner'),
 
-    // Mode toggle
+    // Mode toggle & Single council view
+    heroStatsStrip: document.querySelector('.hero-stats-strip'),
+    viewModeToggle: document.querySelector('.view-mode-toggle'),
+    filterPanel: document.querySelector('.filter-panel'),
     modeByCouncilBtn: document.getElementById('modeByCouncilBtn'),
     modeByDateBtn: document.getElementById('modeByDateBtn'),
     byCouncilView: document.getElementById('byCouncilView'),
     byDateView: document.getElementById('byDateView'),
+    singleCouncilBar: document.getElementById('singleCouncilBar'),
+    backToAllCouncilsBtn: document.getElementById('backToAllCouncilsBtn'),
 
     // Timeline (BY_DATE mode)
     timelineFeed: document.getElementById('timelineFeed'),
@@ -321,12 +326,11 @@ document.addEventListener('DOMContentLoaded', async () => {
           openModal(resolvedMeeting);
         }
       }
-      if (state.dateRangeFilter === 'ALL' || state.dateRangeFilter === 'PREV_YEAR' || pendingFocusCouncilId) {
-        renderMainView();
+      if (state.dateRangeFilter === 'ALL' || state.dateRangeFilter === 'PREV_YEAR' || pendingFocusCouncilId || isSingleCouncilMode()) {
         if (pendingFocusCouncilId) {
-          focusCouncilCard(pendingFocusCouncilId);
           pendingFocusCouncilId = '';
         }
+        renderMainView();
       }
     }
   }
@@ -465,6 +469,41 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
   }
 
+  function isSingleCouncilMode() {
+    return Boolean(state.currentTab === 'main' && state.focusedCouncilId);
+  }
+
+  function syncSingleCouncilModeUI() {
+    const active = isSingleCouncilMode();
+    if (el.body && el.body.classList) {
+      el.body.classList.toggle('single-council-mode', active);
+    }
+    if (el.heroStatsStrip && el.heroStatsStrip.classList) {
+      el.heroStatsStrip.classList.toggle('hidden', active);
+    }
+    if (el.viewModeToggle && el.viewModeToggle.classList) {
+      el.viewModeToggle.classList.toggle('hidden', active);
+    }
+    if (el.filterPanel && el.filterPanel.classList) {
+      el.filterPanel.classList.toggle('hidden', active);
+    }
+    if (el.singleCouncilBar && el.singleCouncilBar.classList) {
+      el.singleCouncilBar.classList.toggle('hidden', !active);
+    }
+  }
+
+  function exitSingleCouncilMode({ rerender = true } = {}) {
+    state.focusedCouncilId = null;
+    pendingFocusCouncilId = '';
+    state.expandedCouncilIds.clear();
+    syncSingleCouncilModeUI();
+    if (rerender) {
+      renderMainView();
+    } else {
+      syncUrlWithState();
+    }
+  }
+
   function applyUrlStateFromLocation(isInitial = false) {
     const searchStr = (typeof window !== 'undefined' && window.location && window.location.search) ? window.location.search : '';
     const parsed = parseSearchParamsToState(searchStr);
@@ -493,19 +532,20 @@ document.addEventListener('DOMContentLoaded', async () => {
       pendingFocusCouncilId = '';
       pendingModalMeetingId = '';
 
-      if (parsed.councilId && councilsMap.has(parsed.councilId)) {
-        state.expandedCouncilIds.add(parsed.councilId);
+      if (parsed.councilId) {
+        state.currentTab = 'main';
+        state.viewMode = 'BY_COUNCIL';
         state.focusedCouncilId = parsed.councilId;
-        const targetCouncil = councilsMap.get(parsed.councilId);
-        if (!parsed.hasExplicitRange && targetCouncil && !councilMatchesFilters(targetCouncil)) {
-          state.dateRangeFilter = 'ALL';
-        }
-        if ((state.dateRangeFilter === 'ALL' || state.dateRangeFilter === 'PREV_YEAR') && !isArchiveLoaded) {
-          pendingFocusCouncilId = parsed.councilId;
+        if (councilsMap.has(parsed.councilId)) {
+          state.expandedCouncilIds.add(parsed.councilId);
+          if (window.HAS_ARCHIVE && !isArchiveLoaded) {
+            pendingFocusCouncilId = parsed.councilId;
+          }
         }
       }
 
       syncControlsFromState();
+      syncSingleCouncilModeUI();
 
       if (state.currentTab !== 'main') {
         switchTab(state.currentTab);
@@ -514,9 +554,6 @@ document.addEventListener('DOMContentLoaded', async () => {
       }
 
       renderMainView();
-      if (state.focusedCouncilId && state.currentTab === 'main' && state.viewMode === 'BY_COUNCIL') {
-        focusCouncilCard(state.focusedCouncilId);
-      }
 
       if (parsed.meetingId) {
         const targetMeeting = MEETINGS.find(m => m && m.id === parsed.meetingId);
@@ -786,6 +823,13 @@ document.addEventListener('DOMContentLoaded', async () => {
     // Export Data Button
     el.exportDataBtn.addEventListener('click', exportFilteredData);
 
+    // Back from Single Council Mode
+    if (el.backToAllCouncilsBtn) {
+      el.backToAllCouncilsBtn.addEventListener('click', () => {
+        exitSingleCouncilMode({ rerender: true });
+      });
+    }
+
     // Share URL Buttons
     if (el.copyShareUrlBtn) {
       el.copyShareUrlBtn.addEventListener('click', async () => {
@@ -866,6 +910,13 @@ document.addEventListener('DOMContentLoaded', async () => {
 
       if (target.closest('.inline-link-icon')) {
         if (typeof e.stopPropagation === 'function') e.stopPropagation();
+        return;
+      }
+
+      const exitSingleBtn = target.closest('[data-exit-single-council]');
+      if (exitSingleBtn) {
+        if (typeof e.stopPropagation === 'function') e.stopPropagation();
+        exitSingleCouncilMode({ rerender: true });
         return;
       }
 
@@ -981,6 +1032,12 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // --- TAB SWITCHING ---
   function switchTab(tabName) {
+    const wasSingleCouncil = Boolean(state.focusedCouncilId);
+    if (!isRestoringFromUrl && wasSingleCouncil) {
+      state.focusedCouncilId = null;
+      pendingFocusCouncilId = '';
+      state.expandedCouncilIds.clear();
+    }
     state.currentTab = tabName;
     
     el.navTabs.forEach(t => {
@@ -1003,7 +1060,12 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (!isRestoringFromUrl && typeof window.scrollTo === 'function') {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
-    syncUrlWithState();
+    if (!isRestoringFromUrl && wasSingleCouncil) {
+      renderMainView();
+    } else {
+      syncSingleCouncilModeUI();
+      syncUrlWithState();
+    }
   }
 
   // --- VIEW MODE SWITCHING ---
@@ -1024,10 +1086,19 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // --- MAIN VIEW DISPATCHER ---
   function renderMainView() {
+    syncSingleCouncilModeUI();
     updateFilterOptionsVisibility();
-    if (state.viewMode === 'BY_COUNCIL') {
+    if (isSingleCouncilMode()) {
+      if (el.byCouncilView) el.byCouncilView.classList.remove('hidden');
+      if (el.byDateView) el.byDateView.classList.add('hidden');
+      renderByCouncilView();
+    } else if (state.viewMode === 'BY_COUNCIL') {
+      if (el.byCouncilView) el.byCouncilView.classList.remove('hidden');
+      if (el.byDateView) el.byDateView.classList.add('hidden');
       renderByCouncilView();
     } else {
+      if (el.byCouncilView) el.byCouncilView.classList.add('hidden');
+      if (el.byDateView) el.byDateView.classList.remove('hidden');
       renderByDateView();
     }
     syncUrlWithState();
@@ -1546,30 +1617,53 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   function renderByCouncilView() {
-    const list = filterCouncils();
-    const sorted = sortCouncils(list, state.sortBy, {
-      getLatestDate: getCouncilLatestDate,
-      meetingsMap: meetingsByCouncilMap,
-      counts: meetingCounts
-    });
-
-    // Render active filter tags
-    renderActiveFilterTags(sorted.length);
-
     if (!el.councilsAccordionList) return;
 
-    if (sorted.length === 0) {
-      el.councilsAccordionList.innerHTML = `
-        <div class="councils-no-results card-glass">
-          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin: 0 auto;">
-            <circle cx="11" cy="11" r="8" />
-            <line x1="21" y1="21" x2="16.65" y2="16.65" />
-          </svg>
-          <h3>該当する会議体が見つかりませんでした</h3>
-          <p>開催期間や省庁・会議種別などの絞り込み条件を緩和してお試しください。</p>
-        </div>
-      `;
-      return;
+    const singleMode = isSingleCouncilMode();
+    let sorted = [];
+
+    if (singleMode) {
+      const targetCouncil = councilsMap.get(state.focusedCouncilId);
+      if (!targetCouncil) {
+        el.councilsAccordionList.innerHTML = `
+          <div class="councils-no-results card-glass single-council-not-found">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin: 0 auto;">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="8" x2="12" y2="12" />
+              <line x1="12" y1="16" x2="12.01" y2="16" />
+            </svg>
+            <h3>指定された会議体が見つかりませんでした</h3>
+            <p>URLに指定された会議体は存在しないか、IDが変更された可能性があります。</p>
+            <button class="btn-primary" type="button" data-exit-single-council="true">すべての会議体一覧を見る</button>
+          </div>
+        `;
+        return;
+      }
+      sorted = [targetCouncil];
+    } else {
+      const list = filterCouncils();
+      sorted = sortCouncils(list, state.sortBy, {
+        getLatestDate: getCouncilLatestDate,
+        meetingsMap: meetingsByCouncilMap,
+        counts: meetingCounts
+      });
+
+      // Render active filter tags
+      renderActiveFilterTags(sorted.length);
+
+      if (sorted.length === 0) {
+        el.councilsAccordionList.innerHTML = `
+          <div class="councils-no-results card-glass">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin: 0 auto;">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <h3>該当する会議体が見つかりませんでした</h3>
+            <p>開催期間や省庁・会議種別などの絞り込み条件を緩和してお試しください。</p>
+          </div>
+        `;
+        return;
+      }
     }
 
     el.councilsAccordionList.innerHTML = sorted.map(c => {
@@ -1577,14 +1671,14 @@ document.addEventListener('DOMContentLoaded', async () => {
       const isWatching = state.watchedCouncilIds.has(c.id);
       const pastYearDisplay = formatPastYearCountDisplay(c);
       const latestDateDisplay = getCouncilLatestDate(c);
-      const isExpanded = state.expandedCouncilIds.has(c.id);
+      const isExpanded = singleMode || state.expandedCouncilIds.has(c.id);
       let councilMeetings = (meetingsByCouncilMap.get(c.id) || []).slice().sort((a, b) => {
         const da = a.date ? a.date.replace(/-/g, '/') : '';
         const db = b.date ? b.date.replace(/-/g, '/') : '';
         return db.localeCompare(da);
       });
 
-      if (state.searchQuery) {
+      if (!singleMode && state.searchQuery) {
         const queries = normalizeForSearch(state.searchQuery).split(/[\s　]+/).filter(k => k);
         const matchCouncil = queries.every(q => 
           normalizeForSearch(c.name).includes(q) || 
@@ -1633,8 +1727,8 @@ document.addEventListener('DOMContentLoaded', async () => {
       }).join('') : `<div class="meeting-row-no-data">開催記録はありません</div>`;
 
       return `
-        <div class="council-accordion-card ${isExpanded ? 'expanded' : ''}" id="council-card-${c.id}">
-          <div class="council-accordion-header" data-council-id="${escapeHtml(c.id)}" role="button" tabindex="0" aria-expanded="${isExpanded ? 'true' : 'false'}" aria-controls="council-body-${c.id}">
+        <div class="council-accordion-card ${isExpanded ? 'expanded' : ''}${singleMode ? ' single-council-card' : ''}" id="council-card-${c.id}">
+          <div class="council-accordion-header" data-council-id="${escapeHtml(c.id)}" ${singleMode ? '' : `role="button" tabindex="0" aria-expanded="${isExpanded ? 'true' : 'false'}" aria-controls="council-body-${c.id}"`}>
             <div class="council-header-left">
               <div class="council-header-top-row">
                 <span class="badge-ministry ${c.ministry}">${minInfo.name}</span>
@@ -1684,6 +1778,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   window.toggleCouncilAccordion = function(councilId) {
+    if (isSingleCouncilMode() && state.focusedCouncilId === councilId) {
+      return;
+    }
     const cardEl = document.getElementById(`council-card-${councilId}`);
     if (!cardEl) return;
     const headerEl = cardEl.querySelector('.council-accordion-header');
@@ -1692,13 +1789,8 @@ document.addEventListener('DOMContentLoaded', async () => {
       cardEl.classList.remove('expanded');
       cardEl.classList.remove('council-card-highlight');
       if (headerEl) headerEl.setAttribute('aria-expanded', 'false');
-      if (state.focusedCouncilId === councilId) {
-        const remaining = Array.from(state.expandedCouncilIds);
-        state.focusedCouncilId = remaining.length > 0 ? remaining[remaining.length - 1] : null;
-      }
     } else {
       state.expandedCouncilIds.add(councilId);
-      state.focusedCouncilId = councilId;
       cardEl.classList.add('expanded');
       if (headerEl) headerEl.setAttribute('aria-expanded', 'true');
     }
@@ -1706,6 +1798,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   };
 
   window.handleCouncilAccordionKeydown = function(e, councilId) {
+    if (isSingleCouncilMode() && state.focusedCouncilId === councilId) {
+      return;
+    }
     if (e.key === 'Enter' || e.key === ' ') {
       if (e.target && (e.target.tagName === 'A' || e.target.tagName === 'BUTTON' || (typeof e.target.closest === 'function' && e.target.closest('a, button')))) {
         return;
@@ -2439,11 +2534,7 @@ function serializeStateToSearchParams(s = {}) {
   if (mode !== 'BY_COUNCIL') params.set('mode', mode);
 
   if (tab === 'main') {
-    let councilId = typeof s.focusedCouncilId === 'string' ? s.focusedCouncilId.trim() : '';
-    if (!councilId && s.expandedCouncilIds && typeof s.expandedCouncilIds.size === 'number' && s.expandedCouncilIds.size > 0) {
-      const ids = Array.from(s.expandedCouncilIds);
-      councilId = ids[ids.length - 1] || '';
-    }
+    const councilId = typeof s.focusedCouncilId === 'string' ? s.focusedCouncilId.trim() : '';
     if (councilId) params.set('council', councilId);
   }
 

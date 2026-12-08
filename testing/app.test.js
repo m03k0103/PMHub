@@ -350,6 +350,21 @@ test('URL search parameter serialization and parsing round-trip (Drop 156)', asy
       expandedCouncilIds: new Set()
     });
     assert.strictEqual(query, '');
+
+    // 通常一覧でアコーディオン展開のみを行っても ?council= が付与されないこと (Drop 158)
+    const expandedOnlyQuery = serializeStateToSearchParams({
+      currentTab: 'main',
+      viewMode: 'BY_COUNCIL',
+      expandedCouncilIds: new Set(['fsa-digital_finance']),
+      focusedCouncilId: null
+    });
+    assert.strictEqual(expandedOnlyQuery, '');
+
+    const focusedQuery = serializeStateToSearchParams({
+      currentTab: 'main',
+      focusedCouncilId: 'fsa-digital_finance'
+    });
+    assert.strictEqual(focusedQuery, '?council=fsa-digital_finance');
   });
 
   await t.test('serializes and parses filter, entity focus, modal meeting, and analytics axes', () => {
