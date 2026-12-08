@@ -261,7 +261,7 @@ def generate_ogp_image(output_path=OUTPUT_PATH):
 
     # フッター URL 表記
     font_url = load_font(LATIN_BOLD_CANDIDATES, 18)
-    od.text((left_x, 526), "m03k0103.github.io/PMHub", font=font_url, fill=(148, 163, 184, 230))
+    od.text((left_x, 526), "pmhub.sibw.dev", font=font_url, fill=(148, 163, 184, 230))
 
     combined = Image.alpha_composite(img, overlay).convert("RGB")
     output_path.parent.mkdir(parents=True, exist_ok=True)

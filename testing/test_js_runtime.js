@@ -191,21 +191,41 @@ function testUiDomStructureAndNoLeakage() {
   }
   logPass(`Security Quality Gate (Drop 148): CSP (<meta> / script-src 厳格)・SRI (${extScriptMatches.length}件)・インラインJS/イベント0件・rules.tsv検証完了`);
 
-  // OGP / Twitter Card / 静的OGP画像 / フッターポートフォリオ導線検証 (Drop 156)
+  // OGP / Twitter Card / 静的OGP画像 / フッターポートフォリオ導線 / Cloudflare Pages _headers 検証 (Drop 156 / Drop 159)
   const requiredOgpPatterns = [
+    /<link\s+rel=["']canonical["']\s+href=["']https:\/\/pmhub\.sibw\.dev\/["']/i,
     /<meta\s+property=["']og:type["']\s+content=["']website["']/i,
     /<meta\s+property=["']og:title["']\s+content=["'][^"']+["']/i,
     /<meta\s+property=["']og:description["']/i,
-    /<meta\s+property=["']og:url["']\s+content=["']https:\/\/m03k0103\.github\.io\/PMHub\/["']/i,
-    /<meta\s+property=["']og:image["']\s+content=["']https:\/\/m03k0103\.github\.io\/PMHub\/ogp\.png["']/i,
+    /<meta\s+property=["']og:url["']\s+content=["']https:\/\/pmhub\.sibw\.dev\/["']/i,
+    /<meta\s+property=["']og:image["']\s+content=["']https:\/\/pmhub\.sibw\.dev\/ogp\.png["']/i,
     /<meta\s+name=["']twitter:card["']\s+content=["']summary_large_image["']/i,
-    /<meta\s+name=["']twitter:image["']\s+content=["']https:\/\/m03k0103\.github\.io\/PMHub\/ogp\.png["']/i
+    /<meta\s+name=["']twitter:image["']\s+content=["']https:\/\/pmhub\.sibw\.dev\/ogp\.png["']/i
   ];
   for (const pat of requiredOgpPatterns) {
     if (!pat.test(htmlText)) {
       logFail(`OGP/Twitter Card 検証失敗: 必須メタタグ (${pat}) が docs/index.html に存在しません`);
       return false;
     }
+  }
+
+  // ルートパス (/) 基準のアセット参照および _headers 検証 (Drop 159)
+  const requiredRootAssets = ['href="/favicon.svg"', 'href="/styles.css', 'src="/app.js'];
+  for (const assetRef of requiredRootAssets) {
+    if (!htmlText.includes(assetRef)) {
+      logFail(`ルートパス検証失敗: docs/index.html にルート基準参照 (${assetRef}) が見つかりません`);
+      return false;
+    }
+  }
+  const headersPath = path.join(PROJECT_ROOT, 'docs', '_headers');
+  if (!fs.existsSync(headersPath)) {
+    logFail("Cloudflare Pages 用 docs/_headers が存在しません");
+    return false;
+  }
+  const headersText = fs.readFileSync(headersPath, 'utf8');
+  if (!headersText.includes('https://*.pages.dev/*') || !headersText.includes('X-Robots-Tag: noindex')) {
+    logFail("docs/_headers に *.pages.dev インデックス防止設定 (X-Robots-Tag: noindex) が含まれていません");
+    return false;
   }
 
   const ogpPngPath = path.join(PROJECT_ROOT, 'docs', 'ogp.png');
@@ -227,6 +247,7 @@ function testUiDomStructureAndNoLeakage() {
   }
 
   const requiredFooterLinks = [
+    'https://sibw.dev',
     'https://github.com/m03k0103',
     'https://github.com/m03k0103/Giin',
     'https://github.com/m03k0103/world-blocs'
@@ -617,8 +638,8 @@ async function testPublicPortalRuntime(sampleData) {
     const { mockDoc: urlDoc, mockWin: urlWin, elements: urlEls } = createMockDOM(sampleData, []);
     let replacedUrl = '';
     urlWin.location.search = `?ministry=FSA&q=AI&mode=BY_DATE`;
-    urlWin.location.pathname = '/PMHub/';
-    urlWin.location.href = `http://localhost:8000/PMHub/${urlWin.location.search}`;
+    urlWin.location.pathname = '/';
+    urlWin.location.href = `http://localhost:8000/${urlWin.location.search}`;
     urlWin.history.replaceState = (_, __, nextUrl) => { replacedUrl = nextUrl; };
 
     global.document = urlDoc;
@@ -653,8 +674,8 @@ async function testPublicPortalRuntime(sampleData) {
     const { mockDoc: singleDoc, mockWin: singleWin, elements: singleEls } = createMockDOM(sampleData, []);
     let singleReplacedUrl = '';
     singleWin.location.search = `?council=${encodeURIComponent(sampleCouncilId)}`;
-    singleWin.location.pathname = '/PMHub/';
-    singleWin.location.href = `http://localhost:8000/PMHub/${singleWin.location.search}`;
+    singleWin.location.pathname = '/';
+    singleWin.location.href = `http://localhost:8000/${singleWin.location.search}`;
     singleWin.history.replaceState = (_, __, nextUrl) => { singleReplacedUrl = nextUrl; };
 
     global.document = singleDoc;
@@ -698,8 +719,8 @@ async function testPublicPortalRuntime(sampleData) {
     // 存在しない会議体ID指定時の案内カード検証 (Drop 158)
     const { mockDoc: missingDoc, mockWin: missingWin, elements: missingEls } = createMockDOM(sampleData, []);
     missingWin.location.search = '?council=nonexistent-council-999';
-    missingWin.location.pathname = '/PMHub/';
-    missingWin.location.href = `http://localhost:8000/PMHub/${missingWin.location.search}`;
+    missingWin.location.pathname = '/';
+    missingWin.location.href = `http://localhost:8000/${missingWin.location.search}`;
 
     global.document = missingDoc;
     global.window = missingWin;
