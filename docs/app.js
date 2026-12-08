@@ -28,6 +28,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     window.LAST_CRAWL_TIME = data.lastCrawlTime || '';
     window.DATA_LAST_MODIFIED = dataLastModified;
     window.HAS_ARCHIVE = !!data.hasArchive;
+    window.ARCHIVE_FILES = Array.isArray(data.archiveFiles) ? data.archiveFiles : (data.hasArchive ? ['data_archive.json'] : []);
     window.TOTAL_MEETINGS_COUNT = typeof data.totalMeetingsCount === 'number' ? data.totalMeetingsCount : (data.meetings || []).length;
     window.TOTAL_MATERIALS_COUNT = typeof data.totalMaterialsCount === 'number' ? data.totalMaterialsCount : 0;
     loadSuccess = true;
@@ -43,6 +44,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     window.LAST_CRAWL_TIME = '';
     window.DATA_LAST_MODIFIED = '';
     window.HAS_ARCHIVE = false;
+    window.ARCHIVE_FILES = [];
     window.TOTAL_MEETINGS_COUNT = 0;
     window.TOTAL_MATERIALS_COUNT = 0;
   }
@@ -303,17 +305,25 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
 
     try {
-      const res = await fetch('/data_archive.json', { cache: 'no-cache' });
-      if (!res.ok) throw new Error(`HTTP ${res.status}: Failed to load data_archive.json`);
-      const arcData = await res.json();
-      const archivedMeetings = arcData.meetings || [];
-      if (archivedMeetings.length > 0) {
-        MEETINGS.push(...archivedMeetings);
-        addMeetingsToIndex(archivedMeetings);
+      const archiveFiles = (Array.isArray(window.ARCHIVE_FILES) && window.ARCHIVE_FILES.length > 0)
+        ? window.ARCHIVE_FILES
+        : ['data_archive.json'];
+      const shardResults = await Promise.all(archiveFiles.map(async (fname) => {
+        const url = String(fname || '').startsWith('/') ? fname : `/${fname}`;
+        const res = await fetch(url, { cache: 'no-cache' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}: Failed to load ${fname}`);
+        const arcData = await res.json();
+        return arcData.meetings || [];
+      }));
+      for (const archivedMeetings of shardResults) {
+        if (archivedMeetings.length > 0) {
+          MEETINGS.push(...archivedMeetings);
+          addMeetingsToIndex(archivedMeetings);
+        }
       }
       isArchiveLoaded = true;
     } catch (err) {
-      console.warn('Failed to load data_archive.json in background:', err);
+      console.warn('Failed to load archive JSON in background:', err);
     } finally {
       isArchiveLoading = false;
       if (el.archiveLoadingBanner) {

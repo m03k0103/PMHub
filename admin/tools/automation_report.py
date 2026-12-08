@@ -15,6 +15,7 @@ Markdown とログに出力する。本ツールはデータを一切書き換�
 """
 
 import argparse
+import glob
 import json
 import os
 import re
@@ -53,7 +54,24 @@ def ministry_of(council_id):
 def build_snapshot(public_json=DEFAULT_PUBLIC_JSON, archive_json=DEFAULT_ARCHIVE_JSON, admin_json=DEFAULT_ADMIN_JSON):
     """公開データ（現役＋アーカイブ）とクロール状態から比較用スナップショットを生成する。"""
     meetings = {}
-    for path in (public_json, archive_json):
+    pub_data = _load_json(public_json)
+    for m in pub_data.get("meetings", []):
+        meetings[m.get("id")] = len(m.get("materials", []) or [])
+
+    base_dir = os.path.dirname(os.path.abspath(public_json)) if public_json else ""
+    archive_files = pub_data.get("archiveFiles")
+    arc_paths = []
+    if isinstance(archive_files, list) and archive_files and base_dir:
+        arc_paths = [os.path.join(base_dir, fname) for fname in archive_files]
+    elif archive_json and os.path.exists(archive_json):
+        arc_paths = [archive_json]
+    elif base_dir:
+        def _shard_key(p):
+            m = re.search(r"data_archive_(\d+)\.json$", os.path.basename(p))
+            return (0, int(m.group(1))) if m else (1, os.path.basename(p))
+        arc_paths = sorted(glob.glob(os.path.join(base_dir, "data_archive_*.json")), key=_shard_key)
+
+    for path in arc_paths:
         for m in _load_json(path).get("meetings", []):
             meetings[m.get("id")] = len(m.get("materials", []) or [])
     statuses = _load_json(admin_json).get("crawlStatuses", {}) or {}

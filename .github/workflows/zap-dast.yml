@@ -62,7 +62,9 @@ jobs:
           dst_dir.mkdir(parents=True, exist_ok=True)
 
           for item in src_dir.iterdir():
-              if item.name in {"data.json", "data_archive.json", "backups"}:
+              if item.name in {"data.json", "data_archive.json", "backups"} or (
+                  item.name.startswith("data_archive_") and item.name.endswith(".json")
+              ):
                   continue
               target = dst_dir / item.name
               if item.is_dir():
@@ -72,6 +74,7 @@ jobs:
 
           council_ids = set()
           data_path = src_dir / "data.json"
+          data = None
           if data_path.exists():
               data = json.loads(data_path.read_text(encoding="utf-8"))
               councils = (data.get("councils") or [])[:10]
@@ -88,19 +91,41 @@ jobs:
                   data["totalMaterialsCount"] = sum(
                       len(m.get("materials") or []) for m in meetings if isinstance(m, dict)
                   )
-              (dst_dir / "data.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
 
-          archive_path = src_dir / "data_archive.json"
-          if archive_path.exists():
-              arc = json.loads(archive_path.read_text(encoding="utf-8"))
+          archive_files = (data.get("archiveFiles") or []) if isinstance(data, dict) else []
+          arc_src_path = None
+          if archive_files:
+              candidate = src_dir / archive_files[0]
+              if candidate.exists():
+                  arc_src_path = candidate
+          if arc_src_path is None:
+              legacy_arc = src_dir / "data_archive.json"
+              if legacy_arc.exists():
+                  arc_src_path = legacy_arc
+          if arc_src_path is None:
+              shards = sorted(src_dir.glob("data_archive_*.json"))
+              if shards:
+                  arc_src_path = shards[0]
+
+          if arc_src_path is not None and arc_src_path.exists():
+              arc = json.loads(arc_src_path.read_text(encoding="utf-8"))
               all_arc = arc.get("meetings") or []
               arc_meetings = [m for m in all_arc if isinstance(m, dict) and m.get("councilId") in council_ids][:20]
               if not arc_meetings:
                   arc_meetings = all_arc[:20]
               arc["meetings"] = arc_meetings
-              (dst_dir / "data_archive.json").write_text(json.dumps(arc, ensure_ascii=False), encoding="utf-8")
+              (dst_dir / "data_archive_1.json").write_text(json.dumps(arc, ensure_ascii=False), encoding="utf-8")
+              if isinstance(data, dict):
+                  data["archiveFiles"] = ["data_archive_1.json"]
+                  data["hasArchive"] = bool(arc_meetings)
+          elif isinstance(data, dict):
+              data["archiveFiles"] = []
+              data["hasArchive"] = False
 
-          for fname in ("data.json", "data_archive.json"):
+          if isinstance(data, dict):
+              (dst_dir / "data.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+
+          for fname in ("data.json", "data_archive_1.json"):
               fpath = dst_dir / fname
               if fpath.exists():
                   print(f"[INFO] Prepared lightweight {fpath}: {fpath.stat().st_size} bytes")

@@ -13,6 +13,7 @@ Fully reversible: Rebuilds pmhub.db from scratch in seconds.
 
 import json
 import os
+import re
 import sqlite3
 import sys
 import time
@@ -248,15 +249,29 @@ def seed_db(
 
         # 5. Meetings & Materials
         meetings = list(public_data.get("meetings", []))
-        if archive_json_path.exists():
+        archive_files = public_data.get("archiveFiles")
+        archive_paths = []
+        if isinstance(archive_files, list) and archive_files:
+            archive_paths = [public_json_path.parent / fname for fname in archive_files]
+        elif archive_json_path.exists():
+            archive_paths = [archive_json_path]
+        else:
+            def _shard_key(p: Path):
+                m = re.search(r"data_archive_(\d+)\.json$", p.name)
+                return (0, int(m.group(1))) if m else (1, p.name)
+            archive_paths = sorted(public_json_path.parent.glob("data_archive_*.json"), key=_shard_key)
+
+        for arc_path in archive_paths:
+            if not arc_path.exists():
+                continue
             try:
-                with open(archive_json_path, "r", encoding="utf-8") as f:
+                with open(arc_path, "r", encoding="utf-8") as f:
                     archive_data = json.load(f)
                     archived_meetings = archive_data.get("meetings", [])
                     meetings.extend(archived_meetings)
-                    print(f"[INFO] Loaded {len(archived_meetings)} archived meetings from {archive_json_path}")
+                    print(f"[INFO] Loaded {len(archived_meetings)} archived meetings from {arc_path}")
             except Exception as e_arc:
-                print(f"[WARN] Failed to read archive JSON: {e_arc}", file=sys.stderr)
+                print(f"[WARN] Failed to read archive JSON ({arc_path}): {e_arc}", file=sys.stderr)
         m_rows = []
         mat_rows = []
 

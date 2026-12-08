@@ -26,6 +26,7 @@ DEFAULT_PUBLIC_JSON = BASE_DIR / "docs" / "data.json"
 DEFAULT_ARCHIVE_JSON = BASE_DIR / "docs" / "data_archive.json"
 DEFAULT_ADMIN_JSON = BASE_DIR / "admin" / "admin_data.json"
 DEFAULT_REJECTED_JSON = BASE_DIR / "admin" / "rejected_councils.json"
+MAX_ARCHIVE_SHARD_BYTES = 10 * 1024 * 1024  # 10 MiB per archive shard (well under Cloudflare Pages 25 MiB limit)
 
 
 def export_data(
@@ -298,6 +299,27 @@ def export_data(
 
         total_meetings_count = len(meetings_public)
 
+        # --- Shard Archive Dataset (docs/data_archive_1.json, data_archive_2.json, ...) ---
+        archive_chunks: List[List[Dict[str, Any]]] = []
+        if meetings_archive:
+            base_overhead = len(b'{"meetings":[]}')
+            current_chunk: List[Dict[str, Any]] = []
+            current_bytes = base_overhead
+            for m_dict in meetings_archive:
+                item_bytes = len(json.dumps(m_dict, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+                added_bytes = item_bytes + (1 if current_chunk else 0)
+                if current_chunk and (current_bytes + added_bytes) > MAX_ARCHIVE_SHARD_BYTES:
+                    archive_chunks.append(current_chunk)
+                    current_chunk = [m_dict]
+                    current_bytes = base_overhead + item_bytes
+                else:
+                    current_chunk.append(m_dict)
+                    current_bytes += added_bytes
+            if current_chunk:
+                archive_chunks.append(current_chunk)
+
+        archive_files = [f"data_archive_{idx}.json" for idx in range(1, len(archive_chunks) + 1)]
+
         # --- Build Public Dataset (docs/data.json) ---
         public_dataset = {
             "ministries": ministries,
@@ -307,14 +329,10 @@ def export_data(
             "docTypes": doc_types,
             "initialWatchedCouncilIds": initial_watched_council_ids,
             "lastCrawlTime": last_crawl_time,
-            "hasArchive": bool(meetings_archive),
+            "hasArchive": bool(archive_files),
+            "archiveFiles": archive_files,
             "totalMeetingsCount": total_meetings_count,
             "totalMaterialsCount": total_materials_count
-        }
-
-        # --- Build Archive Dataset (docs/data_archive.json) ---
-        archive_dataset = {
-            "meetings": meetings_archive
         }
 
         # --- Build Admin Dataset (admin/admin_data.json) ---
@@ -338,13 +356,16 @@ def export_data(
         }
 
         # Deterministic JSON export with atomic write & retry (Windows safe)
-        def _safe_write_json(file_path, data_obj):
+        def _safe_write_json(file_path, data_obj, minify=False):
             file_path.parent.mkdir(parents=True, exist_ok=True)
             tmp_path = file_path.with_suffix(".tmp")
             for attempt in range(5):
                 try:
                     with open(tmp_path, "w", encoding="utf-8") as f:
-                        json.dump(data_obj, f, ensure_ascii=False, indent=2)
+                        if minify:
+                            json.dump(data_obj, f, ensure_ascii=False, separators=(",", ":"))
+                        else:
+                            json.dump(data_obj, f, ensure_ascii=False, indent=2)
                     if file_path.exists():
                         try:
                             file_path.unlink()
@@ -361,8 +382,29 @@ def export_data(
         print(f"[INFO] Writing public JSON to {public_json_path}...")
         _safe_write_json(public_json_path, public_dataset)
 
-        print(f"[INFO] Writing archive JSON to {archive_json_path}...")
-        _safe_write_json(archive_json_path, archive_dataset)
+        archive_dir = archive_json_path.parent
+        archive_shard_sizes = []
+        for shard_name, chunk in zip(archive_files, archive_chunks):
+            shard_path = archive_dir / shard_name
+            print(f"[INFO] Writing archive shard JSON to {shard_path} ({len(chunk)} meetings)...")
+            _safe_write_json(shard_path, {"meetings": chunk}, minify=True)
+            archive_shard_sizes.append((shard_name, shard_path.stat().st_size / (1024 * 1024)))
+
+        # Remove legacy single archive file and any leftover surplus shards
+        if archive_json_path.exists():
+            try:
+                archive_json_path.unlink()
+                print(f"[INFO] Removed legacy single archive JSON: {archive_json_path}")
+            except OSError as e_rm:
+                print(f"[WARN] Failed to remove legacy archive JSON {archive_json_path}: {e_rm}", file=sys.stderr)
+        expected_shards = set(archive_files)
+        for old_shard in sorted(archive_dir.glob("data_archive_*.json")):
+            if old_shard.name not in expected_shards:
+                try:
+                    old_shard.unlink()
+                    print(f"[INFO] Removed surplus archive shard: {old_shard}")
+                except OSError as e_rm:
+                    print(f"[WARN] Failed to remove surplus archive shard {old_shard}: {e_rm}", file=sys.stderr)
 
         print(f"[INFO] Writing admin JSON to {admin_json_path}...")
         _safe_write_json(admin_json_path, admin_dataset)
@@ -372,13 +414,14 @@ def export_data(
 
         elapsed = time.time() - start_time
         pub_size_mb = public_json_path.stat().st_size / (1024 * 1024)
-        arc_size_mb = archive_json_path.stat().st_size / (1024 * 1024) if archive_json_path.exists() else 0
+        arc_size_mb = sum(sz for _, sz in archive_shard_sizes)
         adm_size_mb = admin_json_path.stat().st_size / (1024 * 1024)
 
         print(f"[SUCCESS] Export completed successfully in {elapsed:.2f}s!")
         rej_size_kb = rejected_json_path.stat().st_size / 1024 if rejected_json_path.exists() else 0
         print(f"  Public JSON:   {pub_size_mb:.2f} MB ({len(councils_public)} councils, {len(meetings_active)} active meetings)")
-        print(f"  Archive JSON:  {arc_size_mb:.2f} MB ({len(meetings_archive)} archived meetings)")
+        shard_detail = ", ".join(f"{name}: {sz:.2f} MB" for name, sz in archive_shard_sizes) or "none"
+        print(f"  Archive JSON:  {arc_size_mb:.2f} MB total across {len(archive_shard_sizes)} shards ({len(meetings_archive)} archived meetings) [{shard_detail}]")
         print(f"  Admin JSON:    {adm_size_mb:.2f} MB ({len(scraping_rules)} rules, {len(crawl_statuses)} statuses)")
         print(f"  Rejected JSON: {rej_size_kb:.2f} KB ({len(rejected_councils)} rejected councils)")
         return True

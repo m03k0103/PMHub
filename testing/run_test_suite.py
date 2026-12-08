@@ -585,15 +585,45 @@ def check_sqlite_and_split_export_sync(data=None):
         print(f"  [FAIL] JSON パースエラー: {e}")
         return False
 
-    archive_path = os.path.join(PROJECT_ROOT, "docs", "data_archive.json")
+    docs_dir = Path(PROJECT_ROOT) / "docs"
+    archive_files = pub_data.get("archiveFiles")
+    arc_paths = []
+    if isinstance(archive_files, list) and archive_files:
+        arc_paths = [docs_dir / fname for fname in archive_files]
+    else:
+        def _arc_shard_key(p: Path):
+            m = re.search(r"data_archive_(\d+)\.json$", p.name)
+            return (0, int(m.group(1))) if m else (1, p.name)
+        shard_paths = sorted(docs_dir.glob("data_archive_*.json"), key=_arc_shard_key)
+        if shard_paths:
+            arc_paths = shard_paths
+        else:
+            legacy_arc = docs_dir / "data_archive.json"
+            if legacy_arc.exists():
+                arc_paths = [legacy_arc]
+
     arc_meetings = []
-    if os.path.exists(archive_path):
+    for arc_p in arc_paths:
+        if not arc_p.exists():
+            errors.append(f"アーカイブシャードが見つかりません: {arc_p.name}")
+            continue
         try:
-            with open(archive_path, "r", encoding="utf-8") as f_arc:
+            with open(arc_p, "r", encoding="utf-8") as f_arc:
                 arc_data = json.load(f_arc)
-                arc_meetings = arc_data.get("meetings", [])
+                arc_meetings.extend(arc_data.get("meetings", []))
         except Exception as e_arc:
-            errors.append(f"アーカイブ JSON パースエラー: {e_arc}")
+            errors.append(f"アーカイブ JSON パースエラー ({arc_p.name}): {e_arc}")
+
+    # 4b. Cloudflare Pages 1ファイル 25 MiB 上限再発防止ガード
+    max_pages_file_bytes = 25 * 1024 * 1024
+    for pub_item in docs_dir.iterdir():
+        if pub_item.is_file():
+            fsize = pub_item.stat().st_size
+            if fsize >= max_pages_file_bytes:
+                errors.append(
+                    f"公開ファイル {pub_item.name} が Cloudflare Pages 上限 (25 MiB) 以上です: "
+                    f"{fsize / (1024 * 1024):.2f} MiB"
+                )
 
     pub_councils = pub_data.get("councils", [])
     pub_meetings = pub_data.get("meetings", [])
