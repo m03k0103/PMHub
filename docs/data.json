@@ -6388,7 +6388,8 @@
       "category": "COUNCIL",
       "name": "AI・デジタル改革推進会議",
       "officialUrl": "https://www.digital.go.jp/councils/ai_digital",
-      "pastYearCount": 0
+      "pastYearCount": 2,
+      "isNewlyDiscovered": true
     },
     {
       "id": "digital-ai_digital_expert",
@@ -11971,7 +11972,8 @@
       "name": "教科用図書検定調査審議会総会",
       "officialUrl": "https://www.mext.go.jp/b_menu/shingi/tosho/mext_00174.html",
       "description": "教科用図書検定調査審議会の総会。教科用図書の検定基準や検定結果等の審議を行う。",
-      "pastYearCount": 9
+      "pastYearCount": 6,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mext-715",
@@ -12663,8 +12665,7 @@
       "category": "PANEL",
       "name": "自殺総合対策の推進に関する有識者会議",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/other-syakai_396747_00002.html",
-      "pastYearCount": 14,
-      "isNewlyDiscovered": true
+      "pastYearCount": 14
     },
     {
       "id": "mhlw-3030",
@@ -12944,7 +12945,8 @@
       "category": "SECTION",
       "name": "予防接種・ワクチン分科会 予防接種基本方針部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127714.html",
-      "pastYearCount": 80
+      "pastYearCount": 80,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-817",
@@ -15018,8 +15020,7 @@
       "name": "社会保障審議会 介護保険部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734.html",
       "description": "厚生労働省社会保障審議会における社会保障審議会 介護保険部会。",
-      "pastYearCount": 52,
-      "isNewlyDiscovered": true
+      "pastYearCount": 52
     },
     {
       "id": "mhlw-shakai_hosho_kaigo_kyuufu",
@@ -19255,12 +19256,139 @@
       ]
     },
     {
+      "id": "digital-ai_digital-20261207-002",
+      "councilId": "digital-ai_digital",
+      "name": "AI・デジタル改革推進会議(第2回)",
+      "date": "2026/12/07",
+      "officialUrl": "https://www.digital.go.jp/councils/ai_digital/030f4a66-ed3d-44f6-88db-4108b394e5cd",
+      "isNewlyDiscovered": true,
+      "materials": [
+        {
+          "name": "議事次第",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/030f4a66-ed3d-44f6-88db-4108b394e5cd/2ef80e22/20261207_meeting_ai-digital_minutes.pdf"
+        },
+        {
+          "name": "資料1 古川大臣提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/030f4a66-ed3d-44f6-88db-4108b394e5cd/5dc0afb4/20261207_meeting_ai-digital_docs_01.pdf"
+        },
+        {
+          "name": "資料2 内閣府特命担当大臣(規制改革)提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/030f4a66-ed3d-44f6-88db-4108b394e5cd/90abb002/20261207_meeting_ai-digital_docs_02.pdf"
+        },
+        {
+          "name": "資料3 AX社会実装担当大臣提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/030f4a66-ed3d-44f6-88db-4108b394e5cd/18848f81/20261207_meeting_ai-digital_docs_03.pdf"
+        },
+        {
+          "name": "資料4 北野構成員提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/030f4a66-ed3d-44f6-88db-4108b394e5cd/617cf5db/20261207_meeting_ai-digital_docs_04.pdf"
+        },
+        {
+          "name": "資料5 宍戸構成員提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/030f4a66-ed3d-44f6-88db-4108b394e5cd/5d3149c6/20261207_meeting_ai-digital_docs_05.pdf"
+        },
+        {
+          "name": "資料6 丸山構成員提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/030f4a66-ed3d-44f6-88db-4108b394e5cd/74413b73/20261207_meeting_ai-digital_docs_06.pdf"
+        },
+        {
+          "name": "資料7 村岡構成員提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/030f4a66-ed3d-44f6-88db-4108b394e5cd/0aec1b7e/20261207_meeting_ai-digital_docs_07.pdf"
+        },
+        {
+          "name": "資料8 山口構成員提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/030f4a66-ed3d-44f6-88db-4108b394e5cd/13c46c39/20261207_meeting_ai-digital_docs_08.pdf"
+        },
+        {
+          "name": "資料9 吉永構成員提出資料",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/030f4a66-ed3d-44f6-88db-4108b394e5cd/11312930/20261207_meeting_ai-digital_docs_09.pdf"
+        },
+        {
+          "name": "資料10 AI・デジタル改革原則(案)及び「人」のみを前提とした規制・制度に係るAI時代の基本的な考え方(案)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/030f4a66-ed3d-44f6-88db-4108b394e5cd/8d06d662/20261207_meeting_ai-digital_docs_10.pdf"
+        },
+        {
+          "name": "資料11 AX社会実装加速化プラン(案)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/030f4a66-ed3d-44f6-88db-4108b394e5cd/7b467b9e/20261207_meeting_ai-digital_docs_11.pdf"
+        },
+        {
+          "name": "資料12 AI・デジタル改革中間整理(案)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/030f4a66-ed3d-44f6-88db-4108b394e5cd/8ac34d2b/20261207_meeting_ai-digital_docs_12.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mext-714-20261207-004",
+      "councilId": "mext-714",
+      "name": "第4回 教科用図書検定調査審議会総会",
+      "date": "2026/12/07",
+      "officialUrl": "https://www.mext.go.jp/b_menu/shingi/tosho/016-5/siryo/1414759_00003.htm",
+      "isNewlyDiscovered": true,
+      "materials": [
+        {
+          "name": "【資料1】本日のタイムスケジュール",
+          "url": "https://www.mext.go.jp/content/20261207-mxt_kyokasyo02-000053741_01.pdf"
+        },
+        {
+          "name": "【資料2-1】デジタルな形態を含む教科書の発行・採択等に関する指針(概要)",
+          "url": "https://www.mext.go.jp/content/20261207-mxt_kyokasyo02-000053741_02-1.pdf"
+        },
+        {
+          "name": "【資料2-2】デジタルな形態を含む教科書の発行・採択等に関する指針(令和8年12月1日文部科学大臣決定)",
+          "url": "https://www.mext.go.jp/content/20261207-mxt_kyokasyo02-000053741_02-2.pdf"
+        },
+        {
+          "name": "【資料3-1】教科書検定の改善に関する各部会における主な御意見(概要)",
+          "url": "https://www.mext.go.jp/content/20261207-mxt_kyokasyo02-000053741_03-1.pdf"
+        },
+        {
+          "name": "【資料3-2】教科書検定の改善に関する各部会における主な御意見(第1,2,3,5,6,7部会)",
+          "url": "https://www.mext.go.jp/content/20261207-mxt_kyokasyo02-000053741_03-2.pdf"
+        },
+        {
+          "name": "【資料4】各部会における個別の検討事項(第1,2,3,5,6,7部会)",
+          "url": "https://www.mext.go.jp/content/20261207-mxt_kyokasyo02-000053741_04.pdf"
+        },
+        {
+          "name": "【資料5-1】全国連合小学校長会意見書",
+          "url": "https://www.mext.go.jp/content/20261207-mxt_kyokasyo02-000053741_05-1.pdf"
+        },
+        {
+          "name": "【資料5-2】全日本中学校長会意見書",
+          "url": "https://www.mext.go.jp/content/20261207-mxt_kyokasyo02-000053741_05-2.pdf"
+        },
+        {
+          "name": "【資料5-3】全国高等学校長協会意見書",
+          "url": "https://www.mext.go.jp/content/20261207-mxt_kyokasyo02-000053741_05-3.pdf"
+        },
+        {
+          "name": "【資料5-4】全国市町村教育委員会連合会意見書",
+          "url": "https://www.mext.go.jp/content/20261207-mxt_kyokasyo02-000053741_05-4.pdf"
+        },
+        {
+          "name": "【資料5-5】一般社団法人教科書協会意見書",
+          "url": "https://www.mext.go.jp/content/20261207-mxt_kyokasyo02-000053741_05-5.pdf"
+        },
+        {
+          "name": "【参考資料1】次期学習指導要領の実施に向けた教科書検定の改善に関する検討課題",
+          "url": "https://www.mext.go.jp/content/20261207-mxt_kyokasyo02-000053741_06.pdf"
+        },
+        {
+          "name": "【参考資料2】教科用図書検定調査審議会総括部会委員名簿",
+          "url": "https://www.mext.go.jp/content/20261207-mxt_kyokasyo02-000053741_07.pdf"
+        },
+        {
+          "name": "【参考資料3】教科用図書検定調査審議会令",
+          "url": "https://www.mext.go.jp/content/20261207-mxt_kyokasyo02-000053741_08.pdf"
+        }
+      ]
+    },
+    {
       "id": "mhlw-3029-20261207-014",
       "councilId": "mhlw-3029",
       "name": "第14回 自殺総合対策の推進に関する有識者会議",
       "date": "2026/12/07",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_77846.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -19334,7 +19462,6 @@
       "name": "第140回 社会保障審議会 介護保険部会",
       "date": "2026/12/07",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_77820.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "資料1 持続可能性の確保(給付と負担)について",
@@ -23093,7 +23220,7 @@
       "councilId": "mhlw-816",
       "name": "第79回 予防接種・ワクチン分科会 予防接種基本方針部会",
       "date": "2026/11/19",
-      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127714.html",
+      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_77307.html",
       "materials": [
         {
           "name": "01第79回厚生科学審議会予防接種・ワクチン分科会予防接種基本方針部会議事次第及び委員名簿",
@@ -26802,6 +26929,11 @@
         {
           "name": "第219回医療保険部会資料(全体版)",
           "url": "https://www.mhlw.go.jp/content/12401000/001765882.pdf"
+        },
+        {
+          "name": "議事録",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77901.html",
+          "type": "HTML"
         }
       ]
     },
@@ -32727,6 +32859,10 @@
         {
           "name": "【参考資料8】永田委員提出資料[227KB]",
           "url": "https://www.mhlw.go.jp/content/12000000/001758527.pdf"
+        },
+        {
+          "name": "議事録",
+          "url": "https://www.mhlw.go.jp/content/12000000/001775739.pdf"
         }
       ]
     },
@@ -227682,8 +227818,8 @@
     "cas-zensedai_hosyo",
     "mof-zaiseiseido_bunkakai"
   ],
-  "lastCrawlTime": "2026/12/07 02:15",
+  "lastCrawlTime": "2026/12/08 07:01",
   "hasArchive": true,
-  "totalMeetingsCount": 25830,
-  "totalMaterialsCount": 164413
+  "totalMeetingsCount": 25832,
+  "totalMaterialsCount": 164442
 }
