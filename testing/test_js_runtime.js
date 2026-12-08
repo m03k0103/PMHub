@@ -444,7 +444,7 @@ function createMockDOM(sampleData, sampleRejected) {
           json: async () => sampleRejected
         };
       }
-      if (url.includes('data_archive.json')) {
+      if (url.includes('data_archive')) {
         return {
           ok: true,
           status: 200,

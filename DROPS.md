@@ -1,8 +1,8 @@
 # PMHub 改善・機能実装（Drop）マスタードキュメント (DROPS.md)
 
 > **最終更新**: 2026-12-09  
-> **最新 Drop**: **Drop 159**（2026-12-09 完了）  
-> **次期予定 Drop**: **Drop 160**（Track [Core-Policy-Filter]: 「重要政策会議のみ」クイック絞り込み機能、または Track [Search]）  
+> **最新 Drop**: **Drop 160**（2026-12-09 完了）  
+> **次期予定 Drop**: **Drop 161**（Track [Core-Policy-Filter]: 「重要政策会議のみ」クイック絞り込み機能、または Track [Search]）  
 > 
 > 本ドキュメントは、PMHub の継続的改善ロードマップおよび実装記録を一元管理するマスタードキュメントです。  `
 > 今後の構想テーマは **「Track（トラック）」** として管理し、着手・個別実装単位は最新連番を付与した **「Drop（ドロップ）」** として連番アーカイブします。  `
@@ -304,6 +304,7 @@ GitHub Actions で自動更新・push されたリモートの最新データ（
 | **Drop 157** | **SMEA年号単体見出し誤登録・PPCグローバルナビ重複の是正と再発防止ガード実装** | **ケース4検出の既存データ2系統の横展開クレンジング＆再発防止ガード配備**<br>1. **SMEA年号単体ゴミ会議体の却下削除 & ディスカバリー除外ガード**: `smea-160921jigyousyoukei`（`平成28年` / 2099仮日付）を含む全5件の年号単体誤抽出会議体（3開催回・3資料含む）を `rejected_councils` 登録の上削除し、`is_non_council_noise()`（`admin/discovery_modules/noise_filters.py`）に元号・西暦年単体見出し除外を追加。<br>2. **PPC `?ref=gnavi`・法改正特集重複開催回の削除 & クローラー除外ガード**: `ppc-ai_privacy`・`ppc-kondankai`・`ppc-personalinfo_kentoukai` に混入した `?ref=gnavi` / `改正個人情報保護法について` 重複開催回5件（65資料含む）を削除し、`_GENERIC_INDEX_URL_PATTERNS` へ `[?&]ref=(?:gnavi\|fnavi\|snavi\|navi)\b` を追加するとともに `PPC` 除外パターン・タイトル（DB `ministries` およびフォールバック設定双方）を拡充。<br>3. **単体テスト追加（`test_crawler_foundation.py`, `test_discover_councils.py`）＆ 統合テスト全合格復旧**。 | **年号単体5会議体・PPC重複5開催回を除去（2099日付・?ref=gnavi 0件）、全25,873開催回重複ゼロ、統合10/10ケース＋単体14/14種完全合格** |
 | **Drop 158** | **会議体直リンクURL（`?council={ID}`）の単一会議体表示モード実装** | **会議体「URLをコピー」から開くURLを一覧スクロールから専用単一会議体表示ビューへ刷新**<br>1. **`?council={ID}` の単一会議体専用化（`docs/app.js`）**: 通常一覧でアコーディオンを開閉しても `?council=` をアドレスバーへ付与しないよう `serializeStateToSearchParams()` および `toggleCouncilAccordion()` を変更し、`?council={ID}` 開封時は統計ストリップ・モード切替・検索/フィルターバーを隠して該当会議体カード1件（常時展開）のみを描画。<br>2. **一覧戻り導線・アーカイブ優先読込・開催回直リンク対応（`docs/index.html`, `docs/styles.css`, `docs/app.js`）**: 「← すべての会議体一覧に戻る」バー（`#singleCouncilBar`）、ロゴ・タブ切替での一覧復帰、`?council={ID}` 時の `data_archive.json` 優先ロードによる全開催回表示、`?council={ID}&meeting={MID}` の単一会議体背景＋モーダル表示、未存在ID時の案内カード（「指定された会議体が見つかりませんでした」）を実装。<br>3. **単体・ランタイム検証追加（`testing/app.test.js`, `testing/test_js_runtime.js`）**。 | **単一会議体表示・未存在案内・一覧復帰対応、U1 (58テスト) / ケース3 / 統合10ケース＋単体14種完全合格** |
 | **Drop 159** | **Cloudflare Pages カスタムサブドメイン（`https://pmhub.sibw.dev`）公開対応** | **ルートパス（`/`）基準統一・OGP/canonical更新・`sibw.dev` 戻り導線・`*.pages.dev` インデックス防止設定**<br>1. **ルートパス基準統一（`docs/index.html`, `docs/app.js`）**: アセット参照（`/favicon.svg`, `/styles.css?v=20261209`, `/app.js?v=20261209`）および JSON 取得（`/data.json`, `/data_archive.json`）をルート `/` 基準へ統一。<br>2. **OGP / canonical / OGP画像更新（`docs/index.html`, `scripts/generate_ogp.py`, `docs/ogp.png`）**: `canonical`, `og:url`, `og:image`, `twitter:image` を `https://pmhub.sibw.dev/` 基準へ変更し、`docs/ogp.png`（1200×630px）の URL 表記を `pmhub.sibw.dev` に再生成。<br>3. **ポータル導線 & `*.pages.dev` インデックス防止（`docs/index.html`, `docs/_headers`）**: フッターに `sibw.dev`（`https://sibw.dev`）リンクを追加し、`docs/_headers` へ `https://*.pages.dev/*` 向け `X-Robots-Tag: noindex, nofollow` を新設。 | **ルート配信全7ファイル200 OK、統合10/10ケース＋単体14/14種完全合格（60.20s）** |
+| **Drop 160** | **アーカイブ JSON のシャード分割による Cloudflare Pages 25 MiB 上限対応** | **30.85 MiB 超の `docs/data_archive.json` を 10 MiB 単位のシャード JSON へ自動分割**<br>1. **シャード出力（`admin/db/export_data.py`）**: `MAX_ARCHIVE_SHARD_BYTES = 10 MiB` で minify 出力した `docs/data_archive_1.json` 〜 `data_archive_3.json` へ自動分割し、`docs/data.json` に `archiveFiles` を出力（旧 `docs/data_archive.json`・余剰シャードは自動削除）。<br>2. **フロント・同期・CI・テスト対応（`docs/app.js`, `sync_from_json.py`, `seed_db.py`, `automation_report.py`, `crawl.yml`, `zap-dast.yml`, `run_test_suite.py`, `test_js_runtime.js`）**: `Promise.all` 並列シャード読込、単一ファイル互換維持のシャード読込、および公開ファイル 25 MiB 未満自動検査ガードを実装。 | **アーカイブ3分割（10.00/10.00/3.71 MiB）、25 MiB未満ガード完備、統合10/10ケース＋単体14/14種完全合格（87.05s）** |
 
 ---
 
@@ -5377,3 +5378,29 @@ python testing/run_test_suite.py --all-layers : PASSED（統合10ケース＋全
 
 #### 4. 今後の課題・ネクストアクション
 - Cloudflare Pages ダッシュボードにて Build command 空（または不要）、Build output directory `docs` でデプロイし、カスタムドメイン `pmhub.sibw.dev` の本番反映および `*.pages.dev` 側の `X-Robots-Tag: noindex, nofollow` レスポンスヘッダーを確認する。
+
+### Drop 160: アーカイブ JSON のシャード分割による Cloudflare Pages 25 MiB 上限対応 (2026-12-09 完了)
+
+#### 1. 背景と目的
+- **Cloudflare Pages デプロイ失敗の解消**:
+  Cloudflare Pages（プロジェクト `pmhub` / `pmhub-a38.pages.dev`）への初回デプロイ時に `docs/data_archive.json`（実測 30.85 MiB / minify 後も 23.71 MiB）が 1 ファイルあたりの上限（25 MiB）に抵触しデプロイが失敗した。今後のデータ増加でも上限に再抵触しないよう、アーカイブ JSON の自動シャード分割方式へ移行した。
+
+#### 2. 主要な施策・修正内容
+1. **アーカイブ JSON シャード自動分割出力（`admin/db/export_data.py`）**:
+   - `MAX_ARCHIVE_SHARD_BYTES = 10 * 1024 * 1024`（10 MiB）および `_safe_write_json(..., minify=...)` を導入。
+   - `meetings_archive` を 10 MiB 上限単位のシャード（`docs/data_archive_1.json`, `data_archive_2.json`, `data_archive_3.json`）へ minify 分割出力し、`docs/data.json` に `"archiveFiles"` を追加。旧 `docs/data_archive.json` および余剰シャードは自動削除。
+2. **フロントエンド並列読込対応（`docs/app.js`）**:
+   - `window.ARCHIVE_FILES` を保持し、`fetchArchiveData()` で `Promise.all` により全シャードを並列取得・結合するよう更新（`archiveFiles` 未設定時は `/data_archive.json` フォールバック）。
+3. **同期・シード・差分レポート・CI ワークフロー更新（`admin/db/sync_from_json.py`, `admin/db/seed_db.py`, `admin/tools/automation_report.py`, `.github/workflows/crawl.yml`, `.github/workflows/zap-dast.yml`）**:
+   - 各ツールで `archiveFiles` / `archive_json_path` / `data_archive_*.json` をシームレスに読み込む互換対応を実施。
+   - `crawl.yml` の `git add` を `git add -A -- 'docs/data_archive*.json'` に更新し、`zap-dast.yml` もシャード形式で軽量データを生成するよう更新。
+4. **テストスイート対応と 25 MiB 上限再発防止ガード追加（`testing/run_test_suite.py`, `testing/test_js_runtime.js`）**:
+   - ケース 5 にシャード読込対応と `docs/` 配下の全公開ファイル 25 MiB 未満検査ガードを追加。`test_js_runtime.js` のモック判定も更新。
+
+#### 3. 達成された指標・成果
+- **ファイルサイズ削減・分割**: `docs/data_archive.json`（30.85 MiB）を `data_archive_1.json`（10.00 MiB）・`data_archive_2.json`（10.00 MiB）・`data_archive_3.json`（3.71 MiB）の計 23.71 MiB（20,317 件）へ分割。
+- **統合テストスイート（`testing/run_test_suite.py --all-layers`）**: 統合 10/10 ケース（25 MiB ガード含む）＋単体 14/14 種すべて完全合格（所要時間 87.05 秒）。
+
+#### 4. 次回クロール時の挙動・影響とネクストアクション
+- 手動登録データ（`manualLock`）および `local_docs/` への影響はなく、次回定時クロール以降も `export_data.py` と `crawl.yml` が 10 MiB 単位シャードを自動再生成・コミットするため 25 MiB 上限に抵触しない。
+- `main` マージ・push 後、Cloudflare Pages の再デプロイ完了と `https://pmhub.sibw.dev/` の本番疎通を確認する。

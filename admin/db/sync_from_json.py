@@ -22,10 +22,11 @@ Key Protections (PMM & ManualLock Integrity):
 
 import argparse
 import json
+import re
 import sqlite3
 import sys
 from pathlib import Path
-from typing import Dict, Any, Optional
+from typing import Dict, Any, List, Optional
 
 # Ensure UTF-8 output on Windows CP932
 if hasattr(sys.stdout, "reconfigure"):
@@ -55,6 +56,33 @@ def load_json(path: Path) -> Optional[Dict[str, Any]]:
         return None
 
 
+def load_archive_meetings(
+    public_data: Dict[str, Any],
+    public_json_path: Path,
+    archive_json_path: Optional[Path] = None,
+) -> List[Dict[str, Any]]:
+    """Load archived meetings from sharded archiveFiles, legacy file, or globbed shards."""
+    base_dir = public_json_path.parent
+    archive_files = public_data.get("archiveFiles")
+    paths: List[Path] = []
+    if isinstance(archive_files, list) and archive_files:
+        paths = [base_dir / fname for fname in archive_files]
+    elif archive_json_path is not None and archive_json_path.exists():
+        paths = [archive_json_path]
+    else:
+        def _shard_key(p: Path):
+            m = re.search(r"data_archive_(\d+)\.json$", p.name)
+            return (0, int(m.group(1))) if m else (1, p.name)
+        paths = sorted(base_dir.glob("data_archive_*.json"), key=_shard_key)
+
+    meetings: List[Dict[str, Any]] = []
+    for p in paths:
+        data = load_json(p)
+        if data and isinstance(data.get("meetings"), list):
+            meetings.extend(data["meetings"])
+    return meetings
+
+
 def sync_database(
     db_path: Path = DEFAULT_DB_PATH,
     public_json_path: Path = DEFAULT_PUBLIC_JSON,
@@ -74,7 +102,7 @@ def sync_database(
     if not public_data:
         raise ValueError(f"Public data JSON not found or invalid: {public_json_path}")
 
-    archive_data = load_json(archive_json_path) or {}
+    archive_data = {"meetings": load_archive_meetings(public_data, public_json_path, archive_json_path)}
     admin_data = load_json(admin_json_path) or {}
 
     stats = {
