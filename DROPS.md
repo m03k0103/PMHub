@@ -1,8 +1,8 @@
 # PMHub 改善・機能実装（Drop）マスタードキュメント (DROPS.md)
 
-> **最終更新**: 2026-12-08  
-> **最新 Drop**: **Drop 158**（2026-12-08 完了）  
-> **次期予定 Drop**: **Drop 159**（Track [Core-Policy-Filter]: 「重要政策会議のみ」クイック絞り込み機能、または Track [Search]）  
+> **最終更新**: 2026-12-09  
+> **最新 Drop**: **Drop 159**（2026-12-09 完了）  
+> **次期予定 Drop**: **Drop 160**（Track [Core-Policy-Filter]: 「重要政策会議のみ」クイック絞り込み機能、または Track [Search]）  
 > 
 > 本ドキュメントは、PMHub の継続的改善ロードマップおよび実装記録を一元管理するマスタードキュメントです。  `
 > 今後の構想テーマは **「Track（トラック）」** として管理し、着手・個別実装単位は最新連番を付与した **「Drop（ドロップ）」** として連番アーカイブします。  `
@@ -303,6 +303,7 @@ GitHub Actions で自動更新・push されたリモートの最新データ（
 | **Drop 156** | **SNSシェア対応（URLパラメータ直リンク共有・静的OGP/Twitter Card・フッターポートフォリオ導線）** | **特定切り口URL共有・静的OGP画像自動生成・姉妹ツール相互送客の実装**<br>1. **URLパラメータ同期・復元（`docs/app.js`, `docs/index.html`, `docs/styles.css`）**: 検索語・省庁・種別・期間・並び替え・新着/ウォッチフィルタ・表示モード・統計軸・会議体展開（`council`）・開催回モーダル（`meeting`）を `URLSearchParams` + `history.replaceState` で同期・復元し、ヘッダー/モーダル/会議体/開催回の各所に直リンク「URLをコピー」ボタン＋トースト通知を配備。<br>2. **OGP / Twitter Card & 静的OGP画像生成（`scripts/generate_ogp.py`, `docs/ogp.png`）**: `summary_large_image` 等メタタグ一式を設定し、Pillowにより実統計入り1200×630px画像 `docs/ogp.png` を生成。<br>3. **フッター導線（`docs/index.html`, `docs/styles.css`）**: 制作者（`m03k0103`）と姉妹ツール（Giin、World Blocs）への外部リンクを既存デザイン準拠で追加。 | **`testing/app.test.js` 58件・`test_js_runtime.js` 全項目・統合スイート9/10ケース＋単体14種合格（ケース4は作業前`4552c44`由来既存データ2件でFAIL）** |
 | **Drop 157** | **SMEA年号単体見出し誤登録・PPCグローバルナビ重複の是正と再発防止ガード実装** | **ケース4検出の既存データ2系統の横展開クレンジング＆再発防止ガード配備**<br>1. **SMEA年号単体ゴミ会議体の却下削除 & ディスカバリー除外ガード**: `smea-160921jigyousyoukei`（`平成28年` / 2099仮日付）を含む全5件の年号単体誤抽出会議体（3開催回・3資料含む）を `rejected_councils` 登録の上削除し、`is_non_council_noise()`（`admin/discovery_modules/noise_filters.py`）に元号・西暦年単体見出し除外を追加。<br>2. **PPC `?ref=gnavi`・法改正特集重複開催回の削除 & クローラー除外ガード**: `ppc-ai_privacy`・`ppc-kondankai`・`ppc-personalinfo_kentoukai` に混入した `?ref=gnavi` / `改正個人情報保護法について` 重複開催回5件（65資料含む）を削除し、`_GENERIC_INDEX_URL_PATTERNS` へ `[?&]ref=(?:gnavi\|fnavi\|snavi\|navi)\b` を追加するとともに `PPC` 除外パターン・タイトル（DB `ministries` およびフォールバック設定双方）を拡充。<br>3. **単体テスト追加（`test_crawler_foundation.py`, `test_discover_councils.py`）＆ 統合テスト全合格復旧**。 | **年号単体5会議体・PPC重複5開催回を除去（2099日付・?ref=gnavi 0件）、全25,873開催回重複ゼロ、統合10/10ケース＋単体14/14種完全合格** |
 | **Drop 158** | **会議体直リンクURL（`?council={ID}`）の単一会議体表示モード実装** | **会議体「URLをコピー」から開くURLを一覧スクロールから専用単一会議体表示ビューへ刷新**<br>1. **`?council={ID}` の単一会議体専用化（`docs/app.js`）**: 通常一覧でアコーディオンを開閉しても `?council=` をアドレスバーへ付与しないよう `serializeStateToSearchParams()` および `toggleCouncilAccordion()` を変更し、`?council={ID}` 開封時は統計ストリップ・モード切替・検索/フィルターバーを隠して該当会議体カード1件（常時展開）のみを描画。<br>2. **一覧戻り導線・アーカイブ優先読込・開催回直リンク対応（`docs/index.html`, `docs/styles.css`, `docs/app.js`）**: 「← すべての会議体一覧に戻る」バー（`#singleCouncilBar`）、ロゴ・タブ切替での一覧復帰、`?council={ID}` 時の `data_archive.json` 優先ロードによる全開催回表示、`?council={ID}&meeting={MID}` の単一会議体背景＋モーダル表示、未存在ID時の案内カード（「指定された会議体が見つかりませんでした」）を実装。<br>3. **単体・ランタイム検証追加（`testing/app.test.js`, `testing/test_js_runtime.js`）**。 | **単一会議体表示・未存在案内・一覧復帰対応、U1 (58テスト) / ケース3 / 統合10ケース＋単体14種完全合格** |
+| **Drop 159** | **Cloudflare Pages カスタムサブドメイン（`https://pmhub.sibw.dev`）公開対応** | **ルートパス（`/`）基準統一・OGP/canonical更新・`sibw.dev` 戻り導線・`*.pages.dev` インデックス防止設定**<br>1. **ルートパス基準統一（`docs/index.html`, `docs/app.js`）**: アセット参照（`/favicon.svg`, `/styles.css?v=20261209`, `/app.js?v=20261209`）および JSON 取得（`/data.json`, `/data_archive.json`）をルート `/` 基準へ統一。<br>2. **OGP / canonical / OGP画像更新（`docs/index.html`, `scripts/generate_ogp.py`, `docs/ogp.png`）**: `canonical`, `og:url`, `og:image`, `twitter:image` を `https://pmhub.sibw.dev/` 基準へ変更し、`docs/ogp.png`（1200×630px）の URL 表記を `pmhub.sibw.dev` に再生成。<br>3. **ポータル導線 & `*.pages.dev` インデックス防止（`docs/index.html`, `docs/_headers`）**: フッターに `sibw.dev`（`https://sibw.dev`）リンクを追加し、`docs/_headers` へ `https://*.pages.dev/*` 向け `X-Robots-Tag: noindex, nofollow` を新設。 | **ルート配信全7ファイル200 OK、統合10/10ケース＋単体14/14種完全合格（60.20s）** |
 
 ---
 
@@ -5350,3 +5351,29 @@ python testing/run_test_suite.py --all-layers : PASSED（統合10ケース＋全
 #### 4. クローラーへの影響・今後の課題・アクション
 - 本改修は公開ポータルフロントエンド（`docs/`）のみの変更であり、クローラー・スクレイピングルール・SQLiteマスターDB・JSONデータへの影響はない。
 - 次期 **Drop 159** にて `Track [Core-Policy-Filter]` または `Track [Search]` 等の検討を進める。
+
+### Drop 159: Cloudflare Pages カスタムサブドメイン（`https://pmhub.sibw.dev`）公開対応 (2026-12-09 完了)
+
+#### 1. 背景と目的
+- **独自サブドメイン `https://pmhub.sibw.dev` での Cloudflare Pages 公開準備**:
+  従来の GitHub Pages サブパス（`/PMHub/`）構成から、ルートパス（`/`）配信を前提とした Cloudflare Pages カスタムドメイン `https://pmhub.sibw.dev` 公開へ対応するため、ルートパス統一、OGP・canonical URL 更新、ポータル `sibw.dev` への戻り導線追加、および `*.pages.dev` プレビュー・デフォルトドメインの検索インデックス防止設定を実施した。
+
+#### 2. 主要な施策・修正内容
+1. **ルートパス（`/`）基準のアセット・データ参照統一（`docs/index.html`, `docs/app.js`）**:
+   - `docs/index.html` の静的アセット参照を `/favicon.svg`、`/styles.css?v=20261209`、`/app.js?v=20261209` へ変更。
+   - `docs/app.js` のデータ取得先を `/data.json` および `/data_archive.json` へ統一。
+2. **メタタグ・OGP・canonical・OGP 画像更新（`docs/index.html`, `scripts/generate_ogp.py`, `docs/ogp.png`）**:
+   - `canonical`、`og:url` を `https://pmhub.sibw.dev/` に、`og:image`、`twitter:image` を `https://pmhub.sibw.dev/ogp.png` に更新。
+   - `scripts/generate_ogp.py` の下部 URL 表示を `pmhub.sibw.dev` に変更し、`docs/ogp.png`（1200×630px, 100,464 bytes）を再生成。
+3. **ポータル導線追加と `*.pages.dev` インデックス防止（`docs/index.html`, `docs/_headers`）**:
+   - フッター（`.footer-portfolio-bar`）にポータル `sibw.dev`（`https://sibw.dev`）へのリンクを追加（`target="_blank" rel="noopener noreferrer"`）。
+   - Cloudflare Pages 公開ディレクトリ `docs/` 配下に `docs/_headers` を新設し、`https://*.pages.dev/*` に対して `X-Robots-Tag: noindex, nofollow` を設定。
+4. **検証テストの更新（`testing/test_js_runtime.js`）**:
+   - OGP / canonical 検証パターン、ルート基準アセット参照検証、`docs/_headers` 検証、`https://sibw.dev` フッターリンク検証を追加し、モックテスト `pathname` を `/` 基準に更新。
+
+#### 3. 達成された指標・成果
+- **ルートパス配信検証**: `docs/` ルート基準のローカル HTTP 配信にて `/`・`/favicon.svg`・`/styles.css?v=20261209`・`/app.js?v=20261209`・`/ogp.png`・`/_headers`・`/data.json` 全 7 件 `200 OK` を確認。
+- **統合テストスイート（`testing/run_test_suite.py --all-layers`）**: 統合 10/10 ケース＋単体 14/14 種すべて完全合格（所要時間 60.20秒）。
+
+#### 4. 今後の課題・ネクストアクション
+- Cloudflare Pages ダッシュボードにて Build command 空（または不要）、Build output directory `docs` でデプロイし、カスタムドメイン `pmhub.sibw.dev` の本番反映および `*.pages.dev` 側の `X-Robots-Tag: noindex, nofollow` レスポンスヘッダーを確認する。
