@@ -2371,3 +2371,65 @@ body {
 [data-theme="dark"] .council-accordion-card.council-card-highlight {
   box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.28);
 }
+
+/* SINGLE COUNCIL MODE (?council={id}) */
+body.single-council-mode .hero-stats-strip,
+body.single-council-mode .view-mode-toggle,
+body.single-council-mode .filter-panel {
+  display: none;
+}
+
+.single-council-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.single-council-bar.hidden {
+  display: none;
+}
+
+.btn-back-to-list {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.95rem;
+  border-radius: var(--radius-md, 8px);
+  border: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.btn-back-to-list:hover {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+  background: rgba(37, 99, 235, 0.08);
+}
+
+.council-accordion-card.single-council-card .council-accordion-header {
+  cursor: default;
+}
+
+.council-accordion-card.single-council-card .council-expand-arrow {
+  display: none;
+}
+
+.single-council-not-found {
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+}
+
+.single-council-not-found h3 {
+  margin: 0.75rem 0 0.5rem;
+}
+
+.single-council-not-found p {
+  margin-bottom: 1.25rem;
+  color: var(--text-secondary);
+}
