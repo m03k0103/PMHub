@@ -2850,7 +2850,8 @@
       "name": "消費者委員会",
       "officialUrl": "https://www.cao.go.jp/consumer/iinkai/index.html",
       "description": "内閣府に設置された独立機関として、消費者行政全般の施策を監視し建議する委員会本会議。",
-      "pastYearCount": 23
+      "pastYearCount": 25,
+      "isNewlyDiscovered": true
     },
     {
       "id": "cao-space_anpo",
@@ -8730,8 +8731,7 @@
       "category": "WORKING_GROUP",
       "name": "保険制度ワーキング・グループ",
       "officialUrl": "https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/hokenseido_wg_index.html",
-      "pastYearCount": 3,
-      "isNewlyDiscovered": true
+      "pastYearCount": 3
     },
     {
       "id": "fsa-kinyu_insider_wg",
@@ -12472,8 +12472,7 @@
       "category": "STUDY",
       "name": "医療関係職種の安定的な養成・確保に関する検討会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/other-isei_436723_00018.html",
-      "pastYearCount": 6,
-      "isNewlyDiscovered": true
+      "pastYearCount": 6
     },
     {
       "id": "mhlw-2861",
@@ -12705,7 +12704,24 @@
       "category": "COUNCIL",
       "name": "高齢者の活躍促進と年齢区分等に関するプロジェクトチーム",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/0001210262_00107.html",
-      "pastYearCount": 1,
+      "pastYearCount": 1
+    },
+    {
+      "id": "mhlw-3040",
+      "ministry": "MHLW",
+      "category": "STUDY",
+      "name": "小児がん拠点病院等の指定に関する検討会",
+      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/other-kenkou_355960.html",
+      "pastYearCount": 9,
+      "isNewlyDiscovered": true
+    },
+    {
+      "id": "mhlw-3041",
+      "ministry": "MHLW",
+      "category": "STUDY",
+      "name": "がんゲノム医療中核拠点病院等の指定に関する検討会",
+      "officialUrl": "https://www.mhlw.go.jp/stf/shingi/other-kenkou_514424.html",
+      "pastYearCount": 5,
       "isNewlyDiscovered": true
     },
     {
@@ -12722,8 +12738,7 @@
       "category": "COMMITTEE",
       "name": "匿名小児慢性特定疾病関連情報の提供に関する専門委員会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/other-kenkou_128641_00009.html",
-      "pastYearCount": 8,
-      "isNewlyDiscovered": true
+      "pastYearCount": 8
     },
     {
       "id": "mhlw-785",
@@ -13412,8 +13427,7 @@
       "category": "COMMITTEE",
       "name": "匿名指定難病関連情報の提供に関する専門委員会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/other-kenkou_128641_00008.html",
-      "pastYearCount": 8,
-      "isNewlyDiscovered": true
+      "pastYearCount": 8
     },
     {
       "id": "mhlw-876",
@@ -13877,7 +13891,8 @@
       "category": "SECTION",
       "name": "勤労者生活分科会中小企業退職金共済部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126978.html",
-      "pastYearCount": 24
+      "pastYearCount": 25,
+      "isNewlyDiscovered": true
     },
     {
       "id": "mhlw-937",
@@ -13885,8 +13900,7 @@
       "category": "SUBCOMMITTEE",
       "name": "職業安定分科会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126979.html",
-      "pastYearCount": 37,
-      "isNewlyDiscovered": true
+      "pastYearCount": 37
     },
     {
       "id": "mhlw-938",
@@ -14964,8 +14978,7 @@
           "name": "参考資料No.1 労働条件分科会委員名簿［PDF形式：321KB］",
           "url": "https://www.mhlw.go.jp/content/11201250/001691997.pdf"
         }
-      ],
-      "isNewlyDiscovered": true
+      ]
     },
     {
       "id": "mhlw-ryouyou_byoushou_bukai",
@@ -15016,8 +15029,7 @@
       "name": "社会保障審議会 医療保険部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_28708.html",
       "description": "厚生労働省社会保障審議会における医療保険部会。",
-      "pastYearCount": 41,
-      "isNewlyDiscovered": true
+      "pastYearCount": 41
     },
     {
       "id": "mhlw-shakai_hosho_kaigo_hoken",
@@ -15053,8 +15065,7 @@
       "name": "社会保障審議会 生活保護基準部会",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126702.html",
       "description": "厚生労働省社会保障審議会における生活保護基準部会。",
-      "pastYearCount": 66,
-      "isNewlyDiscovered": true
+      "pastYearCount": 66
     },
     {
       "id": "mhlw-shakai_hosho_seikatsu_konkyuu",
@@ -17351,8 +17362,7 @@
       "name": "財政投融資分科会",
       "officialUrl": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/index.html",
       "archiveUrl": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/index.html",
-      "pastYearCount": 59,
-      "isNewlyDiscovered": true
+      "pastYearCount": 59
     },
     {
       "id": "mof-1133",
@@ -19234,8 +19244,36 @@
       "name": "第26回 匿名介護情報等の提供に関する専門委員会",
       "date": "2026/12/10",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi2/0000198094_00109.html",
-      "isNewlyDiscovered": true,
-      "materials": []
+      "materials": [
+        {
+          "name": "議事次第",
+          "url": "https://www.mhlw.go.jp/content/12301000/001777978.pdf"
+        },
+        {
+          "name": "構成員名簿",
+          "url": "https://www.mhlw.go.jp/content/12301000/001777979.pdf"
+        },
+        {
+          "name": "資料1 介護DBにおけるID4対応表・ID5対応表の補正について(報告)",
+          "url": "https://www.mhlw.go.jp/content/12301000/001777972.pdf"
+        },
+        {
+          "name": "資料2 介護情報基盤について(報告)",
+          "url": "https://www.mhlw.go.jp/content/12301000/001777973.pdf"
+        },
+        {
+          "name": "参考資料1_「匿名介護情報等の提供に関する専門委員会」設置要綱",
+          "url": "https://www.mhlw.go.jp/content/12301000/001777974.pdf"
+        },
+        {
+          "name": "参考資料2_「匿名介護保険等関連情報データベース(介護保険総合データベース、介護DB)の利用に関するガイドライン」第4版",
+          "url": "https://www.mhlw.go.jp/content/12301000/001777975.pdf"
+        },
+        {
+          "name": "参考資料3_「介護DBデータの提供に係る審査について」",
+          "url": "https://www.mhlw.go.jp/content/12301000/001777976.pdf"
+        }
+      ]
     },
     {
       "id": "fsa-kinyu_hokenseido_wg-20261209-003",
@@ -19243,7 +19281,6 @@
       "name": "金融審議会「保険制度ワーキング・グループ」(第3回)",
       "date": "2026/12/09",
       "officialUrl": "https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/gijishidai/20261209.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "金融審議会 保険制度ワーキング・グループ報告(案)",
@@ -19257,7 +19294,6 @@
       "name": "第6回 医療関係職種の安定的な養成・確保に関する検討会",
       "date": "2026/12/09",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_77937.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第[61KB]",
@@ -19302,12 +19338,37 @@
       ]
     },
     {
+      "id": "mhlw-936-20261209-095",
+      "councilId": "mhlw-936",
+      "name": "第95回 勤労者生活分科会中小企業退職金共済部会",
+      "date": "2026/12/09",
+      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_77830.html",
+      "isNewlyDiscovered": true,
+      "materials": [
+        {
+          "name": "議事次第[40KB]",
+          "url": "https://www.mhlw.go.jp/content/11909000/001777838.pdf"
+        },
+        {
+          "name": "資料1 中小企業退職金共済制度の見直しについて(案)",
+          "url": "https://www.mhlw.go.jp/content/11909000/001777839.pdf"
+        },
+        {
+          "name": "参考資料1 中小企業退職金共済制度の見直しについて(案)参考資料",
+          "url": "https://www.mhlw.go.jp/content/11909000/001777840.pdf"
+        },
+        {
+          "name": "参考資料2 労働政策審議会勤労者生活分科会中小企業退職金共済部会委員名簿",
+          "url": "https://www.mhlw.go.jp/content/11909000/001777841.pdf"
+        }
+      ]
+    },
+    {
       "id": "mhlw-rousei_roudoujouken-20261209-217",
       "councilId": "mhlw-rousei_roudoujouken",
       "name": "第217回 労働政策審議会 労働条件分科会",
       "date": "2026/12/09",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_77889.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -19333,7 +19394,6 @@
       "name": "第224回 社会保障審議会 医療保険部会",
       "date": "2026/12/09",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_77933.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -19378,6 +19438,44 @@
       "materials": []
     },
     {
+      "id": "cao-shouhisha_iinkai-20261208-503",
+      "councilId": "cao-shouhisha_iinkai",
+      "name": "第503回 消費者委員会本会議",
+      "date": "2026/12/08",
+      "officialUrl": "https://www.cao.go.jp/consumer/iinkai/2026/503/shiryou/index.html",
+      "isNewlyDiscovered": true,
+      "materials": [
+        {
+          "name": "議事次第",
+          "url": "https://www.cao.go.jp/consumer/iinkai/2026/503/doc/20261208_gijishidai.pdf"
+        },
+        {
+          "name": "【資料1-1】 電気通信サービスに関する消費生活相談の最新の傾向について(国民生活センター資料)",
+          "url": "https://www.cao.go.jp/consumer/iinkai/2026/503/doc/20261208_shiryou1-1.pdf"
+        },
+        {
+          "name": "【資料1-2】 「消費者保護ルールの更なる適正化とDX時代への対応の在り方」一次答申概要(総務省資料)",
+          "url": "https://www.cao.go.jp/consumer/iinkai/2026/503/doc/20261208_shiryou1-2.pdf"
+        },
+        {
+          "name": "【参考資料1-1】 光回線サービスの電話勧誘トラブルが増えています!ー口頭説明だけで契約せず、必ず説明書面を見てから検討しましょうー(国民生活センター資料)",
+          "url": "https://www.cao.go.jp/consumer/iinkai/2026/503/doc/20261208_sankou1-1.pdf"
+        },
+        {
+          "name": "【参考資料1-2】 コンセントに挿すだけで使える据置型Wi-Fiルーターが”実質無料”?ー途中で解約するとルーター本体代金の支払いが必要にー(国民生活センター資料)",
+          "url": "https://www.cao.go.jp/consumer/iinkai/2026/503/doc/20261208_sankou1-2.pdf"
+        },
+        {
+          "name": "【参考資料2】 消費者委員会に寄せられた要望書・意見書・声明文等一覧(令和8年10月分)",
+          "url": "https://www.cao.go.jp/consumer/iinkai/2026/503/doc/20261208_sankou2.pdf"
+        },
+        {
+          "name": "【参考資料3】 委員間打合せ概要メモ",
+          "url": "https://www.cao.go.jp/consumer/iinkai/2026/503/doc/20261208_sankou3.pdf"
+        }
+      ]
+    },
+    {
       "id": "mext-chukyo3-20261208-001",
       "councilId": "mext-chukyo3",
       "name": "次期ICT環境整備方針等の在り方ワーキンググループ(第1回)",
@@ -19410,7 +19508,6 @@
       "name": "第1回高齢者の活躍促進と年齢区分等に関するプロジェクトチーム",
       "date": "2026/12/08",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_77888.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -19436,7 +19533,6 @@
       "name": "第65回 社会保障審議会 生活保護基準部会",
       "date": "2026/12/08",
       "officialUrl": "https://www.mhlw.go.jp/stf/newpage_77881.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事次第",
@@ -19466,7 +19562,6 @@
       "name": "財政投融資分科会(令和8年12月8日開催)",
       "date": "2026/12/08",
       "officialUrl": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/material/zaitoa20261208.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "一括ダウンロード",
@@ -23736,6 +23831,10 @@
         {
           "name": "資料1_事務局提出資料",
           "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/35785e8e-40a4-4ee5-a4d2-77b27d476375/004adc93/20261118_meeting_procurement_reform_R8_outline.pdf"
+        },
+        {
+          "name": "令和8年度(2026年度)デジタル庁情報システム調達改革検討会(第3回)議事概要",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/35785e8e-40a4-4ee5-a4d2-77b27d476375/4e3d404b/20261118_meeting_procurement_reform_R8_summary.pdf"
         }
       ]
     },
@@ -25281,6 +25380,14 @@
         {
           "name": "参考資料3:補償金・優生手術等一時金認定審査部会 委員名簿",
           "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/9455a714-40cf-4d49-8d8b-3546180e5fa6/ad5ad46b/20261105_councils_hoshokin-yuseishujutsu_9455a714_03.pdf"
+        },
+        {
+          "name": "議事録",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/9455a714-40cf-4d49-8d8b-3546180e5fa6/a8050de3/20261208_councils_hoshokin-yuseishujutsu_9455a714_06.pdf"
+        },
+        {
+          "name": "議事要旨",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/9455a714-40cf-4d49-8d8b-3546180e5fa6/90b338f0/20261113_councils_hoshokin-yuseishujutsu_9455a714_04.pdf"
         }
       ]
     },
@@ -32193,7 +32300,6 @@
       "name": "第228回 職業安定分科会",
       "date": "2026/10/15",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126979.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事録",
@@ -39921,7 +40027,6 @@
       "name": "第9回 匿名小児慢性特定疾病関連情報の提供に関する専門委員会",
       "date": "2026/09/10",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/other-kenkou_128641_00009.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事概要",
@@ -39956,7 +40061,6 @@
       "name": "第9回 匿名指定難病関連情報の提供に関する専門委員会",
       "date": "2026/09/10",
       "officialUrl": "https://www.mhlw.go.jp/stf/shingi/other-kenkou_128641_00008.html",
-      "isNewlyDiscovered": true,
       "materials": [
         {
           "name": "議事概要",
@@ -227947,165 +228051,6 @@
           "type": "HTML"
         }
       ]
-    },
-    {
-      "id": "cas-kenkou_iryou_honbu-20241209-048",
-      "councilId": "cas-kenkou_iryou_honbu",
-      "name": "第48回 健康・医療戦略推進本部",
-      "date": "2024/12/09",
-      "officialUrl": "https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/suisin/suisin_dai48/gijisidai.html",
-      "materials": [
-        {
-          "name": "令和6年度 第3回医療分野の研究開発関連の調整費の実行計画(案)",
-          "url": "https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/suisin/suisin_dai48/siryou1.pdf"
-        },
-        {
-          "name": "創薬力強化等に係る経済対策における対応",
-          "url": "https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/suisin/suisin_dai48/siryou2.pdf"
-        }
-      ]
-    },
-    {
-      "id": "fsa-kinyu_shikin_kessaiseido_wg-20241209-006",
-      "councilId": "fsa-kinyu_shikin_kessaiseido_wg",
-      "name": "第6回 資金決済制度等に関するワーキング・グループ",
-      "date": "2024/12/09",
-      "round": 6,
-      "officialUrl": "https://www.fsa.go.jp/singi/kessaiseido_wg/gijishidai/20241209.html",
-      "materials": [
-        {
-          "name": "事務局説明資料1",
-          "url": "https://www.fsa.go.jp/singi/kessaiseido_wg/siryou/20241209/1.pdf"
-        },
-        {
-          "name": "事務局説明資料2",
-          "url": "https://www.fsa.go.jp/singi/kessaiseido_wg/siryou/20241209/2.pdf"
-        },
-        {
-          "name": "議事録",
-          "url": "https://www.fsa.go.jp/singi/kessaiseido_wg/gijiroku/20241209.html"
-        }
-      ]
-    },
-    {
-      "id": "fsc-biseibutu_virus-20241209-095",
-      "councilId": "fsc-biseibutu_virus",
-      "name": "第95回微生物・ウイルス専門調査会",
-      "date": "2024/12/09",
-      "officialUrl": "https://www.fsc.go.jp/fsciis/meetingMaterial/show/kai20241209bv1",
-      "materials": [
-        {
-          "name": "議事次第",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241209bv1&fileId=010"
-        },
-        {
-          "name": "微生物・ウイルス専門調査会 専門委員名簿",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241209bv1&fileId=030"
-        },
-        {
-          "name": "資料1:食品健康影響評価のためのリスクプロファイル アニサキス(案)[PDF:1,902KB]",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241209bv1&fileId=110"
-        },
-        {
-          "name": "議事録",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241209bv1&fileId=810"
-        },
-        {
-          "name": "議事概要",
-          "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20241209bv1&fileId=910"
-        }
-      ]
-    },
-    {
-      "id": "mhlw-809-20241209-018",
-      "councilId": "mhlw-809",
-      "name": "第18回 匿名介護情報等の提供に関する専門委員会",
-      "date": "2024/12/09",
-      "officialUrl": "https://www.mhlw.go.jp/stf/shingi2/0000198094_00086.html",
-      "materials": [
-        {
-          "name": "議事録",
-          "url": "https://www.mhlw.go.jp/content/12300000/001386551.pdf"
-        }
-      ]
-    },
-    {
-      "id": "mhlw-shakai_hosho_kaigo_hoken-20241209-115",
-      "councilId": "mhlw-shakai_hosho_kaigo_hoken",
-      "name": "第115回 社会保障審議会 介護保険部会",
-      "date": "2024/12/09",
-      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_46380.html",
-      "materials": [
-        {
-          "name": "資料1 医療等情報の二次利用に係る現状と今後の対応方針に ついて",
-          "url": "https://www.mhlw.go.jp/content/12300000/001347973.pdf"
-        },
-        {
-          "name": "資料2要介護認定の認定審査期間について",
-          "url": "https://www.mhlw.go.jp/content/12300000/001349395.pdf"
-        },
-        {
-          "name": "資料3介護DXの先行実証について(報告)",
-          "url": "https://www.mhlw.go.jp/content/12300000/001347975.pdf"
-        },
-        {
-          "name": "資料4-1ケアマネジメントに係る諸課題に関する検討会中間整理について(報告)",
-          "url": "https://www.mhlw.go.jp/content/12300000/001347976.pdf"
-        },
-        {
-          "name": "資料4-2ケアマネジメントに係る諸課題に関する検討会中間整理(案)",
-          "url": "https://www.mhlw.go.jp/content/12300000/001347977.pdf"
-        },
-        {
-          "name": "参考資料1 認知症施策推進基本計画",
-          "url": "https://www.mhlw.go.jp/content/12300000/001347978.pdf"
-        },
-        {
-          "name": "参考資料2令和6年度厚生労働省補正予算案の概要(老健局関係)",
-          "url": "https://www.mhlw.go.jp/content/12300000/001347979.pdf"
-        },
-        {
-          "name": "議事次第",
-          "url": "https://www.mhlw.go.jp/content/12300000/001347980.pdf"
-        },
-        {
-          "name": "委員名簿",
-          "url": "https://www.mhlw.go.jp/content/12300000/001347981.pdf"
-        },
-        {
-          "name": "座席図",
-          "url": "https://www.mhlw.go.jp/content/12300000/001347985.pdf"
-        },
-        {
-          "name": "第115回 議事録",
-          "url": "https://www.mhlw.go.jp/stf/newpage_48585.html"
-        }
-      ]
-    },
-    {
-      "id": "mic-itu_bukai-20241209-025",
-      "councilId": "mic-itu_bukai",
-      "name": "情報通信審議会 情報通信技術分科会 ITU部会（第25回） 会議資料（2024年12月9日開催）",
-      "date": "2024/12/09",
-      "officialUrl": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/itu/02tsushin04_04000252.html",
-      "materials": [
-        {
-          "name": "情報通信審議会 情報通信技術分科会 ITU部会 名簿",
-          "url": "https://www.soumu.go.jp/main_content/000991692.pdf"
-        },
-        {
-          "name": "2024年ITU世界電気通信標準化総会(WTSA-24)結果概要",
-          "url": "https://www.soumu.go.jp/main_content/000991693.pdf"
-        },
-        {
-          "name": "ITU部会における委員会の設置及び運営について(案)",
-          "url": "https://www.soumu.go.jp/main_content/000991694.pdf"
-        },
-        {
-          "name": "議事録",
-          "url": "https://www.soumu.go.jp/main_content/000997201.pdf"
-        }
-      ]
     }
   ],
   "categories": {
@@ -228137,13 +228082,13 @@
     "cas-zensedai_hosyo",
     "mof-zaiseiseido_bunkakai"
   ],
-  "lastCrawlTime": "2026/12/09 05:19",
+  "lastCrawlTime": "2026/12/10 09:14",
   "hasArchive": true,
   "archiveFiles": [
     "data_archive_1.json",
     "data_archive_2.json",
     "data_archive_3.json"
   ],
-  "totalMeetingsCount": 25843,
-  "totalMaterialsCount": 164492
+  "totalMeetingsCount": 25859,
+  "totalMaterialsCount": 164554
 }
